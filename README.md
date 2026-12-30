@@ -38,6 +38,7 @@
 3. 검사: 표지가 해당 줄의 원문에 있는지 대조한다. `python3 scripts/both_split.py P001`
 4. 누락 점검: 28묶음을 다시 읽어 시기별 배율을 구한다. `python3 scripts/recall_check.py`
 5. 집계: 필자 발화의 1만 자당 빈도와 글 단위 부트스트랩 95% 구간(1,000회, 시드 20261230). `python3 scripts/balanced_aggregate.py`
+6. 비율: 전체 주석 사례의 구성비와 논설 단위의 출현율(%). `python3 scripts/balanced_share.py`
 
 ## 알려진 한계
 

@@ -26,6 +26,7 @@
 !data/pilot/census/balanced_full/precision/*_key.csv
 !data/pilot/census/balanced_full/precision/*_verdict.tsv
 !reports/balanced_summary_v*.md
+!reports/balanced_share_v*.md
 !reports/census_summary_v0.3.md
 !reports/local_grammar_responsibility_v0.2.md
 raw/
