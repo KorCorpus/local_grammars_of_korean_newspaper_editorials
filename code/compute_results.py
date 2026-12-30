@@ -1,4 +1,4 @@
-"""Check the tables in data/ and compute the results by period. Writes results/results.md. Run: python3 code/compute_results.py
+"""Check data/annotations.csv and compute the results by period. Writes results/results.md. Run: python3 code/compute_results.py
 Only the writer's voice in editorials and commentaries is counted. Intervals: 95% bootstrap over editorials."""
 import collections
 import csv
@@ -15,17 +15,17 @@ TYPES = dict(zip([*(f'R{i}' for i in range(1, 13)), 'H'], [
     'Demand to bear responsibility', 'Self-reproach']))
 
 
-def read(name):
-    with open(ROOT / 'data' / name, encoding='utf-8-sig') as f:
-        return list(csv.DictReader(f))
-
-
-editorials = {r['editorial_id']: r for r in read('metadata.csv')}
+with open(ROOT / 'data/annotations.csv', encoding='utf-8-sig') as f:
+    rows = list(csv.DictReader(f))
+editorials = {r['editorial_id']: r for r in rows}
 periods = sorted({r['period'] for r in editorials.values()})
 assert len(editorials) == 12576 and all(sum(r['period'] == p for r in editorials.values()) == 3144 for p in periods)
 n = {i: collections.Counter() for i in editorials}  # editorial -> code -> instances
-for r in read('annotations.csv'):
-    i, code = r['sentence_id'].split('-')[0], r['category']
+for r in rows:
+    if not r['category']:  # an editorial without annotations
+        continue
+    i, code = r['editorial_id'], r['category']
+    assert r['sentence_id'].startswith(i + '-'), r
     assert code in FORMS or code in TYPES, r
     assert r['speaker'] in ('writer', 'quoted', 'reported') and (r['text'] or code in TYPES), r
     if r['speaker'] == 'writer':

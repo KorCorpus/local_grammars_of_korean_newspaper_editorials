@@ -12,20 +12,33 @@ Data, code and annotation guideline for a study of local grammars (evaluation, c
 
 | File | Content |
 |---|---|
-| `data/metadata.csv` | The sample, one row per editorial (no text): source ID, date, period, newspaper, length, genre |
-| `data/annotations.csv` | The annotations, one row per instance: sentence, category, text (marker or target), speaker |
-| `data/examples.csv` | Six-word examples (6-grams) of the annotated instances, at most one per editorial |
+| `data/annotations.csv` | All data in one table, one row per annotated instance |
 | `guideline.md` | Categories, definitions and boundary rules |
 | `code/compute_results.py` | Checks the data and computes the results |
 | `results/results.md` | Shares and occurrence by period |
 
 Run `python3 code/compute_results.py` (Python 3, no other packages). The random seed is fixed.
 
+## Columns of `data/annotations.csv`
+
+| Column | Content |
+|---|---|
+| `editorial_id` | ID of the editorial in this study |
+| `source_article_id` | Article number of Naver News Library or Naver News from 1931 onwards, the project's own number for 1896–1930 |
+| `publication_date`, `period`, `newspaper` | Date, period and newspaper |
+| `character_count` | Length of the editorial |
+| `genre` | Genre assigned by the LLM |
+| `sentence_id` | ID of the editorial followed by the sentence number |
+| `category` | Code defined in `guideline.md` |
+| `text` | Marker, or the target held responsible. Empty if the target is not named in the sentence |
+| `speaker` | `writer`, `quoted` or `reported` |
+| `six_gram` | Six-word example, given for at most one instance per editorial and otherwise empty |
+
+An editorial without annotations has one row in which the annotation columns are empty.
+
 ## Notes on the data
 
 - Sample: 3,144 editorials of 500–2,500 characters per period, balanced across newspapers (1896–1910) or years (from 1920).
-- `source_article_id` is the article number of Naver News Library or Naver News from 1931 onwards, and the project's own number for 1896–1930.
-- `sentence_id` is the editorial's ID followed by the sentence number. The codes in `category` are defined in `guideline.md`.
 
 ## Known limitations
 
