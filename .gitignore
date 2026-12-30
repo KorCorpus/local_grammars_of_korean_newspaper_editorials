@@ -14,7 +14,10 @@
 !data/pilot/census/aggregate_docs.csv
 !data/pilot/census/resp/BRIEF.md
 !data/pilot/census/resp/*.tsv
-!data/pilot/census/[ALMN][0-9][0-9][0-9].tsv
+!data/pilot/census/A*.tsv
+!data/pilot/census/L*.tsv
+!data/pilot/census/M*.tsv
+!data/pilot/census/N*.tsv
 !data/pilot/census/balanced_full/*.md
 !data/pilot/census/balanced_full/key.csv
 !data/pilot/census/balanced_full/both/*.tsv
