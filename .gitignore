@@ -1,8 +1,9 @@
 # 허용한 파일만 추적한다. 신문 원문(raw/, data/**/*.txt, data/newspaper/)은 저작권 때문에 올리지 않는다.
 *
 !*/
-!.gitignore
-!README.md
+!/.gitignore
+!/README.md
+!/data/README.md
 !scripts/*.py
 !data/raw_manifest.sha256
 !data/pilot/close/CODEBOOK.md
@@ -27,3 +28,6 @@
 !reports/balanced_summary_v*.md
 !reports/census_summary_v0.3.md
 !reports/local_grammar_responsibility_v0.2.md
+raw/
+tmp/
+resources/
