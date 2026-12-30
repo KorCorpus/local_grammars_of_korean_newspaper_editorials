@@ -4,6 +4,8 @@ Version 1.0.0
 
 Data, code and annotation guidelines for a study of local grammars (evaluation, causation, responsibility attribution, obligation) in 12,576 Korean newspaper editorials, 1896–2026, and of how they change over time.
 
+**The newspaper texts are not included, because they are under copyright.** This repository contains only the intermediate outputs of the study (sample list, annotations, checks, results) and the code. The annotations quote only short markers and targets, not sentences or passages.
+
 **All annotations were made by an LLM (`claude-opus-5-6`) and have not yet been reviewed by humans.** The gold-standard dataset (30% of the sample, three researchers) and the human check of 10% of the LLM annotations are still to be done.
 
 ## Structure
@@ -71,7 +73,7 @@ The prompts are kept as they were used, so the file paths in them refer to the o
 
 ## Source texts
 
-The newspaper texts are copyrighted and are not included. `draw_sample.py` expects these files in `raw/`:
+The newspaper texts cannot be redistributed for copyright reasons. Researchers who have obtained them from the providers can match them to the tables by `source_article_id` from 1931 onwards. For 1896–1930 this column holds the project's own numbers, so date and newspaper have to be used instead. `draw_sample.py` expects these files in `raw/`:
 
 | Source | Coverage | File |
 |---|---|---|
