@@ -4,7 +4,7 @@ Version 1.0.0
 
 Data, code and annotation guideline for a study of local grammars (evaluation, causation, responsibility attribution, obligation) in 12,576 Korean newspaper editorials, 1896–2026, and of how they change over time.
 
-**The newspaper texts are not included, because they are under copyright.** This repository contains only the intermediate outputs of the study (sample list, annotations, results) and the code. The annotations quote only short markers and targets, not sentences or passages.
+**The newspaper texts are not included, because they are under copyright.** This repository contains only the intermediate outputs of the study (metadata, annotations, examples, results) and the code. The annotations quote only short markers and targets, and the examples are limited to one six-word sequence per editorial, so the texts cannot be reconstructed.
 
 **All annotations were made by an LLM (`claude-opus-5-6`) and have not yet been reviewed by humans.** The gold-standard dataset (30% of the sample, three researchers) and the human check of 10% of the LLM annotations are still to be done.
 
@@ -12,8 +12,9 @@ Data, code and annotation guideline for a study of local grammars (evaluation, c
 
 | File | Content |
 |---|---|
-| `data/editorials.csv` | The sample, one row per editorial: source ID, date, period, newspaper, length, genre |
+| `data/metadata.csv` | The sample, one row per editorial (no text): source ID, date, period, newspaper, length, genre |
 | `data/annotations.csv` | The annotations, one row per instance: sentence, category, text (marker or target), speaker |
+| `data/examples.csv` | Six-word examples (6-grams) of the annotated instances, at most one per editorial |
 | `guideline.md` | Categories, definitions and boundary rules |
 | `code/compute_results.py` | Checks the data and computes the results |
 | `results/results.md` | Shares and occurrence by period |

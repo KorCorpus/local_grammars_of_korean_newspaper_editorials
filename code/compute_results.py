@@ -20,7 +20,7 @@ def read(name):
         return list(csv.DictReader(f))
 
 
-editorials = {r['editorial_id']: r for r in read('editorials.csv')}
+editorials = {r['editorial_id']: r for r in read('metadata.csv')}
 periods = sorted({r['period'] for r in editorials.values()})
 assert len(editorials) == 12576 and all(sum(r['period'] == p for r in editorials.values()) == 3144 for p in periods)
 n = {i: collections.Counter() for i in editorials}  # editorial -> code -> instances
