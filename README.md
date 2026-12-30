@@ -4,7 +4,7 @@ Version 1.0.0
 
 Data, code and annotation guideline for a study of local grammars (evaluation, causation, responsibility attribution, obligation) in 12,576 Korean newspaper editorials, 1896–2026, and of how they change over time.
 
-**The newspaper texts are not included, because they are under copyright.** This repository contains only the intermediate outputs of the study (metadata, annotations, examples, results) and the code. The annotations quote only short markers and targets, and the examples are limited to one six-word sequence per editorial, so the texts cannot be reconstructed.
+**The newspaper texts are not included, because they are under copyright.** This repository contains only the intermediate outputs of the study (metadata, annotations, examples) and the code. The annotations quote only short markers and targets, and the examples are limited to one six-word sequence per editorial, so the texts cannot be reconstructed.
 
 **All annotations were made by an LLM (`claude-opus-5-6`) and have not yet been reviewed by humans.** The gold-standard dataset (30% of the sample, three researchers) and the human check of 10% of the LLM annotations are still to be done.
 
@@ -14,10 +14,13 @@ Data, code and annotation guideline for a study of local grammars (evaluation, c
 |---|---|
 | `data/annotations.csv` | All data in one table, one row per annotated instance |
 | `guideline.md` | Categories, definitions and boundary rules |
-| `code/compute_results.py` | Checks the data and computes the results |
-| `results/results.md` | Shares and occurrence by period |
+| `code/draw_sample.py` | Draws the sample |
+| `code/check_annotations.py` | Checks the LLM's annotations against the source sentences |
+| `code/build_table.py` | Builds `data/annotations.csv` from the LLM's annotation files |
+| `code/compute_shares.py` | Shares and occurrence of each category by period |
+| `code/compute_omissions.py` | Omissions found in the second reading |
 
-Run `python3 code/compute_results.py` (Python 3, no other packages). The random seed is fixed.
+`python3 code/compute_shares.py` runs with the files in this repository (Python 3, no other packages). The other scripts document the procedure and need the newspaper texts or working files that contain them, which are not published. All random seeds are fixed.
 
 ## Columns of `data/annotations.csv`
 

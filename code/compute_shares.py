@@ -1,4 +1,4 @@
-"""Check data/annotations.csv and compute the results by period. Writes results/results.md. Run: python3 code/compute_results.py
+"""Check data/annotations.csv and print the shares and occurrence of each category by period. Run: python3 code/compute_shares.py
 Only the writer's voice in editorials and commentaries is counted. Intervals: 95% bootstrap over editorials."""
 import collections
 import csv
@@ -62,5 +62,4 @@ md = ['# Results by period', '', 'LLM annotation, before human review. Omissions
       'Editorials analysed: ' + ', '.join(f'{len(groups[p]):,} ({p})' for p in periods), '',
       '## Share of all annotated instances (%)', '', *table(share), '',
       '## Editorials with at least one instance (%)', '', *table(occurrence), '']
-(ROOT / 'results').mkdir(exist_ok=True)
-(ROOT / 'results/results.md').write_text('\n'.join(md))
+print('\n'.join(md))
