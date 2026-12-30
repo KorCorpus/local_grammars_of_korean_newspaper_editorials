@@ -1,0 +1,3256 @@
+﻿editorial_id,sentence_id,change,annotation_layer,category_code,marker_or_target_text,speaker
+P00003,P00003-021,added,form,G01,稱賀할일,writer
+P00005,P00005-015,added,form,G01,큰 過誤,writer
+P00005,P00005-019,added,form,G01,憂慮될바,writer
+P00006,P00006-023,added,form,G01,重要하지만,writer
+P00008,P00008-007,added,form,G03,活氣잇거라,writer
+P00008,P00008-028,added,form,G03,世界大勢를보자,writer
+P00010,P00010-004,added,form,G05,順從치않을수없게,writer
+P00011,P00011-003,added,form,G01,無理없는일,writer
+P00012,P00012-023,added,form,G01,勿論當然하거니와,writer
+P00012,P00012-024,added,form,G01,勿論當然하거니와,writer
+P00014,P00014-019,added,form,G01,重要하고,writer
+P00028,P00028-001,added,form,G01,불ᄒᆡᆼᄒᆞ다,writer
+P00028,P00028-002,added,form,G07,도랑방ᄌᆞᄒᆞ면,writer
+P00029,P00029-010,added,form,G05,받지않을수없음,writer
+P00029,P00029-015,added,form,G02,지배해야하는,quoted
+P00031,P00031-009,removed,form,G01,필요한일,writer
+P00031,P00031-009,added,form,G02,필요한일,writer
+P00031,P00031-010,added,form,G02,유의하여야할것은,writer
+P00032,P00032-003,added,form,G02,필요한 과제다,writer
+P00033,P00033-001,added,form,G01,쓸ᄃᆡ 업ᄂᆞᆫ 물건이라,writer
+P00034,P00034-011,added,form,G05,마시지않을수없는,writer
+P00034,P00034-014,added,form,G05,내지않을수없었든,writer
+P00034,P00034-031,added,form,G03,促求하지,writer
+P00001,P00001-011,added,form,G01,注目될일이다,writer
+P00002,P00002-007,added,form,G01,注目할 特色,writer
+P00017,P00017-020,added,form,G01,注目거리라,writer
+P00001,P00001-004,added,form,G06,比島人이매,reported
+P00001,P00001-010,added,form,G11,處地로 보아,writer
+P00001,P00001-011,added,form,G06,事實인즉,writer
+P00001,P00001-015,added,form,G06,關係의일이니,writer
+P00003,P00003-006,added,form,G06,만날것이라,writer
+P00003,P00003-006,added,form,G06,떠나는 것이라,writer
+P00003,P00003-007,added,form,G11,便으로 보아서는,writer
+P00005,P00005-005,added,form,G06,否定하는것이어서,writer
+P00005,P00005-005,added,form,G06,意味하는것만큼,writer
+P00005,P00005-005,added,form,G09,것은 아니요,writer
+P00005,P00005-014,added,form,G09,지나지 못하는,writer
+P00005,P00005-018,added,form,G10,實例라 할것이다,writer
+P00006,P00006-005,added,form,G09,것이 아니고,writer
+P00006,P00006-010,added,form,G06,改正으로,writer
+P00008,P00008-032,added,form,G09,지나지 않음,writer
+P00009,P00009-041,added,form,G06,써거지매,writer
+P00009,P00009-053,added,form,G06,ᄒᆞ엿시니,writer
+P00009,P00009-061,added,form,G06,만흐니,writer
+P00009,P00009-086,added,form,G06,모양이니,writer
+P00010,P00010-006,added,form,G06,오니만큼,writer
+P00010,P00010-006,added,form,G06,따라서,writer
+P00011,P00011-004,added,form,G06,넘으니,writer
+P00011,P00011-011,added,form,G06,없게되니,writer
+P00011,P00011-018,added,form,G06,責任이있으니,writer
+P00012,P00012-008,added,form,G06,事實이니,writer
+P00012,P00012-013,added,form,G09,遊興이 아니고,writer
+P00012,P00012-014,added,form,G06,疲弊로,writer
+P00012,P00012-014,added,form,G06,不振으로,writer
+P00013,P00013-011,added,form,G06,郊外線인만큼,reported
+P00013,P00013-015,added,form,G11,이미말한바와같이,writer
+P00013,P00013-018,added,form,G11,狀態로 보아서,writer
+P00013,P00013-019,added,form,G06,잇는터인즉,writer
+P00014,P00014-005,added,form,G06,中樞인만큼,writer
+P00015,P00015-005,added,form,G11,例만본다하여도,writer
+P00015,P00015-011,added,form,G12,原因은 어디잇을가,writer
+P00016,P00016-012,added,form,G06,理由로,writer
+P00016,P00016-019,added,form,G06,있는以上,writer
+P00016,P00016-022,added,form,G06,된以上,writer
+P00016,P00016-024,added,form,G06,失手로,writer
+P00017,P00017-006,added,form,G06,大動亂으로,writer
+P00017,P00017-007,added,form,G06,就任最初라,writer
+P00017,P00017-010,added,form,G06,그리하야,writer
+P00017,P00017-020,added,form,G11,情勢로보아,writer
+P00018,P00018-003,added,form,G06,혼선을 일으켜,writer
+P00018,P00018-017,added,form,G06,되뇌니,writer
+P00019,P00019-009,added,form,G06,不參으로,writer
+P00019,P00019-016,added,form,G06,反亂으로 인한,writer
+P00022,P00022-006,added,form,G06,放漫內閣이라,writer
+P00023,P00023-029,added,form,G06,ᄒᆞᄆᆡ,writer
+P00023,P00023-048,added,form,G06,못된즉,writer
+P00024,P00024-011,added,form,G09,惡化시킬뿐이어서,writer
+P00024,P00024-017,added,form,G06,下落에 依한,writer
+P00024,P00024-020,added,form,G06,나타나고잇으니,writer
+P00026,P00026-006,added,form,G06,이유로,reported
+P00027,P00027-005,added,form,G06,必然的이라,writer
+P00027,P00027-009,added,form,G12,遠因은어듸에 잇스며,writer
+P00029,P00029-006,added,form,G11,사실만으로도,writer
+P00029,P00029-010,added,form,G06,몰려있어서,writer
+P00029,P00029-019,added,form,G06,줄어듦에따라,writer
+P00029,P00029-019,added,form,G11,비추어,writer
+P00030,P00030-006,added,form,G06,사유로,writer
+P00030,P00030-010,added,form,G06,기다리느라,reported
+P00030,P00030-011,added,form,G06,처리하느라,reported
+P00031,P00031-005,added,form,G06,보이고있는만치,writer
+P00031,P00031-006,added,form,G11,조사를한결과,reported
+P00033,P00033-001,added,form,G06,못 ᄒᆞᆫ즉,writer
+P00033,P00033-001,added,form,G06,안ᄒᆞᆫ거신즉,writer
+P00033,P00033-001,added,form,G06,졍부인즉,writer
+P00034,P00034-005,added,form,G06,것인즉,writer
+P00034,P00034-021,added,form,G06,共認하는것이니,writer
+P00015,P00015-011,removed,form,G12,第一론,writer
+P00023,P00023-075,removed,form,G10,위ᄐᆡᄒᆞᆷ이라,reported
+P00007,P00007-003,added,responsibility,R3,그들,writer
+P00009,P00009-028,added,responsibility,R9,대한 사ᄅᆞᆷ들,writer
+P00013,P00013-019,added,responsibility,R6,京電會社,writer
+P00014,P00014-004,added,responsibility,R3,,writer
+P00024,P00024-017,added,responsibility,R12,不德義漢,quoted
+P00035,P00035-005,added,form,G01,不可라고,writer
+P00036,P00036-002,added,form,G02,當佩服ᄒᆞᆯ,writer
+P00038,P00038-002,added,form,G05,아니 마시지 못,writer
+P00039,P00039-025,added,form,G01,바람직하다,writer
+P00039,P00039-031,added,form,G02,必要할뿐아니라,writer
+P00043,P00043-016,added,form,G02,해야 할 도리다,writer
+P00046,P00046-003,removed,form,G01,必要한 事,writer
+P00046,P00046-003,added,form,G02,必要한 事,writer
+P00046,P00046-008,removed,form,G01,必要타,writer
+P00046,P00046-008,added,form,G02,必要타,writer
+P00046,P00046-011,removed,form,G01,必要事,writer
+P00046,P00046-011,added,form,G02,必要事,writer
+P00047,P00047-004,added,form,G02,反復하지않으면 안될,writer
+P00047,P00047-005,added,form,G03,기願하지,writer
+P00047,P00047-008,added,form,G02,論議되여야할,writer
+P00051,P00051-020,added,form,G01,아쉽다,writer
+P00053,P00053-008,added,form,G07,不改悟則,writer
+P00054,P00054-011,added,form,G01,큰문제가,writer
+P00054,P00054-014,added,form,G02,필요가 있다,writer
+P00054,P00054-015,added,form,G02,필요하다고,writer
+P00056,P00056-005,added,form,G02,必要하다,quoted
+P00056,P00056-007,added,form,G02,銘心하여야할것은,writer
+P00061,P00061-007,added,form,G01,浩歎할바,writer
+P00061,P00061-008,added,form,G01,可하거니와,writer
+P00063,P00063-000,added,form,G03,抑制하라,quoted
+P00063,P00063-007,added,form,G03,希望한다,reported
+P00063,P00063-015,added,form,G03,希望한다,reported
+P00064,P00064-044,added,form,G07,그 법대로 ᄒᆞ면,reported
+P00069,P00069-007,added,form,G01,愚劣한遊戱,writer
+P00069,P00069-008,added,form,G01,憫憐할만한,writer
+P00035,P00035-004,added,form,G06,이때인만치,writer
+P00035,P00035-004,added,form,G06,전망되고있는만치,writer
+P00036,P00036-001,added,form,G09,學校ᄲᅮᆫ이오,writer
+P00036,P00036-001,added,form,G06,成仁取義ᄒᆞ얏스니,writer
+P00036,P00036-002,added,form,G11,又曰,writer
+P00037,P00037-012,added,form,G06,잇는以上,writer
+P00038,P00038-001,added,form,G06,보ᄂᆡᆺ기에,writer
+P00038,P00038-001,added,form,G06,셩 ᄒᆞ니,reported
+P00039,P00039-003,added,form,G06,責任지고있는만큼,writer
+P00039,P00039-014,added,form,G12,報道活動에 있어야,writer
+P00040,P00040-019,added,form,G06,背馳되는以上,writer
+P00041,P00041-005,added,form,G11,情勢로보아,writer
+P00041,P00041-007,added,form,G11,이미傳하던바와같이,writer
+P00044,P00044-001,added,form,G06,知時耗ᄒᆞᆯ지니,writer
+P00044,P00044-002,added,form,G06,者이니,writer
+P00045,P00045-008,added,form,G06,反駁에서시작된다,writer
+P00045,P00045-010,added,form,G11,年輪에비추어,writer
+P00046,P00046-004,added,form,G06,認할수없는만큼,writer
+P00046,P00046-008,added,form,G06,안흘수없는만큼,writer
+P00046,P00046-009,added,form,G06,생각할수잇는만큼,writer
+P00046,P00046-009,added,form,G09,비단,writer
+P00046,P00046-012,added,form,G06,勿論인 만큼,writer
+P00047,P00047-005,added,form,G06,放出에依한,writer
+P00047,P00047-005,added,form,G06,아니할수없으니,writer
+P00047,P00047-010,added,form,G06,放出에依한,writer
+P00047,P00047-012,added,form,G06,야起할것이니,writer
+P00048,P00048-033,added,form,G06,ᄋᆡ썻슨즉,writer
+P00049,P00049-010,added,form,G06,유입으로,writer
+P00050,P00050-002,added,form,G11,신문을 보니,writer
+P00050,P00050-007,added,form,G06,이러ᄒᆞ기에,writer
+P00050,P00050-008,added,form,G06,해가 되니,reported
+P00050,P00050-043,added,form,G06,아닌즉,writer
+P00050,P00050-052,added,form,G06,질 거시니,writer
+P00051,P00051-020,added,form,G10,조처라 보지만,writer
+P00052,P00052-005,added,form,G06,이때인만큼,writer
+P00052,P00052-006,added,form,G10,掖下의 大腫,writer
+P00052,P00052-012,added,form,G06,毒殺된것으로,writer
+P00052,P00052-017,added,form,G06,掌握코저한것이매,writer
+P00052,P00052-018,added,form,G06,되엇은즉,writer
+P00053,P00053-001,added,form,G06,有ᄒᆞᆫ즉,quoted
+P00053,P00053-001,added,form,G06,職分인즉,quoted
+P00053,P00053-002,added,form,G06,昭著ᄒᆞ얏슨즉,quoted
+P00053,P00053-002,added,form,G06,屢降ᄒᆞ신즉,quoted
+P00053,P00053-003,added,form,G06,任ᄒᆞ엿슨즉,quoted
+P00053,P00053-005,added,form,G06,同胞인즉,quoted
+P00053,P00053-009,added,form,G06,漸明ᄒᆞᆫ즉,quoted
+P00054,P00054-014,added,form,G06,水災로 말미암아,writer
+P00056,P00056-003,added,form,G12,原因은 어데잇는가,writer
+P00057,P00057-004,added,form,G06,有하얏슴으로,writer
+P00058,P00058-023,added,form,G11,過程에서 보아,writer
+P00058,P00058-024,added,form,G06,것인만큼,writer
+P00059,P00059-005,added,form,G09,右ᄒᆞᆯ ᄲᅮᆫ인즉,writer
+P00059,P00059-005,added,form,G09,虛名에 不過ᄒᆞ나,writer
+P00059,P00059-005,added,form,G09,十數萬에 不過ᄒᆞ고,writer
+P00059,P00059-005,added,form,G06,二千萬인즉,writer
+P00059,P00059-005,added,form,G06,領土가 아닌즉,writer
+P00060,P00060-004,added,form,G06,터인즉,writer
+P00060,P00060-004,added,form,G06,어려온즉,writer
+P00060,P00060-005,added,form,G06,잇슨즉,writer
+P00061,P00061-006,added,form,G06,따라貴族的,writer
+P00061,P00061-008,added,form,G06,所致라할것,writer
+P00061,P00061-014,added,form,G11,先述한바와,writer
+P00061,P00061-014,added,form,G06,方法이라따라,writer
+P00062,P00062-006,added,form,G10,立證하는일,writer
+P00062,P00062-009,added,form,G06,너무 커서,writer
+P00063,P00063-007,added,form,G12,要點은,writer
+P00063,P00063-008,added,form,G06,操縱에 의한것,quoted
+P00064,P00064-007,added,form,G06,거신즉,writer
+P00064,P00064-048,added,form,G06,잇ᄉᆞᆫ즉,writer
+P00065,P00065-003,added,form,G06,반발에 부닥쳐,writer
+P00065,P00065-004,added,form,G06,반발로,writer
+P00065,P00065-007,added,form,G06,종교문제로도,writer
+P00067,P00067-011,added,form,G06,특별사면으로,writer
+P00067,P00067-012,added,form,G06,공소취소로,writer
+P00067,P00067-012,added,form,G06,못한 이상,writer
+P00069,P00069-007,added,form,G06,事情에依함,writer
+P00070,P00070-012,added,form,G06,의심스럽게 한다,writer
+P00035,P00035-016,added,responsibility,R3,,writer
+P00037,P00037-010,added,responsibility,R1,島德某,reported
+P00042,P00042-003,added,responsibility,R1,우리祖上,writer
+P00042,P00042-003,added,responsibility,R2,乙支公,writer
+P00045,P00045-013,added,responsibility,R3,,writer
+P00047,P00047-007,added,responsibility,R5,韓國政府,reported
+P00047,P00047-007,added,responsibility,R5,CAC側,reported
+P00047,P00047-008,added,responsibility,R3,,writer
+P00049,P00049-004,added,responsibility,R1,,writer
+P00051,P00051-011,added,responsibility,R5,,writer
+P00051,P00051-019,added,responsibility,R3,兩者,writer
+P00052,P00052-005,added,responsibility,R1,페레顧問,reported
+P00052,P00052-007,added,responsibility,R3,뭇存在들,writer
+P00052,P00052-016,added,responsibility,R3,,writer
+P00058,P00058-020,added,responsibility,R2,滿天下讀者,writer
+P00061,P00061-011,added,responsibility,R1,漢文은,writer
+P00061,P00061-012,added,responsibility,R3,,writer
+P00062,P00062-006,added,responsibility,R3,그들,writer
+P00063,P00063-008,added,responsibility,R5,野黨,reported
+P00063,P00063-018,added,responsibility,R3,,writer
+P00069,P00069-006,added,responsibility,R3,彼等,writer
+P00069,P00069-007,added,responsibility,R1,軍國主義者들,writer
+P00070,P00070-003,added,responsibility,R7,,writer
+P00070,P00070-016,added,responsibility,R9,民自黨,writer
+P00075,P00075-002,added,form,G03,연구ᄒᆞ자,quoted
+P00075,P00075-002,added,form,G01,슯흐다,writer
+P00075,P00075-004,added,form,G07,ᄭᅳᆫ허지면,writer
+P00082,P00082-001,added,form,G01,可歎可悶ᄒᆞᆯ 바,writer
+P00084,P00084-006,added,form,G02,뚫어야 하는데도,writer
+P00084,P00084-015,added,form,G01,잘못이지만,writer
+P00086,P00086-014,added,form,G02,臨하여야할것은,writer
+P00086,P00086-021,added,form,G02,必要할것이다,writer
+P00087,P00087-010,removed,form,G01,歡迎해야할바,writer
+P00087,P00087-010,added,form,G02,歡迎해야할바,writer
+P00087,P00087-015,added,form,G02,주어야하니,writer
+P00087,P00087-017,added,form,G02,얻어야하는데,writer
+P00087,P00087-024,added,form,G02,필요가있다,writer
+P00090,P00090-008,added,form,G02,필요하다,writer
+P00091,P00091-040,added,form,G07,일흐면,reported
+P00092,P00092-003,added,form,G02,필요하다,quoted
+P00092,P00092-003,added,form,G07,해야 한다면,quoted
+P00092,P00092-008,added,form,G02,필요하다,writer
+P00092,P00092-012,added,form,G03,고려해 달라,quoted
+P00093,P00093-005,added,form,G02,强調해야할것은,writer
+P00094,P00094-004,added,form,G02,買上만 하여야한다,reported
+P00094,P00094-004,added,form,G02,辭任하여야한다,reported
+P00094,P00094-011,added,form,G02,사야한다,reported
+P00094,P00094-013,added,form,G05,하지않을수 없게,writer
+P00094,P00094-014,added,form,G05,하지않을수없는,writer
+P00094,P00094-014,added,form,G07,原因이있을진대,writer
+P00094,P00094-015,added,form,G05,하지않을수없게,writer
+P00094,P00094-019,added,form,G01,有利할것은,writer
+P00095,P00095-013,added,form,G01,重要한 地點,writer
+P00096,P00096-008,added,form,G02,必要가있는만큼,writer
+P00096,P00096-020,added,form,G01,좋은일이오,writer
+P00097,P00097-015,removed,form,G01,必要한 事이다,writer
+P00097,P00097-015,added,form,G02,必要한 事이다,writer
+P00097,P00097-011,added,form,G02,時急을要할것,writer
+P00101,P00101-003,added,form,G02,不得ᄒᆞ면 不可라,reported
+P00101,P00101-003,added,form,G03,注意ᄒᆞ옵소서,quoted
+P00102,P00102-007,added,form,G07,住宅이만흐면,writer
+P00105,P00105-009,added,form,G02,필요가 있다,quoted
+P00106,P00106-007,added,form,G01,遺憾이나마,writer
+P00089,P00089-032,added,form,G01,더욱좋을것이다,writer
+P00090,P00090-018,added,form,G02,가야한다거나,reported
+P00090,P00090-018,added,form,G02,일류대학이라야한다는,reported
+P00096,P00096-008,added,form,G02,살여야할,writer
+P00104,P00104-014,added,form,G02,표상이어야 할,writer
+P00104,P00104-014,added,form,G07,남겼다면,writer
+P00071,P00071-016,added,form,G06,擴大되니만큼,writer
+P00072,P00072-003,added,form,G06,措處로,writer
+P00072,P00072-008,added,form,G06,이로因한,writer
+P00072,P00072-012,added,form,G11,實態로보아,writer
+P00072,P00072-014,added,form,G06,오름에따라,writer
+P00072,P00072-018,added,form,G06,騰勢로因한,writer
+P00072,P00072-022,added,form,G06,있음에따라,writer
+P00073,P00073-008,added,form,G09,업셔질 ᄲᅮᆫ이니,writer
+P00073,P00073-016,added,form,G11,가지로만 보아도,writer
+P00073,P00073-025,added,form,G11,비교ᄒᆞ면,writer
+P00073,P00073-036,added,form,G06,힘쓰ᄆᆡ,writer
+P00073,P00073-039,added,form,G09,것 ᄲᅮᆫ이오,writer
+P00073,P00073-041,added,form,G06,몰나 그러ᄒᆞᆫ가,writer
+P00074,P00074-006,added,form,G06,不可缺하였던 것이므로,writer
+P00074,P00074-007,added,form,G06,이리하여,writer
+P00074,P00074-007,added,form,G06,陰謀에의한것,quoted
+P00074,P00074-008,added,form,G06,없었으므로,writer
+P00074,P00074-012,added,form,G11,言明한바와 같이,writer
+P00075,P00075-001,added,form,G11,형셰로 보면,quoted
+P00075,P00075-002,added,form,G06,그런즉,quoted
+P00075,P00075-003,added,form,G06,ᄲᆡ앗겨스니,writer
+P00076,P00076-007,added,form,G11,豫想되든바와같이,writer
+P00076,P00076-014,added,form,G09,比率만으로는,writer
+P00076,P00076-015,added,form,G09,品目만으로는,writer
+P00076,P00076-020,added,form,G06,적으니만치,writer
+P00076,P00076-022,added,form,G06,잇으므로,writer
+P00077,P00077-001,added,form,G06,여좌ᄒᆞ기에,writer
+P00077,P00077-003,added,form,G06,죄가 아닌즉,quoted
+P00077,P00077-003,added,form,G06,ᄇᆡ 아닌즉,writer
+P00079,P00079-001,added,form,G06,讓與하얏스니,writer
+P00080,P00080-002,added,form,G06,興起하ᄆᆡ,writer
+P00081,P00081-001,added,form,G06,揭載ᄒᆞ얏슨즉,writer
+P00081,P00081-003,added,form,G06,然즉,writer
+P00083,P00083-001,added,form,G06,遝至ᄒᆞᆫ다 ᄒᆞᆷ으로,writer
+P00085,P00085-011,added,form,G06,에너지難으로,writer
+P00085,P00085-017,added,form,G06,그래서,writer
+P00086,P00086-006,added,form,G06,動機가되어,writer
+P00086,P00086-007,added,form,G06,휩쓸란터이라,writer
+P00086,P00086-008,added,form,G06,鞏固하여짐에따라,writer
+P00086,P00086-018,added,form,G11,前示한바와같이,writer
+P00087,P00087-004,added,form,G06,注目꺼리였던많큼,writer
+P00087,P00087-023,added,form,G12,이政策이야말로,writer
+P00088,P00088-061,added,form,G06,먹엇신즉,quoted
+P00089,P00089-021,added,form,G06,當하고잇어서,writer
+P00089,P00089-024,added,form,G06,事情으로,writer
+P00090,P00090-021,added,form,G12,당부코자하는 것은,writer
+P00091,P00091-013,added,form,G11,비교ᄒᆞ건ᄃᆡ,quoted
+P00091,P00091-050,added,form,G06,업스니,writer
+P00092,P00092-011,added,form,G06,합의했으니,reported
+P00094,P00094-004,added,form,G06,動員되었으니,writer
+P00094,P00094-015,added,form,G06,받지못하니,writer
+P00094,P00094-018,added,form,G12,理由의하나는,writer
+P00094,P00094-019,added,form,G11,앞서 말한바와같이,writer
+P00095,P00095-003,added,form,G11,論評한바,writer
+P00095,P00095-004,added,form,G06,切迫함을 따라서,writer
+P00095,P00095-010,added,form,G11,政府便으로본다면,writer
+P00096,P00096-004,added,form,G06,드러갔으로,writer
+P00096,P00096-007,added,form,G06,따라서,writer
+P00096,P00096-008,added,form,G06,있는만큼,writer
+P00096,P00096-008,added,form,G12,歸趨야말로,writer
+P00096,P00096-021,added,form,G06,强化하는데따라,writer
+P00096,P00096-021,added,form,G06,할것인즉,writer
+P00096,P00096-026,added,form,G06,것이아니매,writer
+P00097,P00097-004,added,form,G06,要請되는以上,writer
+P00097,P00097-004,added,form,G06,없는만큼,writer
+P00097,P00097-011,added,form,G06,보는것인만큼,writer
+P00097,P00097-011,added,form,G06,豫想되는만큼,writer
+P00097,P00097-014,added,form,G06,配給難에 依한,writer
+P00097,P00097-016,added,form,G06,없는만큼,writer
+P00099,P00099-014,added,form,G06,경제침체로,writer
+P00099,P00099-016,added,form,G06,그 결과,writer
+P00099,P00099-017,added,form,G06,초래한,writer
+P00100,P00100-009,added,form,G12,주된 원인이 있,writer
+P00102,P00102-003,added,form,G09,그뿐아니라,writer
+P00102,P00102-003,added,form,G11,比하야보면,writer
+P00102,P00102-005,added,form,G06,居住함으로,writer
+P00102,P00102-007,added,form,G06,當하니,writer
+P00102,P00102-007,added,form,G06,이리하야,writer
+P00102,P00102-009,added,form,G12,매어잇나니,writer
+P00105,P00105-007,added,form,G06,수도 이전으로,reported
+P00106,P00106-012,added,form,G09,不過하다,writer
+P00096,P00096-003,added,form,G06,整頓되었으니,writer
+P00079,P00079-001,added,responsibility,R2,我韓,writer
+P00079,P00079-002,added,responsibility,R2,日本人民,writer
+P00087,P00087-005,added,responsibility,R1,쏘聯과 中共,quoted
+P00088,P00088-030,added,responsibility,R3,하ᄂᆞᆯ,writer
+P00088,P00088-057,added,responsibility,R3,신명,quoted
+P00088,P00088-069,added,responsibility,R3,하ᄂᆞᆯ,writer
+P00092,P00092-005,added,responsibility,R3,박 대통령,reported
+P00092,P00092-007,added,responsibility,R1,최 씨,reported
+P00111,P00111-001,added,form,G02,듸려야 ᄒᆞᆯ 터인ᄃᆡ,writer
+P00114,P00114-007,added,form,G02,들어야할것,writer
+P00114,P00114-017,added,form,G02,是正이必要한,writer
+P00114,P00114-018,added,form,G02,檢討되어 야할,writer
+P00113,P00113-007,added,form,G01,ᄀᆡ탄치 아니 ᄒᆞ리오,writer
+P00116,P00116-007,added,form,G01,유감이지만,writer
+P00116,P00116-009,added,form,G02,전력하여야하겠으나,writer
+P00118,P00118-001,added,form,G01,豈非發達農業之急務乎,writer
+P00118,P00118-001,added,form,G01,寧非可也慨哉,writer
+P00119,P00119-031,added,form,G01,괴이치 아니ᄒᆞ나,writer
+P00120,P00120-005,added,form,G01,意義가적다할수 잇으랴,writer
+P00116,P00116-005,removed,form,G01,다룰여지가없는,writer
+P00127,P00127-012,added,form,G02,지켜야 할,writer
+P00128,P00128-002,added,form,G01,가장 중요한 것은,quoted
+P00130,P00130-006,added,form,G02,注意할必要가잇스니,writer
+P00131,P00131-008,added,form,G01,寒心할 現象이랴,writer
+P00132,P00132-022,added,form,G02,보여야한다,writer
+P00133,P00133-014,added,form,G05,없을수 없는,writer
+P00134,P00134-007,added,form,G02,들어가야한다,writer
+P00134,P00134-012,added,form,G02,容納할수없는,writer
+P00134,P00134-013,added,form,G02,粉碎할 필요를,writer
+P00134,P00134-015,added,form,G02,必要한 일이지만,writer
+P00137,P00137-007,added,form,G07,가지않으면,reported
+P00137,P00137-014,added,form,G02,전제해야 할것은,writer
+P00137,P00137-014,added,form,G02,배제할 필요가 있다,writer
+P00137,P00137-016,added,form,G02,필요하다고본다,writer
+P00138,P00138-006,added,form,G02,必要가緊切하도다,writer
+P00138,P00138-012,added,form,G02,必要한事,writer
+P00139,P00139-003,added,form,G03,試思ᄒᆞ라,quoted
+P00139,P00139-004,added,form,G02,加ᄒᆞᆯ ᄇᆡ이로다,writer
+P00139,P00139-004,added,form,G02,待ᄒᆞᆯ지나,writer
+P00140,P00140-015,removed,form,G01,必然의 勢,writer
+P00110,P00110-001,added,form,G06,公衆意見인즉,writer
+P00110,P00110-001,added,form,G06,錯認ᄒᆞᆷ이뵈얏스즉,writer
+P00110,P00110-001,added,form,G06,自因ᄒᆞ얏도다,writer
+P00111,P00111-001,added,form,G06,막아슨즉,writer
+P00111,P00111-001,added,form,G06,승쳡ᄒᆞ엿슨즉,writer
+P00113,P00113-004,added,form,G06,그런즉,writer
+P00114,P00114-003,added,form,G09,뿐만아니라,writer
+P00114,P00114-006,added,form,G11,추려보더라도,writer
+P00114,P00114-009,added,form,G11,보더라도,writer
+P00114,P00114-013,added,form,G06,事實이라,writer
+P00114,P00114-015,added,form,G06,어려웠던것이니,writer
+P00115,P00115-014,added,form,G06,水力의 不足으로,quoted
+P00115,P00115-024,added,form,G06,現象이어서,writer
+P00116,P00116-004,added,form,G09,있을뿐,writer
+P00116,P00116-008,added,form,G09,의한것뿐이라는,writer
+P00117,P00117-004,added,form,G06,對立되어있는以上,writer
+P00117,P00117-009,added,form,G06,確實視되고있는만큼,writer
+P00117,P00117-010,added,form,G06,그로인해,writer
+P00118,P00118-001,added,form,G11,比之支那農夫,writer
+P00119,P00119-073,added,form,G06,살 터이니,writer
+P00120,P00120-005,added,form,G06,되고보매,writer
+P00120,P00120-008,added,form,G11,實施方法에依하면,writer
+P00121,P00121-005,added,form,G11,취재 결과,writer
+P00121,P00121-007,added,form,G09,개정만으로,writer
+P00121,P00121-011,added,form,G06,국무조정실이니,quoted
+P00121,P00121-018,added,form,G06,이유로,writer
+P00122,P00122-004,added,form,G11,規定된바와같이,writer
+P00122,P00122-008,added,form,G09,不過한것이다,writer
+P00122,P00122-009,added,form,G09,不過한것이다,writer
+P00122,P00122-010,added,form,G06,期待할수없으니,writer
+P00122,P00122-030,added,form,G09,助長할뿐이리라,writer
+P00123,P00123-002,added,form,G09,지나지 아니 ᄒᆞ니,writer
+P00123,P00123-006,added,form,G06,될터이라,writer
+P00123,P00123-007,added,form,G06,ᄲᆡ앗길터이니,writer
+P00124,P00124-012,added,form,G06,멀어지ᄆᆡ,writer
+P00124,P00124-020,added,form,G06,쥭으라 ᄒᆞᆫ즉,writer
+P00124,P00124-047,added,form,G09,디방ᄲᅮᆫ이러니,writer
+P00124,P00124-056,added,form,G06,직희려 하ᄆᆡ,writer
+P00124,P00124-060,added,form,G06,슬혀하ᄆᆡ,writer
+P00124,P00124-069,added,form,G06,복종하ᄆᆡ,writer
+P00124,P00124-072,added,form,G06,만만ᄒᆞᄆᆡ,writer
+P00124,P00124-075,added,form,G06,즘ᄉᆡᆼᄀᆞᆺ치 ᄒᆞᄆᆡ,writer
+P00124,P00124-078,added,form,G06,못ᄒᆞᆷ을 인연하야,quoted
+P00124,P00124-083,added,form,G06,돌녀보ᄂᆡ엿스ᄆᆡ,writer
+P00124,P00124-098,added,form,G06,발달되ᄆᆡ,writer
+P00125,P00125-022,added,form,G06,아니ᄒᆞᄆᆡ,writer
+P00125,P00125-024,added,form,G06,어렵게 되ᄆᆡ,writer
+P00125,P00125-039,added,form,G06,잇셧슨즉,writer
+P00125,P00125-053,added,form,G06,모르ᄆᆡ,writer
+P00125,P00125-072,added,form,G06,노은즉,writer
+P00125,P00125-077,added,form,G06,위협ᄒᆞᆫ즉,writer
+P00125,P00125-086,added,form,G06,볼 터이니,writer
+P00126,P00126-004,added,form,G11,조사 결과,writer
+P00126,P00126-009,added,form,G06,경색으로,writer
+P00126,P00126-010,added,form,G11,감사 결과,writer
+P00126,P00126-010,added,form,G06,일정 때문에,writer
+P00126,P00126-013,added,form,G11,감사 결과,writer
+P00126,P00126-016,added,form,G11,감사 결과를 바탕으로,writer
+P00128,P00128-014,added,form,G06,포용정책으로,writer
+P00128,P00128-015,added,form,G11,보여주었듯이,writer
+P00130,P00130-003,added,form,G06,恐慌으로因하야,writer
+P00130,P00130-005,added,form,G11,点으로보면,writer
+P00131,P00131-007,added,form,G06,그結果로,writer
+P00131,P00131-013,added,form,G11,報道된바와같이,writer
+P00131,P00131-016,added,form,G12,야말로,writer
+P00131,P00131-017,added,form,G06,充當한다고 하니,writer
+P00132,P00132-004,added,form,G11,말에의하면,writer
+P00132,P00132-007,added,form,G11,들어보면,writer
+P00132,P00132-012,added,form,G12,摘發이야말로,writer
+P00133,P00133-013,added,form,G09,더해갈뿐이다,writer
+P00133,P00133-017,added,form,G09,갈뿐이다,writer
+P00134,P00134-007,added,form,G06,韓國人이어서,writer
+P00134,P00134-011,added,form,G10,드러내는 것이라,writer
+P00134,P00134-015,added,form,G06,모르니,writer
+P00135,P00135-005,added,form,G06,판결로,writer
+P00137,P00137-005,added,form,G06,누적으로,writer
+P00137,P00137-007,added,form,G06,그래서,writer
+P00137,P00137-007,added,form,G06,갈등요인이,writer
+P00137,P00137-019,added,form,G06,요인이 된다면,writer
+P00138,P00138-005,added,form,G06,出한바이라,writer
+P00139,P00139-001,added,form,G06,深허ᄆᆡ,writer
+P00139,P00139-003,added,form,G06,結果로,writer
+P00140,P00140-008,added,form,G06,必要에依한,writer
+P00140,P00140-010,added,form,G06,느끼게되매,writer
+P00107,P00107-007,added,responsibility,R1,,writer
+P00107,P00107-008,added,responsibility,R1,,writer
+P00107,P00107-013,added,responsibility,R1,상당수 의원들,writer
+P00109,P00109-005,added,responsibility,R6,김희중 전 대통령부속실장,reported
+P00109,P00109-011,added,responsibility,R3,,writer
+P00121,P00121-010,added,responsibility,R1,식품의약품안전처 당국자,writer
+P00124,P00124-074,added,responsibility,R1,,writer
+P00124,P00124-084,added,responsibility,R3,,writer
+P00125,P00125-030,added,responsibility,R7,쳥국,writer
+P00126,P00126-005,added,responsibility,R3,서울시,writer
+P00127,P00127-020,added,responsibility,R1,우리 선수와 임원,writer
+P00127,P00127-023,added,responsibility,R1,미국 어느 TV방송,writer
+P00132,P00132-008,added,responsibility,R1,高位層,writer
+P00132,P00132-013,added,responsibility,R3,,writer
+P00134,P00134-003,added,responsibility,R3,日本政府,writer
+P00137,P00137-010,added,responsibility,R5,,writer
+P00139,P00139-006,added,responsibility,R2,關東,writer
+P00141,P00141-003,added,form,G07,나서면,writer
+P00144,P00144-024,added,form,G02,책임을져야할,writer
+P00146,P00146-016,added,form,G01,분통한일,writer
+P00146,P00146-011,removed,form,G01,瞬間的이었다,writer
+P00147,P00147-005,added,form,G02,받아야 하는데도,writer
+P00148,P00148-013,added,form,G02,져야 할것,writer
+P00148,P00148-013,added,form,G05,不可避의일,writer
+P00150,P00150-013,added,form,G07,不然한境遇는,quoted
+P00152,P00152-002,added,form,G01,可歎이리오,writer
+P00156,P00156-006,added,form,G02,提出되어야 한다,reported
+P00156,P00156-011,added,form,G02,邁進해야될,writer
+P00156,P00156-013,added,form,G01,當然할것이아닌가,writer
+P00157,P00157-003,added,form,G02,自律化해야한다,reported
+P00157,P00157-012,added,form,G02,고려해보아야할,writer
+P00160,P00160-010,added,form,G02,뒀어야 한다,writer
+P00161,P00161-010,added,form,G01,合當치못하며,writer
+P00162,P00162-007,added,form,G02,淸廉潔白해야되고,writer
+P00162,P00162-007,added,form,G02,보여주어야할,writer
+P00162,P00162-010,added,form,G01,개탄스럽지,writer
+P00162,P00162-011,added,form,G02,감시해야할,writer
+P00163,P00163-018,added,form,G02,指摘돼야할것,writer
+P00167,P00167-008,added,form,G02,필요하다,quoted
+P00171,P00171-012,added,form,G01,허약하다고,writer
+P00171,P00171-018,added,form,G01,아쉽다하지,writer
+P00171,P00171-021,added,form,G02,돼야할,writer
+P00173,P00173-021,added,form,G02,잇어서안될것,writer
+P00174,P00174-003,added,form,G02,增加되어야할,writer
+P00174,P00174-008,added,form,G02,必要하지만,writer
+P00175,P00175-007,added,form,G02,필요가 있다,quoted
+P00155,P00155-012,added,form,G07,發生하면,writer
+P00141,P00141-008,added,form,G09,EBS뿐이다,writer
+P00142,P00142-004,removed,form,G12,此何故이뇨,writer
+P00142,P00142-006,added,form,G06,退職을命함으로,writer
+P00142,P00142-007,added,form,G06,助치아니하야,writer
+P00142,P00142-007,added,form,G06,力作者의所有이니,writer
+P00143,P00143-008,added,form,G11,살펴보면,writer
+P00144,P00144-004,added,form,G06,출범한이상,writer
+P00145,P00145-015,added,form,G11,處地로보아,writer
+P00146,P00146-005,added,form,G12,느끼는것은,writer
+P00146,P00146-016,added,form,G06,繼續되고있으니,writer
+P00148,P00148-009,added,form,G06,딸어서,writer
+P00149,P00149-012,added,form,G11,생각할 때,writer
+P00149,P00149-015,added,form,G06,와해됨으로써,writer
+P00150,P00150-006,added,form,G06,手腕에 依하는것,writer
+P00152,P00152-001,added,form,G06,之下矣니,writer
+P00152,P00152-002,added,form,G06,詣闕故로,reported
+P00152,P00152-002,added,form,G06,不能知之矣니,writer
+P00153,P00153-001,added,form,G06,愛生命이어니,writer
+P00153,P00153-001,added,form,G06,愛金錢이어니,writer
+P00153,P00153-001,added,form,G06,愛妻子어니,writer
+P00153,P00153-001,added,form,G06,愛同胞어니,writer
+P00153,P00153-001,added,form,G06,愛國家어니,writer
+P00153,P00153-002,added,form,G06,以此(琴)而殺身,writer
+P00153,P00153-002,added,form,G06,以此(鶴)而亡國,writer
+P00154,P00154-006,added,form,G09,이 아닌,writer
+P00154,P00154-011,added,form,G06,이로 인한,writer
+P00155,P00155-006,added,form,G11,想到할時,writer
+P00155,P00155-008,added,form,G11,생각할때,writer
+P00155,P00155-008,added,form,G06,不注意인만큼,writer
+P00155,P00155-012,added,form,G11,생각하면,writer
+P00155,P00155-012,added,form,G06,不可缺의것이니,writer
+P00155,P00155-013,added,form,G06,遺憾視되는바이니,writer
+P00156,P00156-021,added,form,G06,세운以上,writer
+P00157,P00157-005,added,form,G06,이유로,writer
+P00158,P00158-005,added,form,G09,喚起하여슬뿐만 아니라,writer
+P00158,P00158-006,added,form,G12,看過치 못할 者는,writer
+P00158,P00158-008,added,form,G06,然則,quoted
+P00158,P00158-011,added,form,G09,그뿐만 아니라,quoted
+P00158,P00158-013,added,form,G06,立하얏슨즉,quoted
+P00158,P00158-030,added,form,G09,人類뿐 아니라,writer
+P00159,P00159-009,added,form,G11,우리가 보기에는,writer
+P00160,P00160-007,added,form,G09,수사는 물론이고,writer
+P00160,P00160-009,added,form,G10,뜻이 아니겠는가,writer
+P00161,P00161-010,added,form,G06,人口增殖으로因하야,writer
+P00161,P00161-010,added,form,G06,取할수밧게업스니,writer
+P00161,P00161-010,added,form,G06,然則,writer
+P00161,P00161-010,added,form,G10,萬國의公道라,writer
+P00162,P00162-015,added,form,G06,코미숀에서 비롯,writer
+P00163,P00163-015,added,form,G06,이로인한,writer
+P00163,P00163-015,added,form,G06,않을수없는 以上,writer
+P00163,P00163-015,added,form,G11,감안할때,writer
+P00163,P00163-016,added,form,G11,볼때,writer
+P00165,P00165-001,added,form,G06,왕왕히 잇슨즉,writer
+P00169,P00169-013,added,form,G06,採用의 結果,writer
+P00170,P00170-011,added,form,G12,調節하느냐에있다,writer
+P00170,P00170-014,added,form,G12,하자는데에있지,writer
+P00171,P00171-004,added,form,G12,현안안건은 다름아닌,writer
+P00174,P00174-003,added,form,G06,大計劃에因한,writer
+P00174,P00174-008,added,form,G06,收集될터이므로,writer
+P00176,P00176-014,added,form,G10,恒常反覆하는,quoted
+P00157,P00157-003,added,form,G06,이에 따라,writer
+P00162,P00162-003,added,form,G11,報道된바와같이,writer
+P00143,P00143-018,added,responsibility,R3,二千萬民衆,writer
+P00146,P00146-022,added,responsibility,R2,政治,writer
+P00150,P00150-006,added,responsibility,R7,伊太利,writer
+P00152,P00152-003,added,responsibility,R7,此兩會,writer
+P00158,P00158-016,added,responsibility,R3,,writer
+P00158,P00158-022,added,responsibility,R3,,writer
+P00162,P00162-015,added,responsibility,R3,國家公務員,writer
+P00162,P00162-019,added,responsibility,R6,業者,writer
+P00163,P00163-020,added,responsibility,R1,,writer
+P00175,P00175-019,added,responsibility,R10,장차관,writer
+P00178,P00178-009,added,form,G02,必要한 것이다,writer
+P00178,P00178-028,added,form,G02,해야할,writer
+P00180,P00180-028,added,form,G02,분석되어야 할,writer
+P00182,P00182-004,added,form,G01,높게 평가한다,quoted
+P00182,P00182-013,added,form,G01,최선의 조치,quoted
+P00182,P00182-017,added,form,G01,당연한 의무다,writer
+P00185,P00185-005,added,form,G07,되는날이면,writer
+P00187,P00187-016,added,form,G02,安息할必要,writer
+P00188,P00188-009,added,form,G02,기용해야 한다,reported
+P00188,P00188-016,added,form,G02,척결해야 할,writer
+P00190,P00190-064,added,form,G03,인도ᄒᆞ여 쥬라,quoted
+P00192,P00192-005,added,form,G02,필요한 일이라고,writer
+P00192,P00192-010,added,form,G07,蔓延하는경우에는,writer
+P00194,P00194-020,added,form,G01,가장 重要한手段,writer
+P00195,P00195-009,added,form,G02,뻗쳤어야할,writer
+P00195,P00195-017,added,form,G05,도리없는 일,writer
+P00195,P00195-022,added,form,G02,受容해야할,writer
+P00196,P00196-006,added,form,G05,不得已한 措置,writer
+P00197,P00197-020,added,form,G02,해야 할 일이다,writer
+P00198,P00198-015,added,form,G02,맡겨야 할,writer
+P00198,P00198-020,added,form,G07,나서면,quoted
+P00199,P00199-005,removed,form,G01,時急히 必要한일,writer
+P00199,P00199-005,added,form,G02,時急히 必要한일,writer
+P00199,P00199-006,added,form,G01,조흔일,writer
+P00199,P00199-018,added,form,G07,設置하여야할것이면,writer
+P00204,P00204-003,added,form,G03,要請될줄안다,writer
+P00204,P00204-011,added,form,G05,쓰지않을수없는,writer
+P00204,P00204-011,added,form,G05,안사쓸수없으니,writer
+P00206,P00206-018,removed,form,G01,더욱 必要하도다,writer
+P00206,P00206-018,added,form,G02,더욱 必要하도다,writer
+P00206,P00206-029,added,form,G07,不平이 잇스면,writer
+P00207,P00207-002,added,form,G07,잇슨즉 귀,writer
+P00208,P00208-007,added,form,G02,모범해야할,writer
+P00209,P00209-009,added,form,G02,해결해야 할,writer
+P00209,P00209-012,added,form,G02,필요하다,reported
+P00210,P00210-001,added,form,G01,此固甚善,writer
+P00213,P00213-003,added,form,G02,받들어야 할,writer
+P00213,P00213-013,added,form,G02,尊重해야 한다,quoted
+P00213,P00213-014,added,form,G02,注目해야 할,writer
+P00180,P00180-022,added,form,G09,가증스러울 뿐이다,writer
+P00184,P00184-005,added,form,G06,바인즉,writer
+P00184,P00184-006,added,form,G11,想及하면,writer
+P00184,P00184-013,added,form,G06,못할것이니,writer
+P00186,P00186-004,added,form,G06,따라서 이에링크,writer
+P00186,P00186-010,added,form,G12,가問題이다,writer
+P00187,P00187-015,added,form,G11,어린이들을볼때에,writer
+P00187,P00187-021,added,form,G06,벗어나지못하게되는것이니,writer
+P00188,P00188-013,added,form,G12,인사의 원인을,reported
+P00191,P00191-007,added,form,G06,따라서,writer
+P00191,P00191-012,added,form,G06,이므로,writer
+P00191,P00191-014,added,form,G11,上述한바와 같이,writer
+P00192,P00192-011,added,form,G06,때문에,writer
+P00192,P00192-014,added,form,G06,말미암은,writer
+P00193,P00193-003,added,form,G06,嚆矢니,writer
+P00194,P00194-013,added,form,G12,焦點이,writer
+P00196,P00196-002,added,form,G11,昨報된 바와같이,writer
+P00197,P00197-003,added,form,G06,이에 따라,writer
+P00197,P00197-006,added,form,G06,이유에서,writer
+P00198,P00198-013,added,form,G10,꼴 아닌가,writer
+P00198,P00198-022,added,form,G06,무지(無知) 탓,writer
+P00199,P00199-008,added,form,G06,形便에잇으니,writer
+P00200,P00200-012,added,form,G11,우에 말한바와 같이,writer
+P00202,P00202-004,added,form,G06,長期化하는데 따라서,writer
+P00202,P00202-005,added,form,G06,使用制限으로因한,writer
+P00202,P00202-007,added,form,G06,그래서,writer
+P00203,P00203-005,added,form,G06,따라서,writer
+P00203,P00203-006,added,form,G12,根本原因이아니냐,writer
+P00204,P00204-003,added,form,G06,結果를 招來한,writer
+P00204,P00204-004,added,form,G06,禁止까지한 結果가,writer
+P00204,P00204-007,added,form,G06,감추게한덕택에,writer
+P00205,P00205-006,added,form,G06,그래서,writer
+P00205,P00205-007,added,form,G06,由來 한것,writer
+P00206,P00206-006,added,form,G12,併合의 理由는,reported
+P00208,P00208-019,removed,form,G06,정성으로할수없는,writer
+P00209,P00209-018,added,form,G06,갈등으로 인한,writer
+P00209,P00209-020,added,form,G06,장기화로,writer
+P00210,P00210-001,added,form,G10,生命之係關也,writer
+P00210,P00210-001,added,form,G10,億年之洪業也,writer
+P00212,P00212-004,added,form,G10,言其氣局也,writer
+P00213,P00213-006,added,form,G06,그래서,writer
+P00178,P00178-020,added,form,G09,지나지 못하는,writer
+P00179,P00179-009,added,form,G11,조사한 결과,writer
+P00180,P00180-004,added,responsibility,R1,北韓軍,writer
+P00180,P00180-020,added,responsibility,R6,참모들,writer
+P00190,P00190-052,added,responsibility,R6,원,quoted
+P00191,P00191-017,added,responsibility,R6,히틀러首相,writer
+P00194,P00194-006,added,responsibility,R1,몰로토프,writer
+P00194,P00194-016,added,responsibility,R2,自由陣營,writer
+P00198,P00198-023,added,responsibility,R9,,writer
+P00198,P00198-024,added,responsibility,R9,,writer
+P00201,P00201-016,added,responsibility,H,非自民지도자들,reported
+P00203,P00203-013,added,responsibility,R3,官權,writer
+P00204,P00204-015,added,responsibility,R6,業者,writer
+P00209,P00209-009,added,responsibility,R2,,writer
+P00211,P00211-020,removed,responsibility,R4,사법부,writer
+P00215,P00215-019,added,form,G01,當然치아니할까,writer
+P00216,P00216-003,added,form,G07,若三年,writer
+P00219,P00219-018,removed,form,G01,분명하다,writer
+P00222,P00222-004,added,form,G02,올려야 한다,reported
+P00222,P00222-004,added,form,G01,일리가 있다,writer
+P00222,P00222-017,removed,form,G01,두말할 필요도 없다,writer
+P00223,P00223-002,added,form,G02,宜其十分着力,writer
+P00227,P00227-015,added,form,G02,가속시켜야 할,writer
+P00228,P00228-001,added,form,G07,어김이 잇스면,writer
+P00228,P00228-002,added,form,G07,잇시면,writer
+P00229,P00229-020,added,form,G02,고처야 된다,quoted
+P00231,P00231-003,removed,form,G02,養成ᄒᆞᆯ지어다,writer
+P00231,P00231-003,added,form,G03,養成ᄒᆞᆯ지어다,writer
+P00232,P00232-005,added,form,G02,추진해야 할,writer
+P00233,P00233-015,removed,form,G01,明白한일이다,writer
+P00236,P00236-014,removed,form,G01,확실하다,writer
+P00237,P00237-005,added,form,G07,원할 경우,reported
+P00237,P00237-015,added,form,G03,취해 달라,quoted
+P00243,P00243-013,removed,form,G01,두말할 나위 없다,writer
+P00243,P00243-015,added,form,G01,분명 善이지만,writer
+P00244,P00244-005,added,form,G07,諒解없이는,writer
+P00246,P00246-006,removed,form,G02,大同團結할지어다,writer
+P00246,P00246-006,added,form,G03,大同團結할지어다,writer
+P00246,P00246-007,removed,form,G02,거룩할지어다,writer
+P00246,P00246-007,added,form,G03,거룩할지어다,writer
+P00246,P00246-007,removed,form,G02,純潔할지어다,writer
+P00246,P00246-007,added,form,G03,純潔할지어다,writer
+P00247,P00247-010,added,form,G02,유의해야할,writer
+P00249,P00249-008,removed,form,G01,말할것도 없다,writer
+P00249,P00249-013,added,form,G05,不可避의 方向,writer
+P00249,P00249-017,added,form,G05,아니면 아닐것이다,writer
+P00215,P00215-016,added,form,G10,다시말하면,writer
+P00215,P00215-022,added,form,G06,따라서,writer
+P00216,P00216-002,added,form,G06,然則政府가,writer
+P00216,P00216-003,added,form,G10,推入ᄒᆞᆷ이 아닌가,writer
+P00216,P00216-003,added,form,G06,然則人民이,writer
+P00216,P00216-005,added,form,G10,入ᄒᆞᆷ이 아닌가,writer
+P00217,P00217-058,added,form,G06,업슨즉,writer
+P00218,P00218-015,added,form,G11,식견으로 보아서,writer
+P00219,P00219-003,added,form,G06,결정한 결과다,writer
+P00219,P00219-010,added,form,G09,바랄 뿐이다,writer
+P00222,P00222-021,added,form,G06,무상보육 실시로,writer
+P00223,P00223-002,added,form,G06,居然可見이니,writer
+P00226,P00226-001,added,form,G11,인지기능검사 결과,writer
+P00230,P00230-011,added,form,G06,호기심에서 비롯된,writer
+P00234,P00234-013,added,form,G10,原則은아니다,writer
+P00237,P00237-007,added,form,G06,북한 정권으로 인해,writer
+P00237,P00237-007,added,form,G11,크기로 보면,writer
+P00239,P00239-001,added,form,G10,競爭之性質이오,writer
+P00239,P00239-001,added,form,G10,競爭之器具로,writer
+P00241,P00241-011,added,form,G06,골돌한나머지,writer
+P00241,P00241-011,added,form,G06,위한나머지,writer
+P00242,P00242-055,added,form,G11,일을 보니,writer
+P00243,P00243-012,added,form,G11,투자쪽에서 보아도,writer
+P00244,P00244-008,added,form,G09,蘇聯뿐이라는,reported
+P00244,P00244-020,added,form,G06,接近에依하야,reported
+P00244,P00244-022,added,form,G06,二中全會의結果,reported
+P00245,P00245-002,added,form,G06,상황이 바뀜에 따라,writer
+P00245,P00245-010,added,form,G06,결과하였다,writer
+P00245,P00245-018,added,form,G06,확대에따라,writer
+P00245,P00245-027,added,form,G12,당부하고자 하는것은,writer
+P00247,P00247-014,added,form,G12,단점으로 지적된것이,writer
+P00247,P00247-020,added,form,G12,당부하고 싶은것은,writer
+P00249,P00249-013,added,form,G11,國際性으로 보아서,writer
+P00215,P00215-016,added,form,G06,미칠것이니,quoted
+P00222,P00222-017,added,form,G06,이에 따른,writer
+P00223,P00223-002,added,form,G06,非止一二인즉,writer
+P00223,P00223-002,added,form,G06,所共憎惡인즉,writer
+P00227,P00227-004,added,form,G06,이에 따른,writer
+P00228,P00228-001,added,form,G11,ᄯᅳᆺ슬 보니,writer
+P00229,P00229-021,added,form,G06,말미암아,writer
+P00236,P00236-018,added,form,G09,축소만으로,writer
+P00241,P00241-002,added,form,G09,지나지않는,writer
+P00245,P00245-025,added,form,G11,규정하고있는바와 같이,writer
+P00246,P00246-002,added,form,G10,社會更新의生命이라,writer
+P00249,P00249-013,added,form,G10,다시말하면,writer
+P00249,P00249-020,added,form,G10,意味하는것임,writer
+P00221,P00221-017,added,responsibility,R3,,writer
+P00232,P00232-019,added,responsibility,R5,정치권 낙하산,quoted
+P00236,P00236-013,added,responsibility,R2,대통령,writer
+P00237,P00237-001,added,responsibility,H,김정일,reported
+P00237,P00237-004,added,responsibility,H,북한,reported
+P00241,P00241-024,added,responsibility,R5,政治의貧困,writer
+P00242,P00242-041,added,responsibility,R1,,reported
+P00244,P00244-011,added,responsibility,R1,獨逸側,writer
+P00248,P00248-012,added,responsibility,R5,기성 정치권,writer
+P00253,P00253-007,added,form,G03,해달라고 주장,reported
+P00253,P00253-007,removed,form,G01,의심할 餘地는 없을것,writer
+P00253,P00253-012,added,form,G05,도리밖에없지않은가,writer
+P00253,P00253-020,removed,form,G01,다툴餘地는 없을,writer
+P00254,P00254-003,added,form,G03,促求하는한편,reported
+P00254,P00254-005,removed,form,G01,말할必要조차없다,writer
+P00255,P00255-003,added,form,G03,반영하자고,reported
+P00255,P00255-006,added,form,G03,나눠주자고,reported
+P00256,P00256-008,added,form,G01,公明한 指示,writer
+P00256,P00256-012,removed,form,G01,贅言할必要도 없는,writer
+P00256,P00256-021,added,form,G01,무엇보다도 重要한,writer
+P00258,P00258-003,added,form,G01,유죠ᄒᆞᆫ 일,writer
+P00260,P00260-018,removed,form,G01,明若觀火다,writer
+P00261,P00261-021,added,form,G02,備置할 必要가 잇는,writer
+P00264,P00264-004,removed,form,G01,두말할것도 없는,writer
+P00264,P00264-008,added,form,G02,仲裁하여야할,writer
+P00265,P00265-014,added,form,G01,時急한任務,writer
+P00265,P00265-018,added,form,G02,더많어야할,writer
+P00269,P00269-012,added,form,G03,요구하고있다,reported
+P00269,P00269-013,added,form,G02,해야할 課題,writer
+P00269,P00269-014,removed,form,G01,分明하다,writer
+P00274,P00274-004,added,form,G03,받으라고,reported
+P00274,P00274-005,added,form,G03,바라지만,writer
+P00274,P00274-013,added,form,G01,무엇보다 중요한,writer
+P00275,P00275-003,added,form,G07,않고서는,writer
+P00275,P00275-014,removed,form,G01,贅言을 待할 일이아니다,writer
+P00276,P00276-002,removed,form,G02,必避ᄒᆞᆯ지어다,quoted
+P00276,P00276-002,added,form,G03,必避ᄒᆞᆯ지어다,quoted
+P00276,P00276-002,added,form,G02,必要ᄒᆞᆫ거슨,quoted
+P00278,P00278-006,removed,form,G01,두말할 必要조차,writer
+P00278,P00278-010,removed,form,G01,明若觀火한,writer
+P00281,P00281-026,added,form,G02,ᄇᆡ화야 ᄒᆞᆯ,reported
+P00281,P00281-046,added,form,G03,금ᄒᆞ쟈는,reported
+P00281,P00281-061,removed,form,G02,말지어다,writer
+P00281,P00281-061,added,form,G03,말지어다,writer
+P00283,P00283-010,added,form,G01,現實的인妥協策,writer
+P00285,P00285-005,added,form,G03,呼訴할事를勸告,reported
+P00286,P00286-004,removed,form,G01,두말할것도 없이,writer
+P00251,P00251-017,added,form,G12,보다 큰뜻이 있다,writer
+P00251,P00251-018,added,form,G10,公職者像이 아니겠는가,writer
+P00252,P00252-002,added,form,G10,曠世恩澤이오千載休期라,writer
+P00252,P00252-002,added,form,G06,又有ᄒᆞ심으로,writer
+P00254,P00254-017,added,form,G10,"""는것으로밖에 생각되지않는다",writer
+P00255,P00255-005,added,form,G06,영업시간 제한으로 인한,quoted
+P00256,P00256-013,removed,form,G06,指導하므로써,writer
+P00256,P00256-013,added,form,G06,삼어온 남어지,writer
+P00256,P00256-016,added,form,G09,하믈며,writer
+P00256,P00256-025,added,form,G12,重大意義가 잇는것,writer
+P00259,P00259-011,added,form,G10,便宜上問題가 아니겟는가,writer
+P00259,P00259-014,added,form,G06,結果를 招來하게,writer
+P00259,P00259-014,added,form,G11,全體로치면,writer
+P00260,P00260-022,added,form,G10,角逐塲이다,writer
+P00261,P00261-023,added,form,G12,一言할것은,writer
+P00262,P00262-006,added,form,G06,原因으로하는바가,writer
+P00262,P00262-006,added,form,G06,싸고도는이만큼,writer
+P00262,P00262-013,added,form,G06,討議한 結果,writer
+P00262,P00262-014,added,form,G06,樹立할것이니,writer
+P00263,P00263-005,added,form,G06,豫想되는터이니,writer
+P00263,P00263-006,added,form,G06,亂打되고잇는지라,writer
+P00263,P00263-018,added,form,G09,貿易管理만으로도,writer
+P00264,P00264-005,added,form,G06,狀態인즉,writer
+P00265,P00265-008,added,form,G10,다시말하면,writer
+P00265,P00265-014,added,form,G12,時急한任務가아닐수없다,writer
+P00266,P00266-006,added,form,G06,下로 因하야,writer
+P00266,P00266-008,added,form,G06,理由로 삼는,writer
+P00266,P00266-011,added,form,G11,이러케생각해 보든지,writer
+P00266,P00266-015,added,form,G10,合理化가 아닐까,writer
+P00267,P00267-009,added,form,G06,볼수잇는것이매,writer
+P00267,P00267-010,added,form,G06,事實인즉,writer
+P00267,P00267-015,added,form,G11,汎國際的으로 보면,writer
+P00268,P00268-010,added,form,G11,이러케 생각할때에,writer
+P00270,P00270-003,added,form,G06,手段의 結果가,writer
+P00270,P00270-003,added,form,G11,擧證言之면,writer
+P00272,P00272-002,added,form,G06,無大於健忘이니,writer
+P00273,P00273-004,added,form,G11,消息을종合하면,writer
+P00273,P00273-009,added,form,G11,立場에서 公正한判斷을내릴때에,writer
+P00273,P00273-023,added,form,G11,政治倫理上으로 보아,writer
+P00273,P00273-024,added,form,G11,威信을 보아서도,writer
+P00275,P00275-018,added,form,G11,史的過程으로보아,writer
+P00276,P00276-001,added,form,G12,確著ᄒᆞᆫ거슨,writer
+P00277,P00277-006,added,form,G06,무서워하는남어지에,writer
+P00277,P00277-008,added,form,G12,煩悶이 잇다,writer
+P00278,P00278-008,added,form,G06,占領政策으로,writer
+P00278,P00278-008,added,form,G06,德分으로,writer
+P00280,P00280-004,added,form,G06,즁ᄒᆞᆫ즉,writer
+P00280,P00280-033,added,form,G06,업슨즉,writer
+P00280,P00280-039,added,form,G06,잇기에,quoted
+P00280,P00280-048,added,form,G06,수 업셔,quoted
+P00280,P00280-060,added,form,G11,것을 보면,writer
+P00281,P00281-010,added,form,G06,그런즉,writer
+P00281,P00281-012,added,form,G06,모른즉,writer
+P00281,P00281-038,added,form,G06,못하ᄆᆡ,writer
+P00282,P00282-001,added,form,G06,改定홈으로ᄡᅥ,writer
+P00282,P00282-001,added,form,G06,甚大ᄒᆞᆫ 즉,writer
+P00283,P00283-017,added,form,G06,可望이있는것이니,writer
+P00284,P00284-004,added,form,G06,돌발사태에 의해,writer
+P00285,P00285-003,added,form,G11,論할진대,writer
+P00285,P00285-004,added,form,G06,如此한結果,writer
+P00285,P00285-004,added,form,G06,大憲章으로하는結果,writer
+P00286,P00286-015,added,form,G06,따라서,writer
+P00286,P00286-015,added,form,G06,그結果로,writer
+P00286,P00286-020,added,form,G06,容易한것이니,writer
+P00286,P00286-021,added,form,G06,것인즉,writer
+P00251,P00251-011,added,responsibility,R1,고위공직자와 정치인들,reported
+P00254,P00254-011,added,responsibility,R3,共產主義者들,writer
+P00256,P00256-014,added,responsibility,R3,支那軍,writer
+P00259,P00259-015,added,responsibility,R3,,writer
+P00260,P00260-006,added,responsibility,R3,英國,writer
+P00264,P00264-005,added,responsibility,R1,伊國側,writer
+P00268,P00268-004,added,responsibility,R2,新勢力,writer
+P00284,P00284-021,added,responsibility,R3,정치테러리즘,writer
+P00288,P00288-015,added,form,G05,免치못할것이며,writer
+P00288,P00288-016,added,form,G01,不當한 暴利이다,writer
+P00290,P00290-024,added,form,G01,合理的 제안인것이다,writer
+P00292,P00292-020,added,form,G07,貯蓄시킨다든지하면,writer
+P00295,P00295-003,added,form,G02,이룩해야 한다는,reported
+P00297,P00297-012,added,form,G02,必要하거니와,writer
+P00297,P00297-017,added,form,G02,宜當히 行해야할,writer
+P00298,P00298-018,added,form,G07,즁에 들어가면,writer
+P00305,P00305-050,added,form,G07,디경에 가면,writer
+P00307,P00307-003,added,form,G07,늘일이 업스면,writer
+P00308,P00308-005,added,form,G07,甚하면,writer
+P00312,P00312-006,added,form,G02,向上식혀야 할處地,writer
+P00313,P00313-001,added,form,G07,果不能於扶顚濟危之責則,writer
+P00314,P00314-008,added,form,G01,딱하게 되엇다,writer
+P00314,P00314-010,added,form,G03,最少限度의 要求,writer
+P00315,P00315-003,added,form,G02,협의가 필요한데,reported
+P00318,P00318-014,added,form,G02,維持하지안흐면 아니되도록,writer
+P00320,P00320-005,added,form,G02,保障해야된다는,reported
+P00297,P00297-010,removed,form,G05,아닌것이 없다,writer
+P00287,P00287-008,added,form,G06,말미암은,writer
+P00287,P00287-010,added,form,G06,促進시키고저 하는것이매,writer
+P00287,P00287-010,added,form,G06,이니만큼,writer
+P00287,P00287-015,added,form,G06,政策에 依하야,writer
+P00288,P00288-011,added,form,G06,꺾어놓앗는지라,writer
+P00288,P00288-012,added,form,G11,綜合하여 생각할 때에,writer
+P00288,P00288-014,added,form,G11,생각할 때에,writer
+P00288,P00288-016,added,form,G10,奸策이니,writer
+P00290,P00290-021,added,form,G09,있을 뿐이다,writer
+P00291,P00291-019,added,form,G06,傳햇 슴으로,writer
+P00292,P00292-010,added,form,G11,瞥見하면,writer
+P00292,P00292-017,added,form,G10,換言하면,writer
+P00293,P00293-010,added,form,G06,비롯되는것일,writer
+P00294,P00294-010,added,form,G06,占한것인만큼,writer
+P00294,P00294-011,added,form,G11,견주어 생각할때엔,writer
+P00297,P00297-012,added,form,G06,따라서,writer
+P00298,P00298-019,added,form,G06,잡힐지니,writer
+P00298,P00298-028,added,form,G06,업슨즉,writer
+P00298,P00298-030,added,form,G10,쳔ᄃᆡᄒᆞ는 ᄇᆡ오,writer
+P00298,P00298-035,added,form,G06,도을 거시니,writer
+P00298,P00298-059,added,form,G06,못ᄒᆞ얏스니,writer
+P00300,P00300-004,added,form,G06,基礎로하는지라,writer
+P00300,P00300-004,added,form,G06,維持되므로써,writer
+P00300,P00300-007,added,form,G06,이르러있으니,writer
+P00300,P00300-020,added,form,G09,어찌그뿐이리요,writer
+P00300,P00300-024,added,form,G09,肥□케할뿐이라,writer
+P00300,P00300-025,added,form,G06,것이매,writer
+P00300,P00300-026,removed,form,G10,깊다고도할수있는,writer
+P00301,P00301-004,added,form,G10,卽,writer
+P00301,P00301-011,added,form,G10,結果라고 볼수잇는,writer
+P00305,P00305-028,added,form,G06,ᄒᆡᆼᄒᆞ엿슨즉,writer
+P00305,P00305-031,added,form,G06,업슨즉,writer
+P00305,P00305-063,added,form,G06,당ᄒᆞᆷ으로,writer
+P00306,P00306-004,added,form,G12,我一心에 在ᄒᆞ고,writer
+P00306,P00306-004,added,form,G12,我一心에 在ᄒᆞ고,writer
+P00306,P00306-004,added,form,G12,我一心에 在ᄒᆞ니,writer
+P00307,P00307-002,added,form,G06,업슨즉,writer
+P00307,P00307-004,added,form,G06,ᄆᆞᆺ긴즉 ᄌᆞ연히,writer
+P00308,P00308-002,added,form,G06,함으로써,reported
+P00310,P00310-003,added,form,G06,轉移間事니,writer
+P00311,P00311-007,added,form,G09,咀呪할뿐이니,writer
+P00311,P00311-007,added,form,G06,咀呪할뿐이니엇지,writer
+P00311,P00311-007,added,form,G06,無할것이니따라,writer
+P00311,P00311-008,added,form,G06,所有함으로特秀한,writer
+P00311,P00311-008,added,form,G06,自家利益때문에,writer
+P00311,P00311-008,added,form,G06,所有치못함으로奴僕과,writer
+P00311,P00311-008,added,form,G06,確定이되지아니함으로,writer
+P00311,P00311-008,added,form,G06,따라셔怠惰의,writer
+P00311,P00311-009,added,form,G09,威脅할뿐이니,writer
+P00312,P00312-004,added,form,G06,退步되고 마는것이니,writer
+P00312,P00312-008,added,form,G06,貢獻케되는것이니,writer
+P00312,P00312-010,added,form,G06,是認할수없는 바이니,writer
+P00314,P00314-010,added,form,G06,急迫하게되엇으니,writer
+P00316,P00316-016,added,form,G06,벌어지니,writer
+P00317,P00317-002,added,form,G06,記者所以,writer
+P00317,P00317-002,added,form,G09,太學而已,writer
+P00318,P00318-004,added,form,G06,勃發하엿는지라,writer
+P00318,P00318-017,added,form,G06,되어잇는터이라,writer
+P00319,P00319-005,added,form,G10,不知하는者오,writer
+P00319,P00319-005,added,form,G06,그로因하야,writer
+P00319,P00319-005,added,form,G10,오메가」라함이可하도다,writer
+P00319,P00319-006,added,form,G06,道가遠한지라,writer
+P00319,P00319-006,added,form,G09,아니로다오즉勇하고,writer
+P00319,P00319-007,added,form,G06,覺悟하얏슬터이니,writer
+P00319,P00319-009,added,form,G09,不過하나,writer
+P00320,P00320-019,added,form,G06,따라서는,writer
+P00320,P00320-023,added,form,G06,못하였으니,writer
+P00321,P00321-010,added,form,G10,계통감사의 하나다,writer
+P00293,P00293-023,added,form,G12,아쉬운 것은,writer
+P00304,P00304-013,added,form,G12,놀라운것은,writer
+P00289,P00289-021,added,responsibility,R6,政府,writer
+P00294,P00294-007,added,responsibility,R3,外地,quoted
+P00294,P00294-021,added,responsibility,R3,,writer
+P00295,P00295-014,added,responsibility,R12,이 최고위원,writer
+P00295,P00295-019,removed,responsibility,R1,박 씨,writer
+P00295,P00295-019,added,responsibility,R6,박 씨,writer
+P00295,P00295-019,added,responsibility,R3,,writer
+P00296,P00296-002,added,responsibility,R6,북한,writer
+P00296,P00296-011,added,responsibility,R6,북,writer
+P00296,P00296-012,added,responsibility,R6,북한,writer
+P00296,P00296-022,added,responsibility,R6,북한,writer
+P00297,P00297-008,added,responsibility,R5,利慾,writer
+P00300,P00300-030,added,responsibility,R6,腐敗한官吏,writer
+P00303,P00303-014,added,responsibility,R5,,writer
+P00304,P00304-006,added,responsibility,R1,密輸,writer
+P00304,P00304-015,added,responsibility,R6,관련경찰간부,writer
+P00304,P00304-022,added,responsibility,R7,需要者,writer
+P00305,P00305-067,added,responsibility,R9,,writer
+P00307,P00307-004,added,responsibility,R7,우리,writer
+P00307,P00307-005,added,responsibility,R7,대한 사ᄅᆞᆷ들,writer
+P00308,P00308-005,added,responsibility,R7,자기들,writer
+P00308,P00308-016,added,responsibility,R9,,writer
+P00311,P00311-007,added,responsibility,R2,小作制度,writer
+P00315,P00315-008,added,responsibility,R2,김해공항 확장 백지화,reported
+P00315,P00315-010,added,responsibility,R3,김해신공항 뒤집기,writer
+P00316,P00316-004,added,responsibility,R6,정치권,writer
+P00316,P00316-006,added,responsibility,R2,자원봉사자들,writer
+P00316,P00316-015,added,responsibility,R1,,writer
+P00320,P00320-021,added,responsibility,R7,,writer
+P00321,P00321-006,added,responsibility,R7,세무행정,writer
+P00321,P00321-012,added,responsibility,R5,감사수준,writer
+P00321,P00321-015,added,responsibility,R4,세무공무원수,writer
+P00323,P00323-016,added,form,G02,대처해 나가야할,writer
+P00330,P00330-001,added,form,G07,欲言則,writer
+P00330,P00330-001,added,form,G07,不言則,writer
+P00330,P00330-002,added,form,G01,悲夫悲夫라,writer
+P00330,P00330-003,added,form,G07,版鍤ᄒᆞ면,writer
+P00332,P00332-003,added,form,G01,賢明한交通政策이기,writer
+P00335,P00335-003,added,form,G02,時急하다고,reported
+P00335,P00335-018,added,form,G02,올려야할,writer
+P00336,P00336-003,added,form,G07,實力이 無ᄒᆞ면,writer
+P00337,P00337-005,added,form,G02,藝術이必要하게,writer
+P00337,P00337-021,added,form,G02,發達시킬必要,writer
+P00338,P00338-005,added,form,G02,必要히겠지만,writer
+P00338,P00338-006,added,form,G07,社會事業을한다면,writer
+P00338,P00338-006,added,form,G01,歡迎할일이지만,writer
+P00338,P00338-006,added,form,G01,갓지못할것이다,writer
+P00340,P00340-008,added,form,G07,放言한다면 모르거니와,writer
+P00340,P00340-021,added,form,G03,보라,writer
+P00342,P00342-025,added,form,G07,育成함에 있다면,writer
+P00343,P00343-004,added,form,G02,必要를 느끼는,writer
+P00343,P00343-005,added,form,G02,씌워야한다고,reported
+P00343,P00343-014,added,form,G01,愚昧한 政策,writer
+P00345,P00345-009,added,form,G01,適當치않을뿐아니라,writer
+P00345,P00345-020,added,form,G07,自由價格品인限,writer
+P00346,P00346-009,added,form,G01,緊急한것이라,writer
+P00347,P00347-007,added,form,G02,보호받아야 한다는,reported
+P00349,P00349-006,added,form,G01,아쉽게느껴지는것은,writer
+P00349,P00349-010,added,form,G02,嚴正中立을지켜야 한다는,writer
+P00356,P00356-005,added,form,G01,불행중다행스러운,writer
+P00323,P00323-008,added,form,G12,염려스러운 것은,writer
+P00323,P00323-011,added,form,G11,비교하면,writer
+P00324,P00324-016,added,form,G06,원인이 돼,writer
+P00325,P00325-050,added,form,G06,인연ᄒᆞ야,writer
+P00325,P00325-068,added,form,G06,늘근지라,writer
+P00326,P00326-001,added,form,G06,有以致之,writer
+P00326,P00326-001,added,form,G09,富貴宰相而已,writer
+P00327,P00327-015,added,form,G06,나서는 바람에,writer
+P00328,P00328-008,added,form,G06,發電用이라,writer
+P00331,P00331-013,removed,form,G12,둘째로,writer
+P00331,P00331-007,added,form,G06,지터가매,writer
+P00331,P00331-009,added,form,G06,남을것이매,writer
+P00332,P00332-007,added,form,G06,비롯되었다는,writer
+P00333,P00333-014,added,form,G06,해결하지 못해,writer
+P00334,P00334-015,added,form,G10,그 일환이다,writer
+P00335,P00335-020,added,form,G12,분기점은 바로,writer
+P00335,P00335-022,added,form,G12,데 문제가 있는것,writer
+P00336,P00336-003,added,form,G10,此ᄂᆞᆫ 卽實力이,writer
+P00336,P00336-004,added,form,G09,夢ᄒᆞᆯ ᄲᅮᆫ이면,writer
+P00337,P00337-004,added,form,G06,안되는關係上,writer
+P00337,P00337-005,added,form,G06,없는以上,writer
+P00337,P00337-005,added,form,G06,그러으로,writer
+P00337,P00337-010,added,form,G06,따라 우리人生의,writer
+P00341,P00341-004,added,form,G11,責任으로 보아,writer
+P00341,P00341-006,added,form,G06,放任함으로서,writer
+P00341,P00341-008,added,form,G12,그責任은,writer
+P00342,P00342-013,added,form,G12,얻게되었는데 있지,writer
+P00342,P00342-021,added,form,G06,할것이니事件의,writer
+P00342,P00342-023,added,form,G06,決定되었 음으로,writer
+P00342,P00342-023,added,form,G11,態度로보아,writer
+P00343,P00343-005,added,form,G06,事件으로 말미암아,writer
+P00343,P00343-006,added,form,G11,로 보아,writer
+P00343,P00343-008,added,form,G06,犯罪때문에,writer
+P00343,P00343-009,added,form,G06,事件으로 말미암아,writer
+P00344,P00344-017,added,form,G06,혼선을 초래한,writer
+P00345,P00345-004,added,form,G06,뒤를이은만치,writer
+P00345,P00345-020,added,form,G06,없으므로,writer
+P00346,P00346-006,added,form,G06,主因이되겟지만,writer
+P00346,P00346-008,added,form,G06,取調中이므로,writer
+P00346,P00346-008,added,form,G06,衝激이어서,writer
+P00348,P00348-001,added,form,G06,因本位貨之畧干,writer
+P00348,P00348-001,added,form,G09,僅不過其法價,writer
+P00349,P00349-003,added,form,G12,事情에있다하고,reported
+P00349,P00349-007,added,form,G06,還送判決된이상,writer
+P00349,P00349-010,added,form,G12,이런 점에있는것이요,writer
+P00349,P00349-011,added,form,G12,個人的理由에있다,writer
+P00350,P00350-005,added,form,G06,막지 못해,reported
+P00351,P00351-003,added,form,G06,있으므로,writer
+P00353,P00353-009,added,form,G06,근본원인이었으며,reported
+P00353,P00353-012,added,form,G06,그 결과,writer
+P00353,P00353-020,added,form,G10,가리자는 것이다,writer
+P00353,P00353-026,added,form,G10,또 다른 문제다,writer
+P00355,P00355-009,added,form,G06,잇는 터이라,writer
+P00355,P00355-015,added,form,G06,뿐인즉,writer
+P00355,P00355-015,added,form,G09,잇을뿐인즉,writer
+P00356,P00356-004,added,form,G06,서두른 나머지,writer
+P00356,P00356-009,added,form,G09,어려울뿐더러,writer
+P00357,P00357-016,added,form,G11,지적한대로,writer
+P00323,P00323-022,added,responsibility,R5,有害環境,writer
+P00324,P00324-013,added,responsibility,R1,30명 가까이,writer
+P00326,P00326-002,added,responsibility,R1,世臣巨族,writer
+P00327,P00327-012,added,responsibility,R1,,writer
+P00327,P00327-015,added,responsibility,R2,지방공무원,writer
+P00329,P00329-012,added,responsibility,R1,,writer
+P00331,P00331-011,added,responsibility,R7,,writer
+P00331,P00331-012,added,responsibility,R6,官僚,writer
+P00331,P00331-020,added,responsibility,R7,美國,writer
+P00333,P00333-014,added,responsibility,R2,남북한,writer
+P00334,P00334-020,added,responsibility,R2,재정지출의 확대,writer
+P00334,P00334-021,added,responsibility,R3,,writer
+P00334,P00334-024,added,responsibility,R9,우리,writer
+P00336,P00336-003,added,responsibility,R2,韓國,writer
+P00337,P00337-004,added,responsibility,R3,從來의敎育方針,writer
+P00341,P00341-015,added,responsibility,R3,,writer
+P00342,P00342-006,added,responsibility,R5,,writer
+P00342,P00342-011,added,responsibility,R3,日帝,writer
+P00342,P00342-020,added,responsibility,R2,搜査當局,writer
+P00343,P00343-005,added,responsibility,R5,政府,writer
+P00347,P00347-003,added,responsibility,R6,북한,reported
+P00349,P00349-006,added,responsibility,R7,崔大法官,writer
+P00351,P00351-015,added,responsibility,R3,金融通貨政策,writer
+P00351,P00351-028,added,responsibility,R9,通貨및 關聯政策,writer
+P00352,P00352-011,added,responsibility,R5,노사관계,quoted
+P00353,P00353-012,added,responsibility,R2,,writer
+P00353,P00353-019,added,responsibility,R2,,writer
+P00357,P00357-013,added,responsibility,R3,,writer
+P00359,P00359-009,added,form,G02,반드시 필요하다고,reported
+P00360,P00360-016,added,form,G02,이겨야 한다는,reported
+P00361,P00361-013,added,form,G03,懇請하였다,reported
+P00362,P00362-006,added,form,G02,들어야하겠고,writer
+P00369,P00369-002,added,form,G07,넉넉ᄒᆞ여야,writer
+P00370,P00370-001,added,form,G07,責其革新更張之事業하면,writer
+P00372,P00372-004,added,form,G03,알자고,quoted
+P00372,P00372-006,added,form,G03,보라,writer
+P00372,P00372-015,added,form,G02,義務다,writer
+P00374,P00374-018,added,form,G02,뒷받침도 필요하겠으나,writer
+P00376,P00376-008,added,form,G02,나오지않으면 안될,writer
+P00378,P00378-004,added,form,G01,痛歎할奇現,writer
+P00381,P00381-016,added,form,G01,가장 보람있는일,writer
+P00381,P00381-026,removed,form,G02,바람직스럽다,writer
+P00381,P00381-026,added,form,G01,바람직스럽다,writer
+P00382,P00382-006,added,form,G07,大新聞이 生ᄒᆞ면 大敎育家,writer
+P00382,P00382-006,added,form,G07,大新聞이 生ᄒᆞ면 大實業家,writer
+P00384,P00384-000,added,form,G01,국톄에 맛당,writer
+P00384,P00384-000,added,form,G01,가커니와,writer
+P00384,P00384-000,added,form,G01,우리도 올타고,writer
+P00384,P00384-000,added,form,G07,확실히 알면,writer
+P00384,P00384-001,added,form,G07,폐단이 잇스면,writer
+P00384,P00384-002,added,form,G07,업ᄂᆞᆫ 일이면,writer
+P00385,P00385-008,added,form,G02,마련해야할것을,writer
+P00385,P00385-019,added,form,G07,하고있다면 모르거니와,writer
+P00385,P00385-019,added,form,G07,작란을한다고 하면,writer
+P00389,P00389-016,added,form,G02,사와야한다는責任,writer
+P00389,P00389-016,added,form,G05,認定하지않을수 없도록,writer
+P00358,P00358-007,added,form,G06,협조한 만큼,writer
+P00359,P00359-006,added,form,G06,눈치를 보느라,writer
+P00360,P00360-021,added,form,G10,파벌이 그것이다,writer
+P00361,P00361-018,added,form,G06,計劃事業때문에,reported
+P00362,P00362-011,added,form,G11,생각할때,writer
+P00362,P00362-019,added,form,G11,따지고 보면,writer
+P00363,P00363-004,added,form,G11,ᄉᆡᆼ각ᄒᆞ면,writer
+P00364,P00364-008,added,form,G06,분석검증해온 결과,reported
+P00366,P00366-004,added,form,G06,깔려 있어,writer
+P00366,P00366-010,added,form,G09,불과했으나,writer
+P00367,P00367-035,added,form,G06,신즁ᄒᆞ엿슨즉,writer
+P00368,P00368-008,added,form,G12,對抗하자는데있다,writer
+P00369,P00369-034,added,form,G06,업ᄂᆞᆫ지라 엇지,writer
+P00371,P00371-010,added,form,G06,딿아서,quoted
+P00371,P00371-013,added,form,G11,例에 徵하야,writer
+P00371,P00371-026,added,form,G11,보아서나,writer
+P00372,P00372-017,added,form,G11,靑少年을 보면,writer
+P00373,P00373-004,added,form,G06,慨歎한 結果,writer
+P00373,P00373-011,added,form,G11,狀况을보더라도,writer
+P00373,P00373-017,added,form,G06,長久한것인만큼,writer
+P00374,P00374-004,added,form,G10,城과 다름없다,writer
+P00374,P00374-015,added,form,G09,뿐만아니라,writer
+P00375,P00375-001,added,form,G06,登錄이 되얏스ᄆᆡ,writer
+P00375,P00375-001,added,form,G06,早已登錄ᄒᆞ얏스ᄆᆡ,writer
+P00376,P00376-005,added,form,G10,만들자는것이니,writer
+P00376,P00376-009,added,form,G06,못살고있으니까,writer
+P00376,P00376-009,added,form,G10,없었던그것이다,writer
+P00377,P00377-009,added,form,G11,비추어볼때,writer
+P00378,P00378-008,added,form,G06,멀지않으니,writer
+P00379,P00379-004,added,form,G06,보기는 어려워,reported
+P00379,P00379-007,added,form,G06,불응해,writer
+P00380,P00380-007,added,form,G06,않임으로,writer
+P00380,P00380-011,added,form,G11,미로어보아,writer
+P00381,P00381-005,added,form,G06,이로말미암아,writer
+P00381,P00381-023,added,form,G06,의뢰했다하므로,writer
+P00382,P00382-003,added,form,G12,惟新聞이며,writer
+P00382,P00382-003,added,form,G12,惟新聞이니,writer
+P00382,P00382-006,added,form,G06,苦痛을 因ᄒᆞ야,writer
+P00383,P00383-040,added,form,G11,언론ᄒᆞ여 보면,writer
+P00383,P00383-064,added,form,G06,져ᄂᆞᆫ 고로,quoted
+P00385,P00385-014,added,form,G06,있으니까,writer
+P00385,P00385-014,added,form,G09,限한問題가아니라,writer
+P00385,P00385-022,added,form,G06,必要한以上,writer
+P00386,P00386-002,added,form,G11,ᄯᅩ 본즉,writer
+P00386,P00386-120,added,form,G06,연즉,writer
+P00387,P00387-002,added,form,G12,有無에 在ᄒᆞ야,writer
+P00387,P00387-002,added,form,G06,無一公心인즉,writer
+P00388,P00388-003,removed,form,G10,從生ᄒᆞᆷ이니,writer
+P00388,P00388-003,added,form,G06,從生ᄒᆞᆷ이니,writer
+P00389,P00389-003,added,form,G11,事實에비추어,writer
+P00390,P00390-031,added,form,G11,ᄉᆡᆼ각하건대,quoted
+P00390,P00390-067,added,form,G06,아니ᄒᆞᄆᆡ,quoted
+P00390,P00390-124,added,form,G11,ᄉᆡᆼ각ᄒᆞᆫ즉,writer
+P00391,P00391-004,added,form,G09,부상했을 뿐,reported
+P00391,P00391-021,added,form,G06,영향으로,writer
+P00361,P00361-006,added,form,G11,言及하고 있는것처럼,writer
+P00359,P00359-008,added,responsibility,R3,경찰,writer
+P00362,P00362-013,added,responsibility,R2,路商,writer
+P00364,P00364-013,added,responsibility,R2,재정지원,writer
+P00366,P00366-004,added,responsibility,R5,일부 여야의원들,writer
+P00376,P00376-010,added,responsibility,R5,金日成,writer
+P00380,P00380-021,added,responsibility,R11,負債,writer
+P00386,P00386-018,added,responsibility,R1,,reported
+P00387,P00387-002,added,responsibility,R7,現任守令中貪饕者,writer
+P00388,P00388-003,added,responsibility,R5,外交之壓,writer
+P00389,P00389-003,added,responsibility,R5,購買權問題,writer
+P00391,P00391-025,added,responsibility,R7,思考의 無理,writer
+P00392,P00392-012,added,form,G01,탄식 ᄒᆞᆯ 곳이,writer
+P00393,P00393-010,added,form,G02,必要하다는것은,reported
+P00393,P00393-017,added,form,G01,當然한 歸結,writer
+P00395,P00395-001,added,form,G02,萬萬不可함을,writer
+P00395,P00395-002,added,form,G07,人員이라야,writer
+P00396,P00396-002,added,form,G01,豈不可慨며,writer
+P00396,P00396-002,added,form,G01,豈不可惜이리오,writer
+P00397,P00397-007,added,form,G05,면할 수 없다,writer
+P00398,P00398-006,added,form,G07,腦髓에 皷吹하면,quoted
+P00398,P00398-014,added,form,G07,敎育하면,writer
+P00399,P00399-006,added,form,G02,치러야 하기에,writer
+P00400,P00400-005,added,form,G05,免치못하리라,writer
+P00400,P00400-005,added,form,G05,免할수없는宿命的,writer
+P00400,P00400-009,added,form,G01,重大한것은,writer
+P00401,P00401-004,added,form,G03,자제해 달라는 읍소,reported
+P00401,P00401-004,added,form,G03,멈추라는 경고,reported
+P00401,P00401-017,added,form,G03,귀 기울여 달라,quoted
+P00401,P00401-018,added,form,G03,손보라는,reported
+P00402,P00402-010,added,form,G01,貴重하고도 값진것,writer
+P00402,P00402-012,added,form,G01,所重한것인가,writer
+P00402,P00402-022,added,form,G01,質이 더重要하기,writer
+P00403,P00403-008,added,form,G01,寒心스러운 일이,writer
+P00403,P00403-014,added,form,G02,達함을 要하고,writer
+P00403,P00403-014,added,form,G02,確定함을 要한다,writer
+P00403,P00403-019,added,form,G01,遺憾으로,writer
+P00403,P00403-020,added,form,G03,取締規定을 要望,reported
+P00403,P00403-020,added,form,G02,必要를 再確認,writer
+P00404,P00404-003,added,form,G03,보라 八月十五日以後,writer
+P00404,P00404-003,added,form,G01,重大問題로,writer
+P00404,P00404-005,added,form,G05,當하지안흘수업는運命,writer
+P00405,P00405-001,added,form,G07,不義者가 來ᄒᆞ거던,quoted
+P00405,P00405-001,added,form,G07,不法者가 來ᄒᆞ거던,quoted
+P00405,P00405-001,added,form,G03,願컨ᄃᆡ,quoted
+P00405,P00405-004,added,form,G07,得ᄒᆞ면 惡世,quoted
+P00405,P00405-004,added,form,G07,得ᄒᆞ면 亡國,quoted
+P00405,P00405-004,added,form,G07,得ᄒᆞ면 隣侮,quoted
+P00405,P00405-004,added,form,G01,엇지 可憐치,quoted
+P00406,P00406-018,added,form,G03,"보라,農業朝鮮",writer
+P00407,P00407-004,added,form,G07,團體인限,writer
+P00407,P00407-028,added,form,G02,着手해야할民主黨,writer
+P00408,P00408-016,added,form,G03,실례ᄒᆞ지 말나,quoted
+P00409,P00409-002,added,form,G07,有ᄒᆞᆯ 者면,quoted
+P00409,P00409-002,added,form,G02,當然ᄒᆞᆫ 義務,quoted
+P00409,P00409-002,added,form,G03,幸勿以妻子爲念,quoted
+P00409,P00409-002,added,form,G01,豈不可賀哉,writer
+P00410,P00410-018,added,form,G07,工作이라도 없이는,writer
+P00411,P00411-012,added,form,G07,發生할 境遇는,writer
+P00411,P00411-017,added,form,G05,未免할것이다,writer
+P00412,P00412-003,added,form,G02,懲할必要를,writer
+P00414,P00414-029,added,form,G03,부탁하고싶다,writer
+P00414,P00414-030,added,form,G02,그뿐으로서만 안된다,writer
+P00414,P00414-032,added,form,G02,우리의義務다,writer
+P00415,P00415-041,added,form,G02,불가불 각기,writer
+P00415,P00415-042,added,form,G01,샹ᄎᆡᆨ이오,writer
+P00416,P00416-021,added,form,G05,올릴 수밖에 없다는,writer
+P00417,P00417-057,added,form,G02,가쟝 급ᄒᆞᆷ이라,writer
+P00418,P00418-000,added,form,G02,시급한 公共도서관,writer
+P00418,P00418-014,removed,form,G02,좋을 것이다,writer
+P00418,P00418-014,added,form,G01,좋을 것이다,writer
+P00419,P00419-003,added,form,G02,內報를要함,writer
+P00419,P00419-003,added,form,G02,朱書함을要함,writer
+P00419,P00419-009,added,form,G03,不飢하시오,writer
+P00421,P00421-005,added,form,G03,굳혔으면 하는바람,writer
+P00421,P00421-012,added,form,G02,해야 할 것인가,writer
+P00422,P00422-011,added,form,G01,貴重한것이다,writer
+P00422,P00422-037,added,form,G01,最上方法인,writer
+P00424,P00424-006,added,form,G02,發揮해볼때라,writer
+P00424,P00424-008,added,form,G03,直接救濟를 要求,reported
+P00392,P00392-008,added,form,G06,곳인즉 불가불,writer
+P00392,P00392-008,added,form,G06,엽슨즉,writer
+P00392,P00392-010,added,form,G06,그런즉 뎐션을,writer
+P00392,P00392-011,added,form,G09,다만 관부의 쇼용이요,writer
+P00392,P00392-011,added,form,G09,지나지 아니,writer
+P00393,P00393-004,added,form,G06,부러진지라,writer
+P00394,P00394-003,added,form,G06,없다하였으니,writer
+P00394,P00394-004,added,form,G06,하였으니,writer
+P00394,P00394-011,added,form,G06,시달리는 까닭만으로,writer
+P00394,P00394-012,added,form,G11,大義名分上으로 보아서,writer
+P00395,P00395-002,added,form,G12,所欠者ㅣ 此也오,writer
+P00395,P00395-002,added,form,G12,所欠者ㅣ 此也라,writer
+P00395,P00395-002,added,form,G06,不就하얏슨즉,writer
+P00396,P00396-002,added,form,G12,其缺點은 維何오ᄒᆞ면,writer
+P00396,P00396-002,added,form,G09,二三時間ᄲᅮᆫ이오,writer
+P00396,P00396-002,added,form,G06,所以로 學校의,writer
+P00396,P00396-002,added,form,G06,自任ᄒᆞᆫ 以上에ᄂᆞᆫ,writer
+P00398,P00398-015,added,form,G06,社會가 有한즉,writer
+P00398,P00398-034,added,form,G10,深大케 함이니,writer
+P00400,P00400-006,added,form,G09,그뿐이랴,writer
+P00402,P00402-007,added,form,G06,그래서,writer
+P00402,P00402-009,added,form,G06,따라서,writer
+P00402,P00402-012,added,form,G06,그래서,writer
+P00403,P00403-018,added,form,G06,따라서 그,writer
+P00403,P00403-021,added,form,G06,아니되나니,writer
+P00404,P00404-008,added,form,G06,아니할수업스니,writer
+P00405,P00405-002,added,form,G09,此가 아니라,quoted
+P00405,P00405-004,added,form,G06,故로 余,quoted
+P00405,P00405-004,added,form,G09,癡泣ᄒᆞᆯ ᄲᅮᆫ이며,quoted
+P00405,P00405-004,added,form,G10,卽此符를 用ᄒᆞᆷ이라,quoted
+P00406,P00406-007,added,form,G06,되리니,writer
+P00406,P00406-009,added,form,G06,자라는以上,writer
+P00407,P00407-015,added,form,G11,性格으로보아,writer
+P00407,P00407-017,added,form,G06,까닭으로,writer
+P00407,P00407-020,added,form,G06,훌륭하기때문에,writer
+P00407,P00407-021,added,form,G11,狀況으로보아,writer
+P00407,P00407-022,added,form,G11,政治的으로보아,writer
+P00408,P00408-011,added,form,G06,ᄃᆡᄒᆞᄆᆡ,writer
+P00398,P00398-011,removed,form,G10,大罪人이 되는,writer
+P00399,P00399-008,removed,form,G10,말할수있다,writer
+P00401,P00401-006,removed,form,G10,있는 것은 아니다,quoted
+P00401,P00401-006,added,form,G09,있는 것은 아니다,quoted
+P00419,P00419-016,removed,form,G10,利益이되나니라,writer
+P00408,P00408-039,added,form,G12,그 연고인즉,quoted
+P00408,P00408-045,added,form,G06,못ᄒᆞᆫ지라,quoted
+P00408,P00408-072,added,form,G12,문뎨로 아는 바는,writer
+P00408,P00408-084,added,form,G06,되ᄆᆡ,writer
+P00408,P00408-090,added,form,G06,안졋슨즉,writer
+P00409,P00409-001,added,form,G06,寥寥ᄒᆞᆷ으로,writer
+P00409,P00409-002,added,form,G11,其識見으로 言ᄒᆞ면,writer
+P00409,P00409-002,added,form,G11,其義務로 言ᄒᆞ면,writer
+P00409,P00409-002,added,form,G06,無望ᄒᆞ니,quoted
+P00410,P00410-007,added,form,G06,猛烈할것이니,writer
+P00410,P00410-009,added,form,G06,따라서,writer
+P00411,P00411-005,added,form,G10,이름이니,writer
+P00411,P00411-012,added,form,G06,困難함으로,writer
+P00411,P00411-017,added,form,G06,따라 이,writer
+P00413,P00413-010,added,form,G06,단순 업무란 이유로,writer
+P00415,P00415-051,added,form,G10,굿건이 ᄒᆞᄂᆞᆫ 거시라,writer
+P00415,P00415-062,added,form,G06,업슬지니,writer
+P00416,P00416-004,added,form,G11,한국전력에 따르면,writer
+P00417,P00417-015,added,form,G06,되ᄆᆡ,writer
+P00417,P00417-034,added,form,G06,흡샤ᄒᆞᄆᆡ,writer
+P00418,P00418-003,added,form,G09,전파할뿐 아니라,writer
+P00418,P00418-013,added,form,G09,왔을뿐,writer
+P00418,P00418-013,added,form,G06,예산등의 이유로,writer
+P00418,P00418-018,added,form,G09,할뿐 아니라,writer
+P00419,P00419-007,added,form,G06,아니하니,writer
+P00419,P00419-009,added,form,G06,우리社會이라,writer
+P00420,P00420-005,added,form,G12,防止하자는데잇는,writer
+P00420,P00420-012,added,form,G06,하게됨으로,writer
+P00420,P00420-012,added,form,G11,으로보아,writer
+P00420,P00420-014,added,form,G11,한것을 본다든가,writer
+P00421,P00421-004,added,form,G10,근거다,writer
+P00422,P00422-027,added,form,G06,暗黑的方面이니,writer
+P00423,P00423-001,added,form,G12,何也오,writer
+P00423,P00423-001,added,form,G06,得ᄒᆞᄆᆡ,writer
+P00424,P00424-003,added,form,G06,그래서,writer
+P00424,P00424-003,added,form,G09,잇을뿐이지마는,writer
+P00424,P00424-003,added,form,G06,進步가잇으니,writer
+P00424,P00424-006,added,form,G06,되고보매,writer
+P00424,P00424-008,added,form,G06,多多益善이니,writer
+P00424,P00424-008,added,form,G06,그러하니,writer
+P00424,P00424-008,added,form,G06,따라서,writer
+P00397,P00397-014,added,responsibility,R7,군의 기강,writer
+P00398,P00398-004,added,responsibility,R2,,writer
+P00398,P00398-025,added,responsibility,R1,獨逸,writer
+P00398,P00398-034,added,responsibility,R7,,writer
+P00399,P00399-010,added,responsibility,R2,部處,writer
+P00400,P00400-004,added,responsibility,R3,印度案,writer
+P00403,P00403-020,added,responsibility,R6,不正輩,writer
+P00404,P00404-005,added,responsibility,R5,密航,writer
+P00404,P00404-008,added,responsibility,R7,同□,writer
+P00409,P00409-001,added,responsibility,R5,畿湖人士,writer
+P00413,P00413-010,added,responsibility,R3,,writer
+P00413,P00413-011,added,responsibility,R7,,writer
+P00413,P00413-016,added,responsibility,R2,주 52시간 근무 확대,writer
+P00416,P00416-009,added,responsibility,R2,공공요금 인상,writer
+P00417,P00417-060,added,responsibility,R1,우리나라,writer
+P00417,P00417-067,added,responsibility,R9,,writer
+P00417,P00417-069,added,responsibility,R10,대한 신민,writer
+P00417,P00417-070,added,responsibility,R10,대한,writer
+P00417,P00417-071,added,responsibility,R10,대한,writer
+P00417,P00417-084,added,responsibility,R7,,writer
+P00418,P00418-005,added,responsibility,R5,스포츠 열기,writer
+P00421,P00421-019,added,responsibility,R2,노사관계 불안,writer
+P00421,P00421-024,added,responsibility,R6,정치권,reported
+P00423,P00423-003,added,responsibility,R6,地方人士,writer
+P00426,P00426-015,added,form,G02,실천해야 할,writer
+P00429,P00429-020,added,form,G02,指向해야할,writer
+P00430,P00430-003,added,form,G07,밟아죽엿다하자,writer
+P00430,P00430-003,added,form,G07,侮辱하얏다하자,writer
+P00430,P00430-005,added,form,G07,不然이면,writer
+P00432,P00432-004,added,form,G01,當然하지아니한가,writer
+P00432,P00432-004,added,form,G02,努力하야可하거니와,reported
+P00432,P00432-005,added,form,G02,맛당한義務라,writer
+P00432,P00432-005,added,form,G02,맛당하지아니한가,writer
+P00432,P00432-005,added,form,G07,하면極强하니,writer
+P00433,P00433-011,added,form,G07,적용할 경우,writer
+P00436,P00436-008,added,form,G05,滿足시키지 않을수없는,writer
+P00436,P00436-008,added,form,G05,滿足시키지 않을수없는,writer
+P00436,P00436-015,added,form,G02,節制하여야할,writer
+P00437,P00437-007,added,form,G01,當然한것이라고,quoted
+P00437,P00437-014,added,form,G02,채택되어야 할,quoted
+P00437,P00437-021,added,form,G02,넘겨주어야한다,quoted
+P00437,P00437-025,added,form,G02,馴致해야할,writer
+P00437,P00437-026,added,form,G02,必要함과,writer
+P00439,P00439-016,added,form,G03,엄정행사하라는,writer
+P00439,P00439-017,added,form,G03,수술하자는,writer
+P00440,P00440-005,added,form,G07,入手할 경우,writer
+P00443,P00443-011,added,form,G02,나서야 할,writer
+P00444,P00444-018,added,form,G02,락업ᄒᆞ여야,writer
+P00444,P00444-063,added,form,G01,불샹치 아니ᄒᆞ뇨,writer
+P00444,P00444-131,added,form,G07,ᄆᆞᆯᄒᆞᄃᆞ가 난,quoted
+P00446,P00446-018,added,form,G01,偏頗한,writer
+P00447,P00447-015,added,form,G07,들여놓으면,writer
+P00449,P00449-005,added,form,G02,없애야만 한다는,reported
+P00449,P00449-008,added,form,G01,설득력이 박약한,writer
+P00449,P00449-010,added,form,G07,나설 경우,writer
+P00449,P00449-010,added,form,G02,각오해야만 할것,writer
+P00451,P00451-003,added,form,G01,알슈 업ᄂᆞᆫ 말ᄉᆞᆷ이오,quoted
+P00451,P00451-003,added,form,G01,개탄치 아니ᄒᆞ리오,quoted
+P00454,P00454-020,added,form,G02,않으면 안될것,writer
+P00454,P00454-029,added,form,G02,必要할것이다,writer
+P00456,P00456-025,added,form,G01,공허하게 들린다,writer
+P00457,P00457-008,added,form,G07,開始되면,writer
+P00458,P00458-009,added,form,G07,벌어지면,writer
+P00459,P00459-037,added,form,G01,당연ᄒᆞᆫ 일,writer
+P00459,P00459-067,added,form,G01,어리셕지 아니하뇨,writer
+P00426,P00426-010,added,form,G06,칠해져 있어서,reported
+P00430,P00430-005,added,form,G06,딸하,writer
+P00431,P00431-009,added,form,G06,到着中이므로,writer
+P00432,P00432-004,added,form,G06,이와갓흔지라,writer
+P00432,P00432-005,added,form,G09,그러할뿐아니라,writer
+P00432,P00432-005,added,form,G06,成立한지라,writer
+P00434,P00434-014,added,form,G09,시켰을 뿐이라고,reported
+P00435,P00435-018,added,form,G09,국정뿐 아니라,writer
+P00436,P00436-008,added,form,G06,慾望이니,writer
+P00436,P00436-011,added,form,G10,奢侈的慾望 이라고,writer
+P00436,P00436-018,added,form,G11,살펴보면,writer
+P00437,P00437-018,added,form,G06,따라서,writer
+P00437,P00437-023,added,form,G06,所以가되지,writer
+P00439,P00439-021,added,form,G10,구체적증거가,writer
+P00440,P00440-009,added,form,G12,先決問題가,writer
+P00441,P00441-007,added,form,G06,이여서,writer
+P00441,P00441-009,added,form,G06,明確한바인지라,writer
+P00441,P00441-012,added,form,G11,大部로보아,writer
+P00443,P00443-007,added,form,G11,변동 폭만 보면,writer
+P00444,P00444-120,added,form,G11,드른즉,writer
+P00446,P00446-011,added,form,G06,하는것 이니,writer
+P00448,P00448-002,added,form,G09,圖謀ᄒᆞᆯ 而已오,writer
+P00448,P00448-003,added,form,G06,膠固ᄒᆞ얏스니,writer
+P00450,P00450-006,added,form,G06,이니 心臟의,writer
+P00450,P00450-014,added,form,G06,特許하는것이므로,writer
+P00450,P00450-023,added,form,G06,매어잇는 者이매,writer
+P00450,P00450-023,added,form,G12,一課題가,writer
+P00451,P00451-003,added,form,G06,ᄌᆞ기 ᄒᆞᆷ이니,quoted
+P00451,P00451-003,added,form,G11,셩인의 말ᄉᆞᆷ에도,quoted
+P00453,P00453-014,added,form,G09,不過 四分의,writer
+P00453,P00453-014,added,form,G06,减下를 햇스니,writer
+P00453,P00453-015,added,form,G11,需要者로 볼진대,writer
+P00453,P00453-019,added,form,G06,아니니,writer
+P00454,P00454-013,added,form,G06,에 있으니까,reported
+P00454,P00454-013,added,form,G06,뒤떨어져있으니까,reported
+P00454,P00454-013,added,form,G06,뒤떨어져있으니技術,reported
+P00454,P00454-025,added,form,G11,보는바와같이,writer
+P00455,P00455-015,added,form,G12,촉진하는데있었다,writer
+P00455,P00455-021,added,form,G06,따라서,writer
+P00456,P00456-018,added,form,G09,이유만으로,quoted
+P00457,P00457-016,added,form,G10,確保하려는것이라,writer
+P00458,P00458-005,added,form,G09,감독은커녕,writer
+P00458,P00458-006,added,form,G11,사건에서 보듯,writer
+P00459,P00459-068,added,form,G11,말ᄒᆞᆫ 바여니와,writer
+P00459,P00459-110,added,form,G09,불과,writer
+P00434,P00434-009,added,responsibility,H,서희건설 이봉관 회장,reported
+P00434,P00434-011,added,responsibility,R1,김상민 전 부장검사,writer
+P00435,P00435-005,added,responsibility,R1,시위대,writer
+P00435,P00435-009,added,responsibility,R6,단체,writer
+P00435,P00435-014,added,responsibility,R2,폭력시위 주동자들,reported
+P00437,P00437-020,added,responsibility,R2,國軍愛國將星들,writer
+P00462,P00462-004,added,form,G01,絕對로 緊要하다,writer
+P00462,P00462-008,added,form,G01,千不當萬不可의일,writer
+P00462,P00462-010,added,form,G02,自制할것이며,writer
+P00464,P00464-007,added,form,G03,願聞ᄒᆞ노라,quoted
+P00464,P00464-012,added,form,G07,ᄉᆞᆷ으면,quoted
+P00464,P00464-013,added,form,G03,願聞其次하노라,quoted
+P00465,P00465-000,added,form,G07,心正則萬事正,writer
+P00465,P00465-001,added,form,G07,心正則筆正,quoted
+P00467,P00467-004,added,form,G07,埋立될경우,reported
+P00467,P00467-022,added,form,G02,있어야할,writer
+P00469,P00469-006,added,form,G02,수정해야 하는데,writer
+P00469,P00469-016,added,form,G02,해야 한다는,reported
+P00472,P00472-013,added,form,G07,실패할 경우,reported
+P00474,P00474-008,added,form,G07,民營會社라면,writer
+P00475,P00475-008,added,form,G07,그린다할것같으면,writer
+P00475,P00475-008,added,form,G07,그린다면,writer
+P00476,P00476-003,added,form,G01,豈不可憐이며,writer
+P00476,P00476-003,added,form,G01,豈不可悶가,writer
+P00476,P00476-003,added,form,G07,出하면,quoted
+P00477,P00477-014,added,form,G05,서지않을수 없게,writer
+P00477,P00477-015,added,form,G01,유감스럽다는,reported
+P00478,P00478-009,added,form,G02,메워주어야할,writer
+P00478,P00478-011,added,form,G07,깎을수있다고하면,writer
+P00478,P00478-012,added,form,G05,取扱하지않을수없는,writer
+P00478,P00478-013,added,form,G02,꼭하여야만한다고,reported
+P00478,P00478-013,added,form,G02,써야만한다고,reported
+P00478,P00478-014,added,form,G05,입지않을수없는,writer
+P00478,P00478-025,added,form,G01,壯하다할것이나,writer
+P00479,P00479-015,added,form,G02,지켜야 할,writer
+P00479,P00479-016,added,form,G02,신중해야 하겠지만,writer
+P00482,P00482-005,added,form,G02,確保해줄 必要가있,writer
+P00482,P00482-012,added,form,G02,저야할것을,writer
+P00483,P00483-006,added,form,G01,통탄스러운 것은,writer
+P00483,P00483-009,added,form,G03,免職措置하라고,reported
+P00483,P00483-014,added,form,G02,지켜야할,writer
+P00487,P00487-010,added,form,G07,뇌물로 보면,reported
+P00487,P00487-010,added,form,G02,봐야 하는,reported
+P00489,P00489-059,added,form,G02,일을 ᄒᆞ여야,writer
+P00491,P00491-013,added,form,G03,보라,writer
+P00492,P00492-007,added,form,G02,進展되어야,writer
+P00492,P00492-013,added,form,G07,萬一에,reported
+P00493,P00493-003,added,form,G07,않으면,reported
+P00493,P00493-004,added,form,G01,더 충격적인것은,writer
+P00493,P00493-005,added,form,G02,보살펴야 하는,writer
+P00494,P00494-006,added,form,G01,極凶 慘絕이엇으니,writer
+P00494,P00494-009,added,form,G05,無關心 할수가 없는,writer
+P00494,P00494-011,added,form,G01,잇을수 없는 일,writer
+P00495,P00495-013,added,form,G07,불편해지면,reported
+P00495,P00495-017,added,form,G07,갈경우,writer
+P00496,P00496-019,added,form,G03,시키라고,reported
+P00497,P00497-002,added,form,G01,所可太息痛哭者,writer
+P00460,P00460-004,added,form,G06,不知ᄒᆞᄆᆡ,writer
+P00461,P00461-004,added,form,G09,宿願일뿐아니라,writer
+P00461,P00461-010,added,form,G11,明示하는바와같이,writer
+P00461,P00461-018,added,form,G06,强調하는 所以이며,writer
+P00462,P00462-004,added,form,G11,바어니와 들리는,writer
+P00464,P00464-002,added,form,G06,無聞焉ᄒᆞ니,quoted
+P00464,P00464-015,added,form,G06,岌嶪ᄒᆞᄆᆡ,quoted
+P00468,P00468-002,added,form,G06,ᄀᆞᆺᄒᆞᆫ지라,writer
+P00468,P00468-007,added,form,G06,너머지리니,writer
+P00469,P00469-008,added,form,G11,수사본부에 따르면,writer
+P00469,P00469-012,added,form,G06,결과로 이어질,writer
+P00469,P00469-016,added,form,G06,취지에서다,writer
+P00471,P00471-003,added,form,G09,不過하며,writer
+P00471,P00471-003,added,form,G06,此境에 在ᄒᆞ니,writer
+P00471,P00471-004,added,form,G09,치못ᄒᆞᆯᄲᅮᆫ아니라,writer
+P00471,P00471-004,added,form,G11,推究ᄒᆞ건ᄃᆡ,writer
+P00472,P00472-013,added,form,G11,보여준 바와같이,writer
+P00473,P00473-008,added,form,G11,見地보 보면,writer
+P00473,P00473-015,added,form,G11,明示된바와 가티,writer
+P00473,P00473-015,added,form,G11,나타난바와가티,writer
+P00473,P00473-019,added,form,G06,招致할,writer
+P00473,P00473-025,added,form,G06,此에 依하야,writer
+P00473,P00473-026,added,form,G06,인풀레이시언에依하야,writer
+P00474,P00474-003,added,form,G09,관계당국자들뿐만아니라,writer
+P00474,P00474-005,added,form,G06,적은것들이어서,writer
+P00474,P00474-005,added,form,G06,안될수없는만큼,writer
+P00474,P00474-008,added,form,G06,않을수없으니,writer
+P00474,P00474-009,added,form,G09,道理밖에없는,writer
+P00474,P00474-010,added,form,G06,넘어갔기때문에,writer
+P00475,P00475-005,added,form,G11,距離上으로보나,writer
+P00475,P00475-008,added,form,G09,그릴뿐이다,writer
+P00475,P00475-010,added,form,G11,交通量으로 볼지라도,writer
+P00475,P00475-010,added,form,G11,計算으로 볼지라도,writer
+P00475,P00475-018,added,form,G06,딿아 一圈內는,writer
+P00475,P00475-021,added,form,G06,두理由가,writer
+P00476,P00476-003,added,form,G11,證據ᄒᆞ면,writer
+P00476,P00476-003,added,form,G06,落在ᄒᆞᆫ 者니,writer
+P00477,P00477-009,added,form,G06,길이기도하니,writer
+P00478,P00478-011,added,form,G10,人氣戰術로밖에,writer
+P00478,P00478-022,added,form,G09,土地收得稅밖에,writer
+P00478,P00478-024,added,form,G09,國稅뿐만아니라,writer
+P00478,P00478-025,added,form,G06,하지않을수없는 方法,writer
+P00479,P00479-008,added,form,G06,볼 수 없어,writer
+P00480,P00480-006,added,form,G06,暗毀ᄒᆞᆷ으로,writer
+P00482,P00482-003,added,form,G06,斷絕로因한,writer
+P00482,P00482-018,added,form,G06,意味하는것이니,quoted
+P00484,P00484-003,added,form,G11,周知되어있는 바와 같이,writer
+P00485,P00485-001,added,form,G06,藉ᄒᆞᆯ지니,writer
+P00485,P00485-002,added,form,G09,不過幾年,writer
+P00485,P00485-002,added,form,G06,如此ᄒᆞ니,writer
+P00486,P00486-011,added,form,G09,살충제는커녕,writer
+P00486,P00486-011,added,form,G06,병치레가 없어,writer
+P00488,P00488-001,added,form,G06,以食爲天ᄒᆞ나니,quoted
+P00488,P00488-001,added,form,G11,古之所謂,quoted
+P00490,P00490-001,added,form,G06,時之所致로,writer
+P00491,P00491-008,added,form,G10,人間의 거울이라,writer
+P00493,P00493-017,added,form,G09,민생침해사범이 아닌,writer
+P00494,P00494-009,added,form,G06,되는것이니,writer
+P00494,P00494-017,added,form,G09,四千을 不外하니,writer
+P00495,P00495-013,added,form,G06,壓出要因으로 작용하여,reported
+P00495,P00495-017,added,form,G11,이론에 따르면,writer
+P00497,P00497-001,added,form,G11,之說컨,writer
+P00497,P00497-002,added,form,G11,第三欵에 有 曰,writer
+P00498,P00498-020,added,form,G12,浮彫된 問題는,writer
+P00460,P00460-002,added,responsibility,R1,其子孫,writer
+P00466,P00466-004,added,responsibility,R3,중국,reported
+P00476,P00476-003,added,responsibility,R1,該會員들,writer
+P00478,P00478-022,added,responsibility,R2,道와郡,writer
+P00479,P00479-007,added,responsibility,R3,,writer
+P00483,P00483-010,added,responsibility,R10,一線巡警,writer
+P00487,P00487-008,added,responsibility,R1,이 부회장,reported
+P00493,P00493-002,added,responsibility,R1,업주들,writer
+P00493,P00493-012,added,responsibility,R1,폭력조직,writer
+P00496,P00496-018,added,responsibility,R1,伊國의 潜水艦,writer
+P00501,P00501-017,added,form,G01,一考할價値조차 없다,writer
+P00502,P00502-006,added,form,G01,容認치 못할 일,writer
+P00502,P00502-012,added,form,G07,多產하면,writer
+P00506,P00506-003,removed,form,G02,云치 말지어다,quoted
+P00506,P00506-003,added,form,G03,云치 말지어다,quoted
+P00506,P00506-002,added,form,G03,觀ᄒᆞ라,writer
+P00507,P00507-002,added,form,G07,조르기만 하면,reported
+P00507,P00507-004,added,form,G07,節約해서 쓰면,reported
+P00507,P00507-008,added,form,G02,刷新하여야할것,writer
+P00508,P00508-001,added,form,G07,不治則亂,writer
+P00508,P00508-001,added,form,G07,不亂則治,writer
+P00508,P00508-002,added,form,G07,若有ᄒᆞ면,writer
+P00509,P00509-015,added,form,G03,要求하고잇다,writer
+P00511,P00511-009,added,form,G07,발견할경우,reported
+P00512,P00512-002,added,form,G03,試思ᄒᆞ라,writer
+P00512,P00512-003,added,form,G07,盡募集ᄒᆞ면,writer
+P00513,P00513-003,added,form,G03,바란다,quoted
+P00513,P00513-004,added,form,G03,응하라는,reported
+P00515,P00515-006,added,form,G03,요망했고,reported
+P00515,P00515-006,added,form,G03,물려달라고,reported
+P00515,P00515-020,added,form,G02,밝혀야 할,writer
+P00517,P00517-002,added,form,G05,내지안흘수업섯던,writer
+P00518,P00518-011,added,form,G02,돌보아야 할,writer
+P00519,P00519-001,added,form,G01,豈不喜幸萬萬哉아,writer
+P00520,P00520-004,added,form,G07,알면,writer
+P00520,P00520-004,added,form,G07,그러고 보거드면,writer
+P00520,P00520-005,added,form,G07,가졋스면,writer
+P00522,P00522-002,added,form,G03,시험ᄒᆞ여보라,writer
+P00522,P00522-002,added,form,G07,두지아니ᄒᆞ면,reported
+P00522,P00522-004,added,form,G03,시험ᄒᆞ여 보라,writer
+P00525,P00525-029,added,form,G02,있어야한다는,writer
+P00529,P00529-012,added,form,G05,看過할수도없으려니와,writer
+P00530,P00530-003,added,form,G03,하자고,quoted
+P00530,P00530-007,added,form,G02,抑止시켜놓아야만하겠다,reported
+P00530,P00530-012,added,form,G03,걷기를 바라는,writer
+P00531,P00531-001,added,form,G07,專則精,writer
+P00531,P00531-001,added,form,G07,精則通,writer
+P00531,P00531-001,added,form,G07,欲兼治併究則,writer
+P00532,P00532-011,added,form,G03,보호해달라고,reported
+P00532,P00532-012,added,form,G03,시장개방을 촉구했으며,reported
+P00532,P00532-012,added,form,G03,촉구하는,reported
+P00532,P00532-017,added,form,G02,소화해야 할,writer
+P00533,P00533-011,added,form,G07,만들면,reported
+P00533,P00533-012,added,form,G07,精察하는날이면,writer
+P00533,P00533-015,added,form,G07,만든다면,writer
+P00534,P00534-003,added,form,G02,지켜야 할,writer
+P00500,P00500-003,added,form,G06,退陣으로,writer
+P00500,P00500-014,added,form,G06,絶大해진만큼,writer
+P00501,P00501-012,added,form,G06,그리하여,writer
+P00503,P00503-007,added,form,G11,로만 보드라도,writer
+P00503,P00503-014,added,form,G06,보이니만치,writer
+P00503,P00503-020,added,form,G06,잇느니만큼,writer
+P00504,P00504-007,added,form,G11,무게로 보아,writer
+P00505,P00505-004,added,form,G09,名밧게되지못한다,writer
+P00505,P00505-006,added,form,G09,겨우一名밧게,writer
+P00505,P00505-008,added,form,G09,四名밧게업다,writer
+P00506,P00506-002,added,form,G06,是恐ᄒᆞ니,writer
+P00507,P00507-009,added,form,G06,못한것들이므로,writer
+P00507,P00507-015,added,form,G06,있느니만큼,writer
+P00508,P00508-001,added,form,G09,非曰 將治,writer
+P00508,P00508-001,added,form,G06,固所以治日,writer
+P00508,P00508-001,added,form,G06,不識不知ᄒᆞ니,quoted
+P00509,P00509-016,added,form,G06,따라서,writer
+P00510,P00510-018,added,form,G09,아닌 國家관리,writer
+P00511,P00511-011,added,form,G09,총인구5백만밖에,writer
+P00512,P00512-002,added,form,G09,坐擣ᄒᆞᆯ 而已,writer
+P00512,P00512-005,added,form,G09,野蠻的에 不過,writer
+P00512,P00512-005,added,form,G09,自貽伊慼ᄒᆞᆯ 而已,writer
+P00512,P00512-005,added,form,G06,初이니,writer
+P00514,P00514-001,added,form,G09,不過幾点間,writer
+P00515,P00515-013,added,form,G09,역사의식은커녕,writer
+P00516,P00516-003,added,form,G06,사ᄅᆞᆷ들이 될터이니,writer
+P00516,P00516-004,added,form,G06,독일이 될터이니,writer
+P00516,P00516-004,added,form,G06,밋고 잇스니,writer
+P00517,P00517-004,added,form,G06,따라서어떠한,writer
+P00518,P00518-006,added,form,G06,끼여있어서,writer
+P00520,P00520-002,added,form,G06,보ᄂᆡᆺ기에,writer
+P00520,P00520-005,added,form,G09,슈밧게 업ᄂᆞᆫᄃᆡ,writer
+P00520,P00520-005,added,form,G09,二원 밧게ᄂᆞᆫ,writer
+P00520,P00520-005,added,form,G09,불과 六萬원,writer
+P00520,P00520-005,added,form,G09,불과 몃날,writer
+P00521,P00521-003,added,form,G09,지나지 않았다,writer
+P00521,P00521-016,added,form,G06,結果라고도,writer
+P00522,P00522-005,added,form,G06,ᄒᆞᆫ가지도 업스니,writer
+P00523,P00523-016,added,form,G10,‘물타기’로밖에,writer
+P00525,P00525-028,added,form,G06,떠나지 않아서,writer
+P00525,P00525-034,added,form,G06,넘어선만큼,writer
+P00527,P00527-004,added,form,G06,업다 ᄒᆞ엿스니,writer
+P00528,P00528-004,added,form,G06,簡單하므로,writer
+P00530,P00530-003,added,form,G06,으로인해,reported
+P00530,P00530-008,added,form,G11,에서 보는바와같은,writer
+P00531,P00531-001,added,form,G09,不外士之子,writer
+P00532,P00532-022,added,form,G06,미국의 이해때문에,writer
+P00533,P00533-007,added,form,G06,理由라고한다,reported
+P00534,P00534-016,added,form,G06,그리하여,writer
+P00534,P00534-021,added,form,G06,이동에 의해,writer
+P00526,P00526-001,removed,form,G06,자리인즉,writer
+P00501,P00501-021,added,responsibility,R1,,writer
+P00518,P00518-006,added,responsibility,R2,도박主婦들,writer
+P00518,P00518-011,added,responsibility,R1,主婦들,writer
+P00523,P00523-000,added,responsibility,R1,김기식,quoted
+P00525,P00525-023,added,responsibility,R6,有權者들,writer
+P00525,P00525-026,added,responsibility,R6,賣票를 敢히 한 사람,writer
+P00525,P00525-032,added,responsibility,R1,反革命分子들,writer
+P00526,P00526-001,added,responsibility,R2,일진회,writer
+P00538,P00538-028,added,form,G07,잇스면,quoted
+P00538,P00538-038,added,form,G07,ᄀᆞ라치시면,quoted
+P00538,P00538-054,added,form,G01,급ᄒᆞᆷ이라,writer
+P00538,P00538-084,added,form,G07,들으면,writer
+P00539,P00539-004,added,form,G07,惡用하지 안는限,writer
+P00539,P00539-008,added,form,G02,許可를 받어야 된다,reported
+P00539,P00539-008,added,form,G02,加入하여야 된다,reported
+P00539,P00539-013,added,form,G02,適合하여야 할것,writer
+P00540,P00540-007,added,form,G01,가장 중요한 要素,writer
+P00540,P00540-008,added,form,G01,중요한 다른 어떤것도없다,writer
+P00540,P00540-010,added,form,G01,마찬가지로 중요하다,writer
+P00540,P00540-015,added,form,G07,그릇된점이있다면,writer
+P00542,P00542-014,added,form,G05,不可避한일,writer
+P00543,P00543-002,added,form,G07,起端이면,writer
+P00544,P00544-014,added,form,G02,먼저 해야할,writer
+P00545,P00545-008,added,form,G01,많은 문제가 있다,reported
+P00546,P00546-012,added,form,G02,따져야 할,writer
+P00546,P00546-016,added,form,G02,民營化하여야 하지않겠느냐,reported
+P00546,P00546-017,added,form,G02,따져야할,writer
+P00548,P00548-016,added,form,G02,査察이어야 하기,writer
+P00548,P00548-021,added,form,G01,옳지못한,writer
+P00549,P00549-014,added,form,G01,우려할,writer
+P00549,P00549-021,added,form,G02,있어야 할,writer
+P00549,P00549-024,added,form,G02,뒤따라야할,writer
+P00549,P00549-024,added,form,G02,必要한것은,writer
+P00550,P00550-010,added,form,G07,갖고있으면,writer
+P00550,P00550-019,added,form,G07,그렇다면,writer
+P00551,P00551-025,added,form,G07,하지않으면,quoted
+P00553,P00553-007,added,form,G07,經하면,writer
+P00553,P00553-018,added,form,G01,適當치 안는가,writer
+P00554,P00554-021,added,form,G02,沒收하여야하거니와,writer
+P00554,P00554-023,added,form,G07,制限하면,writer
+P00555,P00555-000,added,form,G03,收拾을바라며,writer
+P00555,P00555-005,added,form,G01,容易한일은 아니다,writer
+P00555,P00555-017,added,form,G01,多幸한결과,writer
+P00555,P00555-017,added,form,G01,不幸한 現象,writer
+P00556,P00556-016,added,form,G05,疎忽히 할수 없는,writer
+P00556,P00556-024,added,form,G02,取하여야할,writer
+P00556,P00556-024,added,form,G05,看過치 못할,writer
+P00557,P00557-000,added,form,G07,유죄면,writer
+P00558,P00558-007,added,form,G07,採擇 한다면,writer
+P00558,P00558-014,added,form,G02,잇어야 하겟지만은,writer
+P00558,P00558-018,added,form,G01,더急하다,writer
+P00559,P00559-012,added,form,G02,愼重을 要하는,writer
+P00560,P00560-006,added,form,G07,貪饕을 見ᄒᆞ면,writer
+P00560,P00560-006,added,form,G07,嫉妬를 見ᄒᆞ면,writer
+P00560,P00560-022,added,form,G07,人이오 愛國心이 無ᄒᆞ면,writer
+P00561,P00561-016,added,form,G02,해야 할,writer
+P00562,P00562-014,added,form,G02,않으면안되는,writer
+P00563,P00563-003,added,form,G01,어려운일이라,writer
+P00563,P00563-009,added,form,G07,만히잇다할진대,writer
+P00564,P00564-010,added,form,G01,걱정되는 일이다,writer
+P00565,P00565-003,added,form,G01,重大한것이다,writer
+P00565,P00565-005,added,form,G02,輸入하여야 함에도,writer
+P00566,P00566-018,added,form,G02,遵守할것은,writer
+P00567,P00567-010,added,form,G07,子女가잇으면,reported
+P00567,P00567-010,added,form,G07,하나이면,reported
+P00567,P00567-010,added,form,G07,둘이면,reported
+P00567,P00567-010,added,form,G07,셋以上이면,reported
+P00567,P00567-011,added,form,G07,만일,reported
+P00567,P00567-014,added,form,G02,保護하여야할,writer
+P00567,P00567-023,added,form,G07,주면,writer
+P00567,P00567-024,added,form,G07,行하면,reported
+P00568,P00568-003,added,form,G07,務ᄒᆞ면,writer
+P00568,P00568-003,added,form,G07,讓ᄒᆞ면,writer
+P00568,P00568-003,added,form,G07,作ᄒᆞ면,writer
+P00568,P00568-005,added,form,G07,一退ᄒᆞ면,reported
+P00568,P00568-005,added,form,G01,良策이라,writer
+P00569,P00569-003,added,form,G03,돌려주라고,reported
+P00569,P00569-004,added,form,G02,配分되어야겠기,writer
+P00569,P00569-018,added,form,G01,부조리한 현상,writer
+P00569,P00569-019,added,form,G05,不可避하다고,reported
+P00570,P00570-001,added,form,G07,不動이면,writer
+P00570,P00570-001,added,form,G07,不進이면,writer
+P00570,P00570-001,added,form,G07,一往ᄒᆞ면,reported
+P00536,P00536-004,added,form,G09,17%정도밖에,writer
+P00536,P00536-005,added,form,G09,지나지 않게,writer
+P00536,P00536-011,added,form,G09,41.9%밖에,writer
+P00536,P00536-014,added,form,G06,敎育인 만큼,writer
+P00538,P00538-054,added,form,G12,가장 시무에 급ᄒᆞᆷ,writer
+P00539,P00539-008,added,form,G06,停止되는것인만큼,writer
+P00539,P00539-013,added,form,G06,하는 것인만큼,writer
+P00539,P00539-013,added,form,G06,處地에 잇는 것인즉,writer
+P00541,P00541-004,added,form,G09,에不過할진대,writer
+P00541,P00541-006,added,form,G06,民主化에依하여,writer
+P00542,P00542-007,added,form,G09,不過一年에,writer
+P00542,P00542-012,added,form,G09,一年밖에,writer
+P00542,P00542-017,added,form,G06,한만큼,writer
+P00545,P00545-012,added,form,G09,키우는 길밖에,writer
+P00546,P00546-019,added,form,G10,말하자면,writer
+P00547,P00547-004,added,form,G09,死傷되엇을뿐 아니라,reported
+P00547,P00547-004,added,form,G06,重傷을 받은 結果,reported
+P00547,P00547-006,added,form,G06,不一致한 結果로,reported
+P00547,P00547-008,added,form,G06,近因으로는,writer
+P00547,P00547-010,added,form,G09,다름이 아니다,writer
+P00547,P00547-013,added,form,G09,工業밖에,writer
+P00547,P00547-024,added,form,G10,볼수밖에없는,writer
+P00547,P00547-025,added,form,G06,바이니만큼,writer
+P00548,P00548-023,added,form,G06,길을 닦는것이니,writer
+P00549,P00549-008,added,form,G09,經濟的不信만이 아니라,writer
+P00551,P00551-010,added,form,G09,報復만으론,reported
+P00551,P00551-012,added,form,G06,징수로 해서,writer
+P00551,P00551-021,added,form,G09,그런 것뿐,quoted
+P00551,P00551-030,added,form,G06,이들로해서,writer
+P00552,P00552-004,added,form,G06,투표용지가 없어서,writer
+P00553,P00553-018,added,form,G06,餘念이 없으니,writer
+P00554,P00554-012,added,form,G06,이로因한,writer
+P00555,P00555-002,added,form,G06,人種對立으로因한,writer
+P00555,P00555-008,added,form,G09,問題가 아니라,writer
+P00555,P00555-012,added,form,G06,주게하는 결과가,writer
+P00556,P00556-007,added,form,G06,日曜日 이므로,writer
+P00556,P00556-007,added,form,G06,이때이므로,writer
+P00556,P00556-007,added,form,G06,잇느니만큼,writer
+P00556,P00556-009,added,form,G06,다고 하므로,writer
+P00557,P00557-009,added,form,G06,는 이유로,writer
+P00558,P00558-003,added,form,G06,되는만치,writer
+P00559,P00559-006,added,form,G06,實施中에 잇으므로,writer
+P00559,P00559-009,added,form,G09,豫算만으로는,writer
+P00559,P00559-014,added,form,G06,避해야 할것이니,writer
+P00559,P00559-017,added,form,G06,對遇問題로,writer
+P00559,P00559-018,added,form,G11,內容으로 보건대,reported
+P00559,P00559-019,added,form,G06,念慮가잇으므로,reported
+P00559,P00559-020,added,form,G06,인지라,writer
+P00559,P00559-022,added,form,G06,가지는것이니,writer
+P00562,P00562-015,added,form,G06,저작권조약가입으로,writer
+P00562,P00562-018,added,form,G12,무엇보다 중요한,writer
+P00563,P00563-003,added,form,G06,못하여잇느니만치,writer
+P00563,P00563-003,added,form,G06,하는結果을,writer
+P00563,P00563-009,added,form,G06,한 結果를,writer
+P00563,P00563-010,added,form,G12,緊且急한,writer
+P00564,P00564-005,added,form,G06,하게 되엇으므로,writer
+P00564,P00564-006,added,form,G06,者인것만큼,writer
+P00564,P00564-010,added,form,G06,모르는것이니,writer
+P00565,P00565-003,added,form,G06,管理하느니만치,writer
+P00565,P00565-010,added,form,G09,三割밖에,writer
+P00566,P00566-005,added,form,G06,現象으로 因하여,writer
+P00566,P00566-009,added,form,G06,그런만큰,writer
+P00566,P00566-015,added,form,G06,需要되고잇는 만큼,writer
+P00566,P00566-016,added,form,G06,하는것인만큼,writer
+P00566,P00566-018,added,form,G06,實施된것인만큼,writer
+P00567,P00567-019,added,form,G06,輸入으로 因한,writer
+P00567,P00567-019,added,form,G11,計算하여보면,writer
+P00568,P00568-007,added,form,G09,過치못ᄒᆞᆯ지로다,writer
+P00545,P00545-014,added,responsibility,R7,,writer
+P00547,P00547-016,added,responsibility,R1,列國,writer
+P00548,P00548-004,added,responsibility,R1,이들,writer
+P00548,P00548-011,added,responsibility,R1,傀儡들,writer
+P00548,P00548-022,added,responsibility,R3,,writer
+P00548,P00548-023,added,responsibility,R3,,writer
+P00549,P00549-021,added,responsibility,R3,,writer
+P00551,P00551-003,added,responsibility,R1,이들,writer
+P00551,P00551-006,added,responsibility,R5,「解決士」3명,writer
+P00551,P00551-009,added,responsibility,R1,市場상인金씨,writer
+P00551,P00551-010,added,responsibility,R1,그,reported
+P00552,P00552-011,added,responsibility,R1,,writer
+P00553,P00553-020,added,responsibility,R6,水組當局,writer
+P00556,P00556-013,added,responsibility,R8,十九路軍,quoted
+P00557,P00557-015,added,responsibility,R1,박근혜 정부,reported
+P00561,P00561-007,added,responsibility,R7,국정운영체제,writer
+P00580,P00580-005,removed,form,G02,太甘타 말지어다,writer
+P00580,P00580-005,added,form,G03,말지어다,writer
+P00587,P00587-014,removed,form,G02,奮發할지어다,writer
+P00587,P00587-014,added,form,G03,奮發할지어다,writer
+P00598,P00598-149,removed,form,G02,ᄀᆞ라칠지어다,writer
+P00598,P00598-149,added,form,G03,ᄀᆞ라칠지어다,writer
+P00576,P00576-012,added,form,G07,빌지 안코는,writer
+P00579,P00579-028,added,form,G01,타당한지 의문이다,writer
+P00581,P00581-029,added,form,G03,만들자,quoted
+P00588,P00588-002,added,form,G07,벼ᄉᆞᆯ을 ᄒᆞ면,writer
+P00598,P00598-089,added,form,G07,되기만 ᄒᆞᆯ진ᄃᆡ,writer
+P00598,P00598-106,added,form,G03,셜치ᄒᆞ쟈,quoted
+P00598,P00598-111,added,form,G03,ᄃᆡ살ᄒᆞ라,quoted
+P00600,P00600-018,added,form,G02,上塲되어야 할것,writer
+P00601,P00601-019,added,form,G05,免不得한 事實,writer
+P00602,P00602-004,added,form,G01,劣하도다,writer
+P00603,P00603-000,added,form,G01,不謹愼한行動,writer
+P00572,P00572-008,added,form,G06,그치고 있으니,writer
+P00573,P00573-006,added,form,G06,原因을 둔것,writer
+P00573,P00573-019,added,form,G06,잇으니,writer
+P00574,P00574-002,added,form,G06,만흐니,writer
+P00574,P00574-041,added,form,G06,반포ᄒᆞ셧스니,writer
+P00574,P00574-049,added,form,G06,ᄉᆡᆼ길 터이니,writer
+P00576,P00576-007,added,form,G06,것인만큼,writer
+P00576,P00576-010,added,form,G06,잇을것 인즉,writer
+P00576,P00576-017,added,form,G06,잇엇스니,writer
+P00578,P00578-001,added,form,G11,만ᄒᆞ건ᄃᆡ,writer
+P00578,P00578-037,added,form,G06,모양이니,writer
+P00579,P00579-008,added,form,G06,그러니까,writer
+P00579,P00579-021,added,form,G10,뜻인가,writer
+P00580,P00580-003,added,form,G09,日本ᄲᅮᆫ이며,writer
+P00581,P00581-025,added,form,G06,초래된다,writer
+P00582,P00582-001,added,form,G10,皆狐行也,writer
+P00582,P00582-001,added,form,G06,久矣니,writer
+P00584,P00584-046,added,form,G10,말ᄒᆞᆷ이어니와,writer
+P00584,P00584-063,added,form,G06,그런즉,writer
+P00584,P00584-069,added,form,G06,잇슨즉,writer
+P00584,P00584-072,added,form,G12,마ᄋᆞᆷ에 달닌,writer
+P00585,P00585-014,added,form,G06,사이라 하니,writer
+P00586,P00586-001,added,form,G06,맛하스니,writer
+P00586,P00586-001,added,form,G06,버린즉,writer
+P00586,P00586-001,added,form,G06,ᄉᆡᆼ겨스니,writer
+P00588,P00588-002,added,form,G09,ᄉᆡᆼ각들 ᄲᅮᆫ이라,writer
+P00588,P00588-002,added,form,G12,살슈 업ᄂᆞᆫ ᄭᆞᄃᆞᆰ은,writer
+P00588,P00588-002,added,form,G06,ᄆᆞᄋᆞᆷ이 잇슨즉,writer
+P00588,P00588-002,added,form,G06,업스니,writer
+P00588,P00588-002,added,form,G06,가져스니,writer
+P00588,P00588-002,added,form,G06,먹고 산즉,writer
+P00588,P00588-002,added,form,G06,사셔쓰니,writer
+P00588,P00588-002,added,form,G06,ᄉᆡᆼ길터이니,writer
+P00589,P00589-014,added,form,G09,불과한,writer
+P00591,P00591-009,added,form,G06,있으므로,reported
+P00591,P00591-016,added,form,G06,없지않으니,writer
+P00591,P00591-019,added,form,G12,문제되는것은,writer
+P00591,P00591-022,added,form,G06,때인만큼,writer
+P00592,P00592-006,added,form,G11,通信을 綜合하면,writer
+P00592,P00592-011,added,form,G10,一例가 아니랴,writer
+P00593,P00593-014,added,form,G06,잇슬뿐이니,writer
+P00593,P00593-014,added,form,G06,自由로울뿐이니,writer
+P00594,P00594-005,added,form,G06,發表되엇으니,writer
+P00594,P00594-007,added,form,G06,四升이어서,writer
+P00594,P00594-008,added,form,G06,消費되니,writer
+P00595,P00595-019,added,form,G06,걸려,writer
+P00597,P00597-011,added,form,G06,포기선언에 의해,writer
+P00598,P00598-070,added,form,G10,ᄯᅳᆺ신즉,writer
+P00598,P00598-104,added,form,G06,두라ᄒᆞᆯ 터이니,quoted
+P00598,P00598-127,added,form,G06,말지니,writer
+P00600,P00600-007,added,form,G09,奏効라고만봄은,writer
+P00600,P00600-014,added,form,G06,摩擦이잇어서,writer
+P00600,P00600-018,added,form,G06,할것이어서,writer
+P00602,P00602-003,added,form,G09,求하랴하지아니하고,writer
+P00602,P00602-004,added,form,G10,戰時의制度이오,writer
+P00602,P00602-004,added,form,G09,歸할뿐이니,writer
+P00602,P00602-004,added,form,G12,는或恐,writer
+P00602,P00602-004,added,form,G12,는昨,writer
+P00602,P00602-004,added,form,G06,標榜하얏스니,writer
+P00602,P00602-005,added,form,G06,深하니,writer
+P00602,P00602-005,added,form,G06,知함으로,writer
+P00602,P00602-005,added,form,G06,出한지라,writer
+P00602,P00602-005,added,form,G06,만하니,writer
+P00602,P00602-005,added,form,G10,導火線이안일가,writer
+P00603,P00603-009,added,form,G06,없다고 하여서,reported
+P00603,P00603-009,added,form,G06,應從치아니하기에,reported
+P00603,P00603-011,added,form,G06,되엇다하니,writer
+P00603,P00603-011,added,form,G11,點으로보아서,writer
+P00573,P00573-011,added,responsibility,R5,獨逸,writer
+P00576,P00576-002,added,responsibility,R1,調査者,writer
+P00578,P00578-029,added,responsibility,R7,우리,writer
+P00589,P00589-003,added,responsibility,R6,鄭泰守회장,writer
+P00590,P00590-023,added,responsibility,R7,,writer
+P00596,P00596-007,removed,responsibility,R2,,writer
+P00597,P00597-020,added,responsibility,R7,방송인들,writer
+P00598,P00598-033,added,responsibility,R6,관쟝,writer
+P00598,P00598-034,added,responsibility,R6,관장,writer
+P00599,P00599-004,added,responsibility,R5,한양,writer
+P00599,P00599-006,added,responsibility,R1,,reported
+P00616,P00616-020,removed,form,G02,應할지어다,writer
+P00616,P00616-020,added,form,G03,應할지어다,writer
+P00616,P00616-022,removed,form,G02,總進出할지어다,writer
+P00616,P00616-022,added,form,G03,總進出할지어다,writer
+P00617,P00617-005,removed,form,G02,養成ᄒᆞᆯ지어다,writer
+P00617,P00617-005,added,form,G03,養成ᄒᆞᆯ지어다,writer
+P00630,P00630-026,removed,form,G01,필요한 일,writer
+P00630,P00630-026,added,form,G02,필요한 일,writer
+P00606,P00606-019,added,form,G01,조흔일이오,writer
+P00610,P00610-012,added,form,G03,원 ᄒᆞ노라,quoted
+P00611,P00611-004,added,form,G03,나종 ᄒᆞ라,quoted
+P00611,P00611-011,added,form,G02,일심되여야 ᄒᆞ겟단,reported
+P00614,P00614-003,added,form,G03,심으라,quoted
+P00615,P00615-001,added,form,G07,苟有할진즉,writer
+P00616,P00616-026,added,form,G07,境遇이면,writer
+P00618,P00618-007,added,form,G03,表明하라,quoted
+P00619,P00619-005,added,form,G01,利로운일이 아니,reported
+P00622,P00622-004,added,form,G02,强行할 必要가,writer
+P00628,P00628-014,added,form,G02,考慮를要할,writer
+P00630,P00630-013,added,form,G07,모자란다면,writer
+P00633,P00633-005,added,form,G01,이상한일이며,writer
+P00634,P00634-006,added,form,G02,조절할 필요가 있다,reported
+P00636,P00636-010,added,form,G01,重大한 問題,writer
+P00637,P00637-003,added,form,G02,必要하게되엇다,writer
+P00637,P00637-013,added,form,G02,考究를 要하는것,writer
+P00638,P00638-003,added,form,G03,投하라,writer
+P00639,P00639-004,added,form,G02,이룩해야만 하겠다,reported
+P00639,P00639-012,added,form,G02,있어서는 안될일,writer
+P00640,P00640-002,added,form,G01,큰 일이라,writer
+P00605,P00605-006,added,form,G06,聲明하엿으니,writer
+P00607,P00607-006,added,form,G12,뎨ᄌᆞ의게 잇나니,writer
+P00607,P00607-006,added,form,G06,못 ᄒᆞ엿스니,writer
+P00607,P00607-007,added,form,G06,늑쵸가 업서셔,writer
+P00610,P00610-015,added,form,G06,구원 ᄒᆞ니,quoted
+P00610,P00610-015,added,form,G06,결쳐 ᄒᆞ니,quoted
+P00610,P00610-018,added,form,G06,학졍 ᄒᆞ니,quoted
+P00611,P00611-019,added,form,G06,못ᄒᆞ게 ᄒᆞ니,quoted
+P00614,P00614-054,added,form,G06,심약ᄒᆞ야,writer
+P00614,P00614-070,added,form,G06,그러고 본즉,writer
+P00614,P00614-084,added,form,G06,볼 터이니,writer
+P00615,P00615-001,added,form,G11,可知ᄒᆞ건ᄃᆡ,writer
+P00615,P00615-003,added,form,G11,計컨ᄃᆡ,writer
+P00616,P00616-007,added,form,G06,苦心한結果,writer
+P00616,P00616-022,added,form,G06,劇性的이어서,writer
+P00617,P00617-005,added,form,G06,滋長ᄒᆞ니,writer
+P00617,P00617-006,added,form,G06,有ᄒᆞᆫ 바니,writer
+P00619,P00619-019,added,form,G06,呼稱함으로써,writer
+P00621,P00621-019,added,form,G10,戰鬪가 아닐수없다,writer
+P00622,P00622-013,added,form,G06,되엇다하야,writer
+P00622,P00622-013,added,form,G06,아니할것이니,writer
+P00623,P00623-006,added,form,G06,나ᄂᆞ니,writer
+P00623,P00623-010,added,form,G06,롱락ᄒᆞᄂᆞ니,writer
+P00623,P00623-020,added,form,G06,버더가ᄆᆡ,writer
+P00623,P00623-030,added,form,G06,못 ᄒᆞ니,writer
+P00624,P00624-008,added,form,G06,무르익어가고있어,writer
+P00625,P00625-012,added,form,G06,할는지도,writer
+P00625,P00625-019,added,form,G12,첫째條件이,writer
+P00626,P00626-020,added,form,G09,제도만으로,writer
+P00627,P00627-019,added,form,G06,꼴이어서,writer
+P00627,P00627-026,added,form,G06,골몰하다보니,writer
+P00628,P00628-006,added,form,G06,亘한만치,writer
+P00628,P00628-008,added,form,G06,許多하야,writer
+P00630,P00630-018,added,form,G11,사정에 비추어,writer
+P00631,P00631-001,added,form,G06,血淚也니,writer
+P00631,P00631-002,added,form,G06,三郡地方ᄒᆞ니,writer
+P00631,P00631-003,added,form,G06,之秋也니,writer
+P00633,P00633-003,added,form,G06,일꺼리가없어,writer
+P00633,P00633-003,added,form,G11,달리는것을보면,writer
+P00633,P00633-005,added,form,G06,보통이니,writer
+P00634,P00634-018,added,form,G11,말도 들린다,reported
+P00635,P00635-014,added,form,G12,유권자에게 달려있는데,writer
+P00636,P00636-009,added,form,G06,增產이어서,writer
+P00637,P00637-003,added,form,G06,없지안하서,writer
+P00637,P00637-007,added,form,G06,안헛으니,writer
+P00637,P00637-013,added,form,G11,前述한바와같이,writer
+P00638,P00638-007,added,form,G06,英國人이니,writer
+P00638,P00638-009,added,form,G06,되얏스니,writer
+P00639,P00639-006,added,form,G06,그결과,writer
+P00639,P00639-008,added,form,G06,軍事支援으로,writer
+P00639,P00639-013,added,form,G06,가로놓여있어,writer
+P00609,P00609-005,added,responsibility,R1,최 비서관,writer
+P00609,P00609-007,added,responsibility,R6,피의자,writer
+P00610,P00610-018,removed,responsibility,R11,대한 졍부,writer
+P00610,P00610-018,added,responsibility,R11,대한 졍부,quoted
+P00610,P00610-018,removed,responsibility,R1,관쟝,writer
+P00610,P00610-018,added,responsibility,R1,관쟝,quoted
+P00614,P00614-109,added,responsibility,R2,,writer
+P00616,P00616-007,added,responsibility,R2,우리先民,writer
+P00621,P00621-022,added,responsibility,R4,이들,writer
+P00621,P00621-026,added,responsibility,R6,분들,writer
+P00627,P00627-033,added,responsibility,R6,일부 대기업주,writer
+P00630,P00630-008,added,responsibility,R3,,writer
+P00639,P00639-007,added,responsibility,R3,第三國,writer
+P00641,P00641-014,added,form,G03,바란다고,quoted
+P00647,P00647-011,added,form,G01,걱정이다,writer
+P00647,P00647-015,added,form,G03,철군하자,quoted
+P00651,P00651-005,added,form,G07,若得其人이어든,writer
+P00653,P00653-012,added,form,G01,가장重要한 任務,writer
+P00662,P00662-001,added,form,G01,一大問題인,writer
+P00662,P00662-001,added,form,G05,看過키 不可ᄒᆞᆫ,writer
+P00662,P00662-002,added,form,G02,宜乎實地履行,writer
+P00665,P00665-006,added,form,G03,請願ᄒᆞ라고,quoted
+P00666,P00666-009,added,form,G02,事情이 잇어야 할것,writer
+P00667,P00667-004,added,form,G02,가저야할 것은,writer
+P00667,P00667-004,added,form,G03,考慮가 要求되는것,writer
+P00667,P00667-007,added,form,G02,必要하다 하겟지만,writer
+P00667,P00667-007,added,form,G02,新設하여야 되겟다,reported
+P00667,P00667-009,added,form,G01,마땅한 일이 아니면,writer
+P00668,P00668-010,added,form,G01,가장 重要한것이다,writer
+P00669,P00669-012,added,form,G02,들어야 할것이다,writer
+P00671,P00671-002,added,form,G05,不可避한것이라고,writer
+P00672,P00672-013,added,form,G02,先決을 要하는,writer
+P00672,P00672-015,added,form,G02,檢討를 要하는일,writer
+P00673,P00673-002,added,form,G07,不破殺戒어던,quoted
+P00673,P00673-002,added,form,G07,授其尾면,quoted
+P00675,P00675-012,added,form,G01,當然한所致,writer
+P00675,P00675-016,added,form,G01,나쁘지,quoted
+P00641,P00641-008,added,form,G09,했을 뿐,writer
+P00641,P00641-010,added,form,G11,우려가 나온다,reported
+P00641,P00641-017,added,form,G12,주요 이유 중 하나가,writer
+P00642,P00642-004,added,form,G11,고려할 때,writer
+P00643,P00643-011,added,form,G06,다 ᄒᆞ기에,quoted
+P00643,P00643-016,added,form,G06,난다 ᄒᆞ기에,quoted
+P00643,P00643-087,added,form,G06,잇슨즉,writer
+P00643,P00643-091,added,form,G06,그런즉,writer
+P00644,P00644-006,added,form,G06,때인즉,writer
+P00645,P00645-002,added,form,G11,론셜에 보면,writer
+P00645,P00645-019,added,form,G11,의론컨ᄃᆡ,writer
+P00645,P00645-047,added,form,G06,못ᄒᆞᆯ지니,writer
+P00645,P00645-072,added,form,G06,보ᄂᆡ니,writer
+P00647,P00647-022,added,form,G06,으로제재국면,writer
+P00648,P00648-022,added,form,G12,보장이야말로,writer
+P00648,P00648-022,added,form,G06,고무함으로써,writer
+P00650,P00650-001,added,form,G06,ᄒᆞ얏스니,writer
+P00650,P00650-003,added,form,G06,新異ᄒᆞ니,writer
+P00650,P00650-004,added,form,G06,ᄒᆞᆯ것이니,writer
+P00652,P00652-004,added,form,G06,되지않아,writer
+P00652,P00652-015,added,form,G10,길이아닌가,writer
+P00653,P00653-007,added,form,G06,두려워하는남어지,writer
+P00654,P00654-007,added,form,G06,要望되는것이니,writer
+P00655,P00655-004,added,form,G11,報道된바이어니와,writer
+P00655,P00655-010,added,form,G06,적지않을것이니,writer
+P00655,P00655-018,added,form,G06,關係되나니,writer
+P00655,P00655-020,added,form,G09,學術뿐만아니라,writer
+P00657,P00657-002,added,form,G06,有ᄒᆞᆫ 국民이라,writer
+P00658,P00658-004,added,form,G06,欠乏한지라,writer
+P00658,P00658-004,added,form,G06,全無하니,writer
+P00658,P00658-005,added,form,G06,帶함이라,writer
+P00658,P00658-008,added,form,G06,生產일세라,writer
+P00659,P00659-002,added,form,G06,되엿스니,writer
+P00659,P00659-004,added,form,G06,힘 입엇스니,writer
+P00659,P00659-005,added,form,G06,들엇스니,writer
+P00659,P00659-005,added,form,G06,ᄒᆞᆯ터이니,writer
+P00661,P00661-006,added,form,G06,미치지 못해,writer
+P00662,P00662-001,added,form,G06,一大問題인 즉,writer
+P00662,P00662-002,added,form,G06,提出ᄒᆞ엿슨 즉,writer
+P00662,P00662-002,added,form,G06,不可則止니,writer
+P00663,P00663-001,added,form,G06,所用이되니,writer
+P00663,P00663-001,added,form,G06,生滅의 機關이니,writer
+P00664,P00664-011,added,form,G12,첫째의 意義가,writer
+P00664,P00664-022,added,form,G11,指摘했듯이,writer
+P00666,P00666-011,added,form,G06,地域이라,writer
+P00666,P00666-011,added,form,G06,지금이라,writer
+P00667,P00667-007,added,form,G06,大都市인즉,writer
+P00667,P00667-007,added,form,G06,잇을뿐이어서,writer
+P00667,P00667-010,added,form,G06,바이니이러고서,writer
+P00667,P00667-011,added,form,G06,되엇다는 바이니,writer
+P00667,P00667-013,added,form,G06,것일지니,writer
+P00667,P00667-014,added,form,G06,것인즉,writer
+P00667,P00667-014,added,form,G10,過誤를 犯한것이라,writer
+P00668,P00668-006,added,form,G06,追窮하는바람에,writer
+P00668,P00668-014,added,form,G11,대로보아,writer
+P00669,P00669-019,added,form,G06,어른들이기에,writer
+P00669,P00669-023,added,form,G06,닥쳐올것임에,writer
+P00670,P00670-010,added,form,G10,모독 아닌가,quoted
+P00671,P00671-005,added,form,G06,억찌를쓰고있으니,writer
+P00671,P00671-009,added,form,G06,所以인것이다,writer
+P00671,P00671-014,added,form,G10,證左로 밖에,writer
+P00671,P00671-015,added,form,G11,지적한바대로,writer
+P00672,P00672-005,added,form,G11,경우에서보듯,writer
+P00674,P00674-004,added,form,G06,期待케하는지라,writer
+P00674,P00674-005,added,form,G06,五錢도한다니,writer
+P00674,P00674-009,added,form,G06,그結果,writer
+P00674,P00674-009,added,form,G06,될것이니,writer
+P00674,P00674-011,added,form,G06,안흘수없는것이니,writer
+P00674,P00674-012,added,form,G06,도잇는것이니,writer
+P00674,P00674-014,added,form,G06,不要하는것이니,writer
+P00675,P00675-005,added,form,G09,있었을뿐,writer
+P00675,P00675-005,added,form,G11,新聞은報道하였다,writer
+P00675,P00675-011,added,form,G06,것이어서,writer
+P00675,P00675-015,added,form,G06,하겠다고하기에,quoted
+P00676,P00676-011,added,form,G06,치료약이 있어,writer
+P00647,P00647-016,added,responsibility,R1,북한,writer
+P00660,P00660-004,added,responsibility,R3,,writer
+P00665,P00665-003,added,responsibility,R2,彼,writer
+P00668,P00668-011,added,responsibility,R1,,reported
+P00670,P00670-012,added,responsibility,R3,,quoted
+P00677,P00677-008,added,form,G01,쯤은좋으나,writer
+P00677,P00677-011,added,form,G01,公娼廢止는 좋지마는,writer
+P00678,P00678-012,added,form,G01,거시 맛당ᄒᆞ거늘,quoted
+P00678,P00678-015,added,form,G03,당ᄒᆞ야 보라,quoted
+P00679,P00679-003,added,form,G01,가장緊要하다,writer
+P00679,P00679-008,added,form,G02,一考를 要할,writer
+P00680,P00680-013,added,form,G02,존중해야 한다,quoted
+P00681,P00681-011,added,form,G07,필요하면,reported
+P00689,P00689-014,added,form,G07,터지기만하면,reported
+P00692,P00692-008,added,form,G05,불가피해 보인다,writer
+P00693,P00693-004,added,form,G01,多幸인것,writer
+P00696,P00696-011,added,form,G01,當然타하겟으나,writer
+P00699,P00699-009,added,form,G05,수밖에 없었다,writer
+P00700,P00700-019,added,form,G05,불가피하게 되어있다,writer
+P00701,P00701-014,added,form,G01,최우선이다,writer
+P00702,P00702-018,added,form,G07,업셔서ᄂᆞᆫ,reported
+P00702,P00702-119,added,form,G01,대단히 놉고 크다,writer
+P00704,P00704-001,added,form,G03,勸告ᄒᆞ노라,writer
+P00708,P00708-007,added,form,G05,避치못할 形勢이엇다,writer
+P00677,P00677-008,added,form,G06,없지못한것이니,writer
+P00678,P00678-012,added,form,G06,그런즉,quoted
+P00678,P00678-027,added,form,G06,ᄌᆞᄆᆡ들이니,writer
+P00678,P00678-044,added,form,G06,ᄉᆡᆼ기나니,writer
+P00679,P00679-011,added,form,G06,큰것이매,writer
+P00680,P00680-007,added,form,G11,지적이 끊이지,reported
+P00680,P00680-011,added,form,G11,우려가 나온다,reported
+P00681,P00681-020,added,form,G10,카드 중 하나다,writer
+P00682,P00682-006,added,form,G06,하는形,writer
+P00682,P00682-007,added,form,G06,關係로,writer
+P00682,P00682-011,added,form,G06,보게될터이니,writer
+P00683,P00683-008,added,form,G06,起因한,writer
+P00683,P00683-008,added,form,G06,注力하는 나머지,writer
+P00683,P00683-011,added,form,G06,理由로,writer
+P00685,P00685-014,added,form,G06,모양이어서,writer
+P00685,P00685-015,added,form,G06,하는터이니,writer
+P00685,P00685-018,added,form,G06,除去될것이니,writer
+P00685,P00685-025,added,form,G06,녁이는것이니,writer
+P00686,P00686-005,added,form,G06,現象으로해서,writer
+P00686,P00686-007,added,form,G06,하나인지라,writer
+P00686,P00686-009,added,form,G06,도움으로,writer
+P00686,P00686-013,added,form,G11,報道로는,writer
+P00686,P00686-019,added,form,G10,變死로 볼것,writer
+P00686,P00686-020,added,form,G06,이라 此際에,writer
+P00689,P00689-021,added,form,G06,셈인즉,writer
+P00689,P00689-022,added,form,G06,이기고있는터인즉,writer
+P00691,P00691-014,added,form,G06,하게 된것인지는,writer
+P00692,P00692-005,added,form,G06,구속됨으로써,writer
+P00692,P00692-007,added,form,G06,통보해,writer
+P00693,P00693-004,added,form,G06,關係等으로,writer
+P00693,P00693-004,added,form,G06,平定되엇스니,writer
+P00693,P00693-006,added,form,G06,딸하서비록,writer
+P00693,P00693-006,added,form,G06,觀火니,writer
+P00693,P00693-006,added,form,G06,딸하서中央의,writer
+P00693,P00693-006,added,form,G06,일이잇슬것이니,writer
+P00693,P00693-008,added,form,G06,그러니까,writer
+P00694,P00694-001,added,form,G06,自在ᄒᆞᆫ즉,writer
+P00694,P00694-002,added,form,G06,못ᄒᆞ얏슨 則,writer
+P00694,P00694-005,added,form,G06,少無ᄒᆞᆫ지라,writer
+P00694,P00694-005,added,form,G06,自由行動이니,writer
+P00695,P00695-004,added,form,G06,歸之於政府ᄒᆞ니,writer
+P00695,P00695-004,added,form,G09,非甚輕滅이오,writer
+P00696,P00696-008,added,form,G06,物價高에依하야,writer
+P00698,P00698-014,added,form,G12,까닭이 잇다,writer
+P00698,P00698-016,added,form,G06,쉬운 것이라,writer
+P00698,P00698-017,added,form,G06,者이라,writer
+P00698,P00698-019,added,form,G06,되는것이니,writer
+P00698,P00698-022,added,form,G06,바랄수없는 것이라,writer
+P00698,P00698-022,added,form,G11,비초아,writer
+P00698,P00698-023,added,form,G06,것인즉,writer
+P00700,P00700-023,added,form,G06,偏重으로인한,writer
+P00700,P00700-028,added,form,G11,지적한대로,writer
+P00701,P00701-009,added,form,G12,것부터가 문제였다,writer
+P00702,P00702-022,added,form,G11,동양 풍쇽으로 론지ᄒᆞ면,writer
+P00702,P00702-136,added,form,G06,업슬 터이니,writer
+P00703,P00703-007,added,form,G06,이유만으로도,writer
+P00703,P00703-013,added,form,G06,가능하여,writer
+P00703,P00703-015,added,form,G09,惡循環이 아니라,writer
+P00703,P00703-015,added,form,G12,1차적관심사이며,writer
+P00704,P00704-002,added,form,G06,資ᄒᆞᄆᆡ,writer
+P00704,P00704-002,added,form,G06,惡慣이 有ᄒᆞ얏스니,writer
+P00706,P00706-005,added,form,G06,갖고있지않아,writer
+P00706,P00706-012,added,form,G06,餘波로,writer
+P00706,P00706-013,added,form,G06,減少되어,writer
+P00707,P00707-019,added,form,G06,바로 세움으로써,writer
+P00708,P00708-007,added,form,G06,어들수잇섯스니,writer
+P00708,P00708-007,added,form,G11,보든지,writer
+P00709,P00709-021,added,form,G11,角度로 보아서,writer
+P00710,P00710-008,added,form,G11,취재결과로드러나고,writer
+P00710,P00710-026,added,form,G06,평균수명의 연장으로,writer
+P00711,P00711-044,added,form,G06,ᄇᆞ라ᄂᆞᆫ ᄇᆡ니,writer
+P00711,P00711-047,added,form,G06,편지ᄒᆞ엿기로,writer
+P00679,P00679-010,added,responsibility,R2,이것,writer
+P00685,P00685-024,added,responsibility,R3,,writer
+P00686,P00686-007,added,responsibility,R2,無知와不衛生과 不注意,writer
+P00686,P00686-014,added,responsibility,R2,우리,writer
+P00690,P00690-013,added,responsibility,R2,,writer
+P00691,P00691-026,added,responsibility,R5,營養,writer
+P00699,P00699-008,added,responsibility,R2,,writer
+P00704,P00704-003,added,responsibility,R7,我國,writer
+P00705,P00705-019,added,responsibility,R1,미국과 소련,writer
+P00707,P00707-009,added,responsibility,R2,,writer
+P00715,P00715-004,added,form,G02,必要한것이니,writer
+P00715,P00715-006,added,form,G02,徃來가必要하고,writer
+P00716,P00716-003,added,form,G02,위해서도필요하다,writer
+P00718,P00718-008,added,form,G01,當然한일,writer
+P00719,P00719-007,added,form,G02,시급한 형편이다,writer
+P00719,P00719-011,added,form,G02,필요하겠으나,writer
+P00720,P00720-020,added,form,G05,빠지지안흘수없다,writer
+P00720,P00720-020,added,form,G07,걸리면,writer
+P00724,P00724-006,added,form,G02,할必要가,writer
+P00724,P00724-017,added,form,G05,避할수없는모양이다,writer
+P00728,P00728-027,added,form,G02,공포ᄒᆞᆯ 것이어늘,writer
+P00730,P00730-004,added,form,G02,잡으셔야,writer
+P00736,P00736-003,added,form,G02,喚起하여야할,writer
+P00736,P00736-009,added,form,G02,飮酒가不可하거늘,writer
+P00736,P00736-009,added,form,G05,없을수없지만,writer
+P00737,P00737-006,added,form,G02,生產함이必要하니,writer
+P00737,P00737-006,added,form,G02,發見이必要한所以오,writer
+P00737,P00737-006,added,form,G01,可하나,writer
+P00737,P00737-007,added,form,G07,開拓하면,writer
+P00737,P00737-007,added,form,G02,必要가有함,writer
+P00738,P00738-010,added,form,G05,않을수 없는것이되었다,writer
+P00739,P00739-003,added,form,G05,있을수밖에 없는이상,writer
+P00741,P00741-005,added,form,G01,絕對緊要한것,writer
+P00741,P00741-007,added,form,G01,如干重大한 問題가,writer
+P00741,P00741-019,added,form,G01,不當한일,writer
+P00742,P00742-009,added,form,G01,당연하다,writer
+P00712,P00712-013,added,form,G11,다아는바와같이,writer
+P00714,P00714-002,added,form,G06,要因이 되고,writer
+P00714,P00714-003,added,form,G06,엉성하여,writer
+P00714,P00714-004,added,form,G06,이에따라,writer
+P00714,P00714-006,added,form,G06,떨어지는 事故로,writer
+P00714,P00714-008,added,form,G06,유발하기에,writer
+P00714,P00714-010,added,form,G06,오염으로,writer
+P00714,P00714-012,added,form,G06,看板으로,writer
+P00715,P00715-010,added,form,G06,再言三言한以上,writer
+P00716,P00716-005,added,form,G09,企業뿐만아니라,writer
+P00716,P00716-005,added,form,G11,요구를보면,writer
+P00716,P00716-007,added,form,G09,밖에 해석이안되는,writer
+P00719,P00719-005,added,form,G11,인식하고 있듯이,writer
+P00719,P00719-006,added,form,G06,排氣가스로 인한,writer
+P00719,P00719-012,added,form,G06,増車로,writer
+P00719,P00719-019,added,form,G06,급급한 나머지,writer
+P00719,P00719-021,added,form,G06,停車에서 오는,writer
+P00722,P00722-014,added,form,G10,行爲라規定,writer
+P00722,P00722-015,added,form,G09,共產黨밖에 없다,writer
+P00724,P00724-006,added,form,G06,할수잇으니,writer
+P00724,P00724-011,added,form,G06,까닭을볼수잇고,writer
+P00726,P00726-066,added,form,G06,그런즉,writer
+P00727,P00727-051,added,form,G06,만ᄒᆞ니,writer
+P00729,P00729-006,added,form,G06,사유화해,writer
+P00729,P00729-007,added,form,G06,호가호위(狐假虎威)해,writer
+P00730,P00730-005,added,form,G06,식히신거신즉,writer
+P00730,P00730-005,added,form,G10,젹게 ᄒᆞᄂᆞᆫ거시니,writer
+P00731,P00731-008,added,form,G06,思變ᄒᆞ니,writer
+P00732,P00732-001,added,form,G06,이유로,writer
+P00732,P00732-002,added,form,G11,상식에 비추어,writer
+P00732,P00732-010,added,form,G06,탈세사건으로,reported
+P00733,P00733-018,added,form,G10,뜻이다,writer
+P00733,P00733-019,added,form,G09,小市民밖에,writer
+P00735,P00735-003,added,form,G09,可笑ᄒᆞᆯᄲᅮᆫ,writer
+P00736,P00736-003,added,form,G09,不過하든것이,writer
+P00736,P00736-003,added,form,G11,數를보면,writer
+P00736,P00736-009,added,form,G11,原因을 보면,writer
+P00736,P00736-010,added,form,G06,現著한바없으니,writer
+P00737,P00737-005,added,form,G06,爲하는지라,writer
+P00737,P00737-006,added,form,G10,轉倒함이라,writer
+P00737,P00737-007,added,form,G12,發達함에在하도다,writer
+P00737,P00737-007,added,form,G12,活動함에在하니,writer
+P00737,P00737-007,added,form,G11,論한바와,writer
+P00742,P00742-002,added,form,G06,理由로,reported
+P00742,P00742-002,added,form,G06,빠졌으므로,reported
+P00742,P00742-008,added,form,G06,할수있으니,writer
+P00743,P00743-015,added,form,G06,理由만으로,writer
+P00743,P00743-027,added,form,G12,다름아닌,writer
+P00744,P00744-004,added,form,G06,그로 인한,writer
+P00744,P00744-008,added,form,G09,재해율만으로는,writer
+P00744,P00744-014,added,form,G06,기능인력이 달려,writer
+P00744,P00744-017,added,form,G06,사고로 인한,writer
+P00745,P00745-011,added,form,G06,평가할 수 있어,writer
+P00742,P00742-006,removed,form,G12,그첫째는,writer
+P00722,P00722-006,added,responsibility,R3,,writer
+P00725,P00725-010,added,responsibility,R1,투표사무원,writer
+P00738,P00738-012,added,responsibility,R2,,writer
+P00742,P00742-003,added,responsibility,R2,美軍의 軍法會議,reported
+P00743,P00743-008,added,responsibility,R1,,writer
+P00743,P00743-015,added,responsibility,R3,그들이,writer
+P00745,P00745-007,added,responsibility,R2,심사위원들,reported
+P00746,P00746-006,added,form,G01,重要한現象,writer
+P00747,P00747-010,added,form,G02,眼識이 必要하고,writer
+P00747,P00747-010,added,form,G02,手腕이 必要하고,writer
+P00747,P00747-017,added,form,G02,歡迎되어야 하는,writer
+P00747,P00747-017,added,form,G01,好擧라,writer
+P00748,P00748-002,added,form,G07,ᄒᆞ얏스면,writer
+P00749,P00749-003,added,form,G07,아니되면,quoted
+P00749,P00749-029,added,form,G05,지킬수밖에없는,writer
+P00751,P00751-008,added,form,G03,願望하는바,writer
+P00753,P00753-026,added,form,G01,바람직하나,writer
+P00754,P00754-009,added,form,G01,看過못할事實,writer
+P00756,P00756-016,added,form,G02,버리고 가야할,writer
+P00758,P00758-004,added,form,G03,ᄉᆡᆼ각 ᄒᆞ라,quoted
+P00758,P00758-004,added,form,G03,범 ᄒᆞ라,quoted
+P00759,P00759-017,added,form,G02,아니하면 아니되게,writer
+P00762,P00762-012,added,form,G02,위해서도 필요하다,writer
+P00763,P00763-013,added,form,G05,드러낼 수밖에 없을,reported
+P00768,P00768-003,added,form,G02,坐恃ᄒᆞᆯ 바 아니니,writer
+P00769,P00769-026,added,form,G02,絕對必要한것,writer
+P00770,P00770-018,added,form,G02,하여야할時期,writer
+P00771,P00771-006,added,form,G07,급등할 경우,reported
+P00771,P00771-007,added,form,G07,풀다가는,reported
+P00772,P00772-023,added,form,G02,뵈여야하겟다,quoted
+P00772,P00772-023,added,form,G01,幸甚이라,writer
+P00777,P00777-011,added,form,G01,만사지탄이있으나,writer
+P00778,P00778-009,added,form,G05,아연할밖에없다,writer
+P00778,P00778-010,added,form,G02,豫防接種도해야 하고,writer
+P00778,P00778-010,added,form,G05,안할수없으며,writer
+P00778,P00778-010,added,form,G02,힘을써야할것,writer
+P00782,P00782-005,added,form,G02,成立되여야 할것,writer
+P00769,P00769-009,removed,form,G07,그렇다면,writer
+P00746,P00746-010,added,form,G10,말하는것이아닐가,writer
+P00749,P00749-006,added,form,G10,意味하는것이아닐까,writer
+P00749,P00749-012,added,form,G06,宣戰布告함으로서,writer
+P00749,P00749-021,added,form,G06,慘禍를原因할,writer
+P00749,P00749-032,added,form,G06,結果가될것이다,writer
+P00750,P00750-009,added,form,G06,필요해서이기도,writer
+P00751,P00751-013,added,form,G11,由來를論하건대,writer
+P00751,P00751-013,added,form,G06,그結果五國,writer
+P00753,P00753-017,added,form,G09,비단 미국시장뿐인가,writer
+P00753,P00753-019,added,form,G06,까닭은,writer
+P00753,P00753-021,added,form,G09,국한되지 않고,writer
+P00753,P00753-023,added,form,G06,3低 덕에,writer
+P00755,P00755-004,added,form,G10,일환이라고 풀이,reported
+P00758,P00758-004,added,form,G10,온젼 ᄒᆞᄂᆞᆫ ᄎᆡᆨ슐이라,writer
+P00758,P00758-004,added,form,G06,군핍 ᄒᆞ야,reported
+P00759,P00759-003,added,form,G06,提議에 依하야,writer
+P00759,P00759-004,added,form,G06,없을것이니,writer
+P00759,P00759-011,added,form,G06,일케 될것이니,writer
+P00759,P00759-012,added,form,G11,增加力으로 보던지,writer
+P00759,P00759-013,added,form,G06,自負하고 잇는터이니,writer
+P00759,P00759-018,added,form,G10,一步退却이라고,writer
+P00760,P00760-019,added,form,G10,크다 ᄒᆞᆷ이라,quoted
+P00760,P00760-044,added,form,G06,ᄀᆞᆺ흐시니,writer
+P00760,P00760-049,added,form,G06,일통이니,writer
+P00765,P00765-009,added,form,G09,힘만으로 막아지는,writer
+P00765,P00765-019,added,form,G06,不足으로,writer
+P00766,P00766-009,added,form,G09,만으로는,writer
+P00767,P00767-004,added,form,G06,갈등으로,writer
+P00767,P00767-017,added,form,G06,사건으로 붕괴,writer
+P00768,P00768-001,added,form,G06,多ᄒᆞᆫ 故로 廢止,writer
+P00768,P00768-003,added,form,G06,坐恃ᄒᆞᆯ 바 아니니,writer
+P00769,P00769-019,added,form,G06,獨裁主義를 自招,writer
+P00770,P00770-020,added,form,G12,所以然이 잇다,reported
+P00772,P00772-014,added,form,G06,重大問題이니,writer
+P00772,P00772-024,added,form,G06,잇는일이니,writer
+P00774,P00774-004,added,form,G06,衝突로,writer
+P00774,P00774-011,added,form,G10,委員會로解釋되는,writer
+P00774,P00774-016,added,form,G06,流布되어서,writer
+P00777,P00777-010,added,form,G06,이에따라,writer
+P00778,P00778-009,added,form,G06,理由로,reported
+P00778,P00778-012,added,form,G06,귀찮아서,writer
+P00778,P00778-019,added,form,G11,發表로는,writer
+P00778,P00778-019,added,form,G09,불과 三명밖에,writer
+P00778,P00778-022,added,form,G06,招來되는,writer
+P00779,P00779-013,added,form,G06,구조여서,writer
+P00780,P00780-006,added,form,G06,그 결과는,writer
+P00780,P00780-008,added,form,G09,머무르는것은 아니다,writer
+P00781,P00781-001,added,form,G11,諸書則,writer
+P00748,P00748-001,added,responsibility,R7,판ᄉᆞ 검ᄉᆞ들이,writer
+P00756,P00756-002,added,responsibility,R1,한국응급구조단,writer
+P00757,P00757-015,added,responsibility,R1,,writer
+P00757,P00757-017,added,responsibility,R3,,writer
+P00759,P00759-006,added,responsibility,R6,獨逸國民,writer
+P00760,P00760-042,added,responsibility,R1,대황뎨 폐하,writer
+P00760,P00760-062,added,responsibility,R2,ᄇᆡᆨ셩과 졍부가,writer
+P00762,P00762-016,added,responsibility,R1,대한항공,writer
+P00763,P00763-004,added,responsibility,R1,노 대통령,writer
+P00766,P00766-008,added,responsibility,R1,민주당 당무회의,writer
+P00767,P00767-013,added,responsibility,R1,새 정부,writer
+P00769,P00769-015,added,responsibility,R3,初代國會,writer
+P00770,P00770-010,added,responsibility,R3,一部不穩分子,reported
+P00775,P00775-010,added,responsibility,R3,,writer
+P00765,P00765-022,removed,responsibility,R4,當局,writer
+P00784,P00784-005,added,form,G07,非淸國認許면,quoted
+P00786,P00786-018,added,form,G01,가장重大한 問題,writer
+P00794,P00794-027,added,form,G02,필요하다고 본다,writer
+P00798,P00798-007,added,form,G02,덮어씌울수는 없는일,writer
+P00798,P00798-011,added,form,G01,너무심하다,writer
+P00799,P00799-004,added,form,G05,아낄수 없다,writer
+P00799,P00799-019,added,form,G01,이해되는 일이다,writer
+P00800,P00800-024,added,form,G07,그렇다면,writer
+P00801,P00801-017,added,form,G02,抑制할必要가,writer
+P00802,P00802-010,added,form,G01,걱정이다,writer
+P00802,P00802-012,added,form,G01,형편없이 낮다,writer
+P00803,P00803-020,added,form,G02,自然消滅을 救出할것이며,writer
+P00803,P00803-020,added,form,G02,死藏을 救出할것이며,writer
+P00803,P00803-020,added,form,G02,性質을 救出할것이다,writer
+P00803,P00803-020,added,form,G02,提供할것이며,writer
+P00804,P00804-003,added,form,G02,하여야만할터인데,writer
+P00808,P00808-005,added,form,G03,要望되고있거니와,writer
+P00809,P00809-023,added,form,G02,時日을 要하는것,writer
+P00810,P00810-005,added,form,G01,第一重要하고,writer
+P00811,P00811-018,added,form,G02,필요하다,writer
+P00814,P00814-015,added,form,G02,强化시킬 必要가,writer
+P00816,P00816-006,added,form,G02,짓고가야만,writer
+P00785,P00785-002,added,form,G06,따라서,writer
+P00785,P00785-005,added,form,G06,이루어지지 않아,writer
+P00785,P00785-009,added,form,G09,서울市뿐만 아니라,writer
+P00785,P00785-015,added,form,G06,판단에서 나온,writer
+P00786,P00786-016,added,form,G06,責任으로因하여,writer
+P00786,P00786-018,added,form,G06,그러기에,writer
+P00786,P00786-022,added,form,G06,그러기에,writer
+P00786,P00786-024,added,form,G12,發展이야말로,writer
+P00787,P00787-003,added,form,G06,산업화에서 오는,writer
+P00787,P00787-009,added,form,G11,내용을 보면,writer
+P00787,P00787-016,added,form,G06,태부족으로,writer
+P00787,P00787-018,added,form,G06,찾지못해,writer
+P00787,P00787-023,added,form,G06,잘못으로 인한,writer
+P00790,P00790-006,added,form,G09,전달했을 뿐,quoted
+P00790,P00790-017,added,form,G09,것밖에 없다,writer
+P00791,P00791-013,added,form,G06,就職의 難으로,writer
+P00791,P00791-015,added,form,G06,힘이니,writer
+P00792,P00792-066,added,form,G06,ᄒᆞᆯ 터이니,writer
+P00792,P00792-132,added,form,G06,잇슬 터이니,writer
+P00792,P00792-147,added,form,G06,ᄒᆞᆯ 터이니,writer
+P00793,P00793-002,added,form,G06,사건으로 훼손된,writer
+P00793,P00793-010,added,form,G06,정책을 낳고,writer
+P00794,P00794-004,added,form,G06,이에따라,writer
+P00794,P00794-005,added,form,G06,不備로고전,writer
+P00794,P00794-017,added,form,G06,문어발식확장으로,writer
+P00796,P00796-009,added,form,G09,取消한것이아니고,quoted
+P00796,P00796-014,added,form,G09,官選하는것이 아니고,writer
+P00797,P00797-003,added,form,G09,어안이벙벙할 뿐,writer
+P00798,P00798-010,added,form,G09,三分의一밖에,writer
+P00798,P00798-011,added,form,G06,過敏해진탓인지,writer
+P00798,P00798-011,added,form,G06,걱정하는 탓인지,writer
+P00798,P00798-012,added,form,G06,物價가올라서,writer
+P00798,P00798-026,added,form,G09,길밖에,writer
+P00799,P00799-016,added,form,G06,診療에서오는,writer
+P00799,P00799-018,added,form,G12,지적하지 않을 수없는 것은,writer
+P00800,P00800-015,added,form,G06,생각해서,quoted
+P00803,P00803-009,added,form,G06,잇는것만큼,writer
+P00803,P00803-011,added,form,G11,新羅史가 明言하엿고,writer
+P00804,P00804-004,added,form,G06,實情이고보니,writer
+P00804,P00804-006,added,form,G09,(保證金)이아니라,writer
+P00805,P00805-032,added,form,G06,무수ᄒᆞ니,writer
+P00805,P00805-047,added,form,G10,쥬급함이라,quoted
+P00805,P00805-055,added,form,G06,젹어셔,writer
+P00805,P00805-100,added,form,G06,그런즉,writer
+P00805,P00805-119,added,form,G06,다니니,writer
+P00806,P00806-009,added,form,G06,要求에서 必然的으로,writer
+P00806,P00806-012,added,form,G06,地盤으로하얏슴으로,writer
+P00807,P00807-002,added,form,G06,여파로,writer
+P00808,P00808-002,added,form,G11,듯건대,writer
+P00808,P00808-005,added,form,G06,아닐수없는것이니,writer
+P00809,P00809-008,added,form,G11,本欄에依하여指摘,writer
+P00809,P00809-010,added,form,G09,國民學校뿐만이아니,writer
+P00810,P00810-005,added,form,G11,途程으로보아,writer
+P00810,P00810-008,added,form,G06,되지안헛으므로,writer
+P00810,P00810-008,added,form,G10,잇는세음이니,writer
+P00810,P00810-008,added,form,G06,關北水害로,writer
+P00810,P00810-010,added,form,G06,적어서,writer
+P00810,P00810-011,added,form,G06,衝動으로,writer
+P00811,P00811-017,added,form,G06,부작용을 낳는다,writer
+P00813,P00813-006,added,form,G06,빠지게되어서,reported
+P00813,P00813-008,added,form,G06,未熟함으로因하야,reported
+P00813,P00813-013,added,form,G06,이르키게될것이니,writer
+P00816,P00816-011,added,form,G06,충분치 못해,writer
+P00817,P00817-007,added,form,G06,머뭇거리고 있으니,writer
+P00817,P00817-016,added,form,G06,집단민원에 밀려,writer
+P00788,P00788-006,added,responsibility,R1,「사다트」大統領,reported
+P00792,P00792-155,added,responsibility,R3,,writer
+P00795,P00795-017,added,responsibility,R1,,writer
+P00802,P00802-007,added,responsibility,R2,내국인 해외여행객,writer
+P00803,P00803-016,added,responsibility,R2,魯恭王,writer
+P00803,P00803-017,added,responsibility,R2,페트락카같은先覺者들,writer
+P00810,P00810-011,added,responsibility,R3,그만두는者,writer
+P00821,P00821-014,added,form,G02,돌아가야할,writer
+P00826,P00826-026,added,form,G02,選擧運動이必要하고,writer
+P00827,P00827-010,added,form,G01,遺憾스러운 點,writer
+P00829,P00829-014,added,form,G01,지나치게 높다,writer
+P00830,P00830-002,added,form,G02,하는 게 필요하다,quoted
+P00831,P00831-012,added,form,G02,명심해야 할것은,writer
+P00832,P00832-007,added,form,G05,道理밝에업고,writer
+P00835,P00835-019,added,form,G01,지나치게 커졌다,writer
+P00839,P00839-021,added,form,G02,인식할 필요가 있다,writer
+P00840,P00840-003,added,form,G02,치비 ᄒᆞᆯ거시 아니라,writer
+P00841,P00841-006,added,form,G05,보낼밖에 없음으로,reported
+P00844,P00844-001,added,form,G02,看過키 不可ᄒᆞᆫ,writer
+P00845,P00845-008,added,form,G02,주의할 필요가있다,writer
+P00847,P00847-029,added,form,G02,諒解가 필요할것이나,writer
+P00848,P00848-014,added,form,G01,無視할수 없는 일,writer
+P00848,P00848-015,added,form,G01,권장할만한 일,writer
+P00848,P00848-023,added,form,G01,마땅한 일,writer
+P00848,P00848-025,added,form,G01,重要한것도,writer
+P00850,P00850-004,added,form,G02,急急圖之者오,writer
+P00851,P00851-006,added,form,G01,자연스러운 일,writer
+P00852,P00852-009,added,form,G05,피할 수 없다,writer
+P00839,P00839-020,removed,form,G07,많을때,writer
+P00825,P00825-020,removed,form,G07,本質일진대,writer
+P00819,P00819-007,added,form,G06,되엇은즉,writer
+P00819,P00819-009,added,form,G06,주엇든 터이니,writer
+P00820,P00820-010,added,form,G12,걱정스러운 것은,writer
+P00824,P00824-024,added,form,G06,확보되지않아,writer
+P00825,P00825-008,added,form,G11,特殊性에 비추어,writer
+P00825,P00825-015,added,form,G06,壓力에못견디어,writer
+P00827,P00827-009,added,form,G06,理由에依하야,writer
+P00827,P00827-012,added,form,G06,理由로,writer
+P00830,P00830-012,added,form,G09,100여일밖에,writer
+P00832,P00832-004,added,form,G09,恐怖만으로는,writer
+P00832,P00832-007,added,form,G09,道理밝에업고,writer
+P00833,P00833-054,added,form,G06,졈령ᄒᆞᆯ 터이니,writer
+P00834,P00834-003,added,form,G10,바로 ‘탈(脫)권위,writer
+P00839,P00839-020,added,form,G09,原則的인것밖에,writer
+P00840,P00840-002,added,form,G06,우환이니,writer
+P00841,P00841-010,added,form,G09,不過 얼마,reported
+P00841,P00841-011,added,form,G06,比例이니,writer
+P00841,P00841-012,added,form,G09,外에 何等,writer
+P00841,P00841-012,added,form,G06,받을것이없나니,writer
+P00841,P00841-015,added,form,G06,때문에 犧牲되며,reported
+P00841,P00841-015,added,form,G09,權利밖에,reported
+P00841,P00841-015,added,form,G06,論을하니,writer
+P00841,P00841-019,added,form,G06,機關일지니,writer
+P00842,P00842-009,added,form,G10,부끄러운 사례다,writer
+P00843,P00843-006,added,form,G10,소집되는 셈이다,writer
+P00843,P00843-021,added,form,G06,침해받아,writer
+P00844,P00844-001,added,form,G09,而已오,writer
+P00844,P00844-001,added,form,G06,不可ᄒᆞᆫ 즉,writer
+P00844,P00844-003,added,form,G06,然後事니,writer
+P00846,P00846-005,added,form,G06,聲明하얏섯슴으로,writer
+P00846,P00846-005,added,form,G06,것이니 만치,writer
+P00846,P00846-009,added,form,G11,아는바와같이,writer
+P00846,P00846-018,added,form,G06,날뛰는데못견디어,writer
+P00846,P00846-020,added,form,G10,示함이아니랴,writer
+P00847,P00847-009,added,form,G10,자체는 아니기,writer
+P00847,P00847-029,added,form,G11,指摘한바,writer
+P00848,P00848-003,added,form,G06,煉炭難으로,writer
+P00848,P00848-010,added,form,G06,길어진데서,writer
+P00848,P00848-015,added,form,G06,이로 인해,writer
+P00849,P00849-010,added,form,G10,발동되는셈이다,writer
+P00850,P00850-002,added,form,G06,欲食其肉者니,writer
+P00851,P00851-003,added,form,G10,취지다,reported
+P00851,P00851-006,added,form,G06,그래서,writer
+P00851,P00851-012,added,form,G06,이유로,writer
+P00853,P00853-020,added,form,G06,이름난바도아니니,writer
+P00821,P00821-011,added,responsibility,R3,,writer
+P00825,P00825-013,added,responsibility,R2,「유럽」의最强國과 極東의 最强國,writer
+P00825,P00825-018,added,responsibility,R1,中共,writer
+P00826,P00826-016,added,responsibility,R2,政府,writer
+P00826,P00826-029,added,responsibility,R1,選擧뿌로카,writer
+P00836,P00836-006,added,responsibility,R2,當局,writer
+P00842,P00842-012,added,responsibility,R7,,writer
+P00843,P00843-007,added,responsibility,R1,문교부,writer
+P00847,P00847-022,added,responsibility,R1,우리先人들,writer
+P00852,P00852-012,added,responsibility,R9,,writer
+P00853,P00853-006,added,responsibility,R2,委員諸氏,writer
+P00848,P00848-016,removed,responsibility,R8,,writer
+P01437,P01437-012,added,form,G01,當然한 傾向,writer
+P01438,P01438-010,added,form,G02,다스려야 한다,writer
+P01438,P01438-011,added,form,G02,다스리지않으면 안될,writer
+P01438,P01438-012,added,form,G01,반가운일은 아니,writer
+P01438,P01438-016,added,form,G02,꺾어서는 안된다,writer
+P01441,P01441-008,added,form,G01,高尙한 精神이다,writer
+P01442,P01442-010,added,form,G07,같을진대,writer
+P01445,P01445-007,added,form,G02,改善해야하겠기,writer
+P01445,P01445-010,added,form,G02,참아야한다,writer
+P01446,P01446-011,added,form,G02,ᄃᆞᄉᆞ리야,writer
+P01446,P01446-012,added,form,G02,셤기야,writer
+P01447,P01447-009,added,form,G03,戰取하자는것,reported
+P01448,P01448-003,added,form,G03,재개정하자거나,reported
+P01448,P01448-003,added,form,G03,유보하자는,reported
+P01448,P01448-005,added,form,G07,충족되지 않으면,reported
+P01448,P01448-006,added,form,G02,풀어줘야 한다,reported
+P01452,P01452-008,added,form,G01,이상하거니와,writer
+P01453,P01453-006,added,form,G02,써야 ᄒᆞ겟다,writer
+P01453,P01453-008,added,form,G07,벼리가 업스면,writer
+P01453,P01453-027,added,form,G07,만일,writer
+P01453,P01453-063,added,form,G05,불가불,writer
+P01455,P01455-003,added,form,G02,받어야만,writer
+P01455,P01455-003,added,form,G02,시켜야만,writer
+P01457,P01457-084,added,form,G02,되여야,writer
+P01458,P01458-012,added,form,G02,써야만하겠으니,writer
+P01458,P01458-012,added,form,G02,必要하지만,writer
+P01458,P01458-032,added,form,G07,이라면,writer
+P01462,P01462-014,added,form,G01,심상치 않은,writer
+P01463,P01463-034,added,form,G01,當然한일,writer
+P01464,P01464-025,added,form,G01,火急하다,writer
+P01465,P01465-007,added,form,G01,당연하다,writer
+P01467,P01467-003,added,form,G03,하도록하자는것,reported
+P01437,P01437-011,added,form,G06,그에따라,writer
+P01437,P01437-016,added,form,G09,뿐만아니라,writer
+P01437,P01437-016,added,form,G09,추상美術뿐아닌,writer
+P01437,P01437-017,added,form,G06,있겠기에,writer
+P01437,P01437-018,added,form,G10,기만이라고,reported
+P01437,P01437-022,added,form,G06,事實들로해서,writer
+P01438,P01438-012,added,form,G06,따라서,writer
+P01438,P01438-015,added,form,G11,人格面에서 생각할때,writer
+P01438,P01438-017,added,form,G06,따라서,writer
+P01440,P01440-003,added,form,G06,잇엇으므로,writer
+P01440,P01440-008,added,form,G06,變하려하니,writer
+P01440,P01440-011,added,form,G11,世界를 도라 보매,writer
+P01440,P01440-011,added,form,G10,다시 말하면,writer
+P01440,P01440-012,added,form,G11,大量的으로 보아,writer
+P01440,P01440-016,added,form,G06,나라인만큼,writer
+P01441,P01441-005,added,form,G06,野球大會인만큼,writer
+P01441,P01441-011,added,form,G06,쉬운법인 즉,writer
+P01442,P01442-003,added,form,G12,생각하는것은,writer
+P01444,P01444-015,added,form,G06,따라서,quoted
+P01444,P01444-021,added,form,G06,이 만치,writer
+P01444,P01444-024,added,form,G11,對外政䇿으로본다하면,writer
+P01445,P01445-004,added,form,G06,引上에따라,writer
+P01445,P01445-004,added,form,G06,上向操作에따라,writer
+P01445,P01445-005,added,form,G10,다시말하면,writer
+P01445,P01445-009,added,form,G09,高米價政策뿐만 아니라,writer
+P01447,P01447-004,added,form,G11,發表文에依하면,writer
+P01447,P01447-012,added,form,G10,昔日의獨逸이아닐것,writer
+P01447,P01447-012,added,form,G10,一員이라고도 할수,writer
+P01447,P01447-014,added,form,G11,事情을 도리켜보매,writer
+P01447,P01447-015,added,form,G06,前夜에있는지라,writer
+P01447,P01447-015,added,form,G06,點도있는지라,writer
+P01447,P01447-015,added,form,G06,成熟되었다고할것이니,writer
+P01449,P01449-010,added,form,G06,적극화에따라,writer
+P01449,P01449-010,added,form,G09,反美的側面뿐아니라,writer
+P01451,P01451-006,added,form,G09,가아니요,writer
+P01451,P01451-009,added,form,G06,干涉을 招來,writer
+P01451,P01451-009,added,form,G06,實施한 結果로서,writer
+P01451,P01451-018,added,form,G12,興味있는 일은,writer
+P01451,P01451-019,added,form,G06,結果를 가져오는,reported
+P01451,P01451-022,added,form,G06,그래서,writer
+P01453,P01453-031,added,form,G10,아니ᄒᆞᆫ다 ᄒᆞᆷ이라,writer
+P01453,P01453-048,added,form,G06,주엇스ᄆᆡ,writer
+P01453,P01453-050,added,form,G06,되엿스니,writer
+P01453,P01453-061,added,form,G06,차질슈는 업스니,writer
+P01454,P01454-006,added,form,G06,이에따라,writer
+P01454,P01454-009,added,form,G06,의한 산물,writer
+P01454,P01454-012,added,form,G06,불러일으켰다,writer
+P01454,P01454-018,added,form,G06,비롯되는,writer
+P01455,P01455-011,added,form,G06,迫頭되엇으므로,writer
+P01457,P01457-011,added,form,G06,시비를 인연ᄒᆞ야,writer
+P01457,P01457-028,added,form,G06,업셧스ᄆᆡ,writer
+P01457,P01457-066,added,form,G06,젼ᄌᆡ젼손ᄒᆞᄆᆡ,writer
+P01458,P01458-012,added,form,G06,써야만하겠으니,writer
+P01458,P01458-015,added,form,G06,들어오니까,writer
+P01458,P01458-018,added,form,G11,論議를보더라도,writer
+P01458,P01458-022,added,form,G06,말것이니,writer
+P01458,P01458-028,added,form,G06,있는만치,writer
+P01458,P01458-029,added,form,G10,바꾸어말하면,writer
+P01459,P01459-004,added,form,G12,憂慮할바는,writer
+P01459,P01459-005,added,form,G06,甚함을 딿아서,writer
+P01459,P01459-006,added,form,G11,質的으로보아서,writer
+P01459,P01459-019,added,form,G11,實相을 보면,writer
+P01459,P01459-019,added,form,G06,不景氣함을 따라서,writer
+P01462,P01462-010,added,form,G09,그뿐만 아니라,writer
+P01463,P01463-028,added,form,G11,人道上으로볼때,writer
+P01463,P01463-030,added,form,G11,政治的으로볼때,writer
+P01463,P01463-034,added,form,G11,觀點에서 볼때,writer
+P01464,P01464-005,added,form,G06,불탐으로써,writer
+P01464,P01464-013,added,form,G06,잦고보니,writer
+P01464,P01464-014,added,form,G11,調査에 따르면,writer
+P01464,P01464-015,added,form,G06,이래서,writer
+P01464,P01464-018,added,form,G11,살펴보면,writer
+P01464,P01464-019,added,form,G09,그뿐아니라,writer
+P01464,P01464-019,added,form,G11,이로써,writer
+P01464,P01464-020,added,form,G06,실정이니,writer
+P01464,P01464-022,added,form,G11,조사를 해본결과,writer
+P01464,P01464-025,added,form,G12,한마디로 말해서,writer
+P01464,P01464-025,added,form,G06,막을수없을것이니,writer
+P01465,P01465-002,added,form,G09,뿐아니라,writer
+P01465,P01465-015,added,form,G09,만이 아닌,writer
+P01465,P01465-018,added,form,G11,그 한例로,writer
+P01465,P01465-019,added,form,G09,뿐 아니라,writer
+P01466,P01466-005,added,form,G11,檢査한 結果,writer
+P01466,P01466-007,added,form,G11,檢査한바,writer
+P01466,P01466-010,added,form,G06,冷淡하니,writer
+P01466,P01466-013,added,form,G06,結果를 生하는,writer
+P01466,P01466-018,added,form,G06,그래서,writer
+P01467,P01467-003,added,form,G11,說明에依하면,writer
+P01467,P01467-003,added,form,G09,移民으로서가아니라,reported
+P01467,P01467-005,added,form,G06,그래서그런지,writer
+P01467,P01467-010,added,form,G09,强制로할것이 아니라,writer
+P01467,P01467-012,added,form,G09,反對할뿐,writer
+P01467,P01467-017,added,form,G11,案에依하면,writer
+P01467,P01467-018,added,form,G06,따라서,writer
+P01444,P01444-009,added,form,G12,理由가 어듸있느냐,writer
+P01437,P01437-004,added,responsibility,R4,國展,writer
+P01437,P01437-007,added,responsibility,R5,作品審査,writer
+P01438,P01438-004,added,responsibility,R1,얌체族들,writer
+P01439,P01439-021,added,responsibility,R7,,writer
+P01440,P01440-017,added,responsibility,R2,復古主義,writer
+P01446,P01446-021,added,responsibility,R9,,writer
+P01446,P01446-022,added,responsibility,R11,,writer
+P01447,P01447-004,added,responsibility,R1,蘇聯政治局員,reported
+P01448,P01448-015,added,responsibility,R9,,writer
+P01451,P01451-011,added,responsibility,R1,現大統領,writer
+P01456,P01456-012,added,responsibility,R4,대주주들,writer
+P01457,P01457-034,added,responsibility,R2,,writer
+P01458,P01458-013,added,responsibility,R9,,writer
+P01458,P01458-019,added,responsibility,R2,,writer
+P01462,P01462-004,added,responsibility,R3,「베트남」,writer
+P01462,P01462-009,added,responsibility,R1,「베트남」,writer
+P01466,P01466-010,added,responsibility,R1,民衆,writer
+P01470,P01470-019,added,form,G07,보게 듸면,writer
+P01470,P01470-022,added,form,G07,ᄒᆞ게 ᄒᆞ면,writer
+P01471,P01471-004,added,form,G01,鼓舞的인 計劃,writer
+P01472,P01472-000,added,form,G05,불가불,reported
+P01475,P01475-014,added,form,G02,보호해야 한다,writer
+P01481,P01481-013,added,form,G05,不可避하다,writer
+P01483,P01483-004,added,form,G07,아니하다하면,writer
+P01484,P01484-004,added,form,G02,맛당히,writer
+P01484,P01484-004,added,form,G07,ᄯᅡᄆᆞᆫ 엇으면,writer
+P01485,P01485-005,added,form,G01,健全한 市民運動,writer
+P01485,P01485-018,added,form,G02,지켜야한다,writer
+P01486,P01486-014,added,form,G07,이루어질 경우,writer
+P01487,P01487-034,added,form,G07,만히 ᄂᆡ이면,quoted
+P01487,P01487-059,added,form,G07,지ᄐᆡᆼᄒᆞ여 가면,writer
+P01487,P01487-091,added,form,G01,거시 올타,reported
+P01488,P01488-011,added,form,G02,없이할것은,writer
+P01489,P01489-006,added,form,G02,改正치않으면 안되게,writer
+P01491,P01491-003,added,form,G07,되어가다가는,writer
+P01491,P01491-015,added,form,G07,인정될때,writer
+P01493,P01493-008,added,form,G02,縮少해야되겟다,reported
+P01493,P01493-020,added,form,G02,擴大해야되겟다,reported
+P01499,P01499-009,added,form,G07,오르면,writer
+P01500,P01500-013,added,form,G02,內容刷新의 必要가,writer
+P01500,P01500-013,added,form,G02,必要한同時,writer
+P01503,P01503-000,added,form,G01,큰 리라,writer
+P01469,P01469-003,added,form,G11,그에따르면,writer
+P01469,P01469-010,added,form,G10,뜻하는것,reported
+P01471,P01471-006,added,form,G11,比率에서도,writer
+P01471,P01471-009,added,form,G11,對照해본다면,writer
+P01471,P01471-010,added,form,G06,그러니만큼,writer
+P01471,P01471-017,added,form,G11,事實에서도,writer
+P01471,P01471-018,added,form,G06,發表를 한以上,writer
+P01471,P01471-019,added,form,G09,있을뿐아니라,writer
+P01472,P01472-000,added,form,G06,죠션 일노 인연,reported
+P01472,P01472-000,added,form,G06,위ᄐᆡ ᄒᆞᆷ이 잇스니,reported
+P01472,P01472-000,added,form,G06,도와 줄터이니,writer
+P01472,P01472-001,added,form,G06,유조ᄒᆞᆫ 일이니,writer
+P01472,P01472-002,added,form,G06,다 될터이니,writer
+P01472,P01472-002,added,form,G06,갈터이니 죠션을,writer
+P01473,P01473-001,added,form,G11,談話를 聞ᄒᆞᆫ 則,writer
+P01473,P01473-007,added,form,G06,自催ᄒᆞ니,writer
+P01475,P01475-003,added,form,G06,소음때문에,writer
+P01475,P01475-009,added,form,G06,불안의 요인이,writer
+P01476,P01476-030,added,form,G10,누리게 ᄒᆞᆷ이라,writer
+P01476,P01476-036,added,form,G06,업스니,writer
+P01476,P01476-044,added,form,G09,알 ᄲᅮᆫ이오,writer
+P01476,P01476-047,added,form,G06,넉이니,writer
+P01476,P01476-065,added,form,G06,쥰ᄒᆡᆼᄒᆞᄆᆡ,writer
+P01476,P01476-083,added,form,G10,근본이 됨이라,writer
+P01477,P01477-012,added,form,G06,것인즉,quoted
+P01477,P01477-019,added,form,G06,ᄲᆡ아셧스니,quoted
+P01477,P01477-026,added,form,G06,못ᄒᆞᆯ터인즉,quoted
+P01477,P01477-044,added,form,G06,당ᄒᆞᆯ거시니,writer
+P01478,P01478-006,added,form,G12,最大原因은,writer
+P01478,P01478-006,added,form,G06,때문일가,writer
+P01478,P01478-006,added,form,G12,最大原因을作成,writer
+P01478,P01478-008,added,form,G10,實勢力이라말할수는,writer
+P01478,P01478-012,added,form,G12,原因이라,reported
+P01479,P01479-004,added,form,G11,交通秩序를 보면,writer
+P01479,P01479-005,added,form,G06,당연한 결과,writer
+P01479,P01479-009,added,form,G06,가져온 사고,writer
+P01481,P01481-001,added,form,G06,이에 따라,writer
+P01481,P01481-002,added,form,G10,剝奪한것이고,reported
+P01481,P01481-003,added,form,G06,따라서,reported
+P01481,P01481-003,added,form,G06,招來한다고,reported
+P01481,P01481-007,added,form,G11,생각할때,writer
+P01481,P01481-008,added,form,G09,거두었을뿐,writer
+P01481,P01481-008,added,form,G11,생각할때,writer
+P01481,P01481-014,added,form,G06,규정이므로,writer
+P01482,P01482-003,added,form,G11,누차力說해온바,writer
+P01482,P01482-003,added,form,G11,調査한結果는,writer
+P01482,P01482-009,added,form,G10,說明해주고도,writer
+P01483,P01483-004,added,form,G11,事實로말하면,writer
+P01483,P01483-004,added,form,G06,從하야,writer
+P01483,P01483-004,added,form,G12,所以는,writer
+P01483,P01483-005,added,form,G11,前述한것과如히,writer
+P01483,P01483-005,added,form,G12,如何에依하는,writer
+P01483,P01483-008,added,form,G11,略述한것과如히,writer
+P01483,P01483-008,added,form,G06,然則,writer
+P01483,P01483-008,added,form,G06,故로世界,writer
+P01483,P01483-008,added,form,G06,得한所以로,writer
+P01483,P01483-008,added,form,G12,理由가何에在,writer
+P01484,P01484-004,added,form,G06,만히 고로,writer
+P01484,P01484-004,added,form,G06,쓸ᄃᆡ 업슨즉,writer
+P01484,P01484-004,added,form,G06,일이 만 ᄒᆞ니,writer
+P01485,P01485-013,added,form,G06,따라서,writer
+P01485,P01485-020,added,form,G06,일인즉,writer
+P01485,P01485-021,added,form,G11,國家的으로볼때,writer
+P01486,P01486-005,added,form,G11,에 따르면,writer
+P01486,P01486-008,added,form,G06,이에 따라,writer
+P01486,P01486-012,added,form,G06,따라서,writer
+P01487,P01487-046,added,form,G11,아ᄅᆡ를 본즉,writer
+P01487,P01487-050,added,form,G06,보려 ᄒᆞᄆᆡ,quoted
+P01487,P01487-054,added,form,G11,쟝ᄉᆞ로 보아도,writer
+P01487,P01487-063,added,form,G06,팔닌즉,writer
+P01487,P01487-090,added,form,G06,삼으ᄆᆡ,reported
+P01488,P01488-004,added,form,G11,論한바잇거니와,writer
+P01488,P01488-004,added,form,G11,생각할때,writer
+P01488,P01488-007,added,form,G11,通觀함에,writer
+P01488,P01488-010,added,form,G11,陣容을보아서,writer
+P01489,P01489-005,added,form,G12,그特徵은,writer
+P01489,P01489-011,added,form,G06,동요를 가져왔는데,writer
+P01491,P01491-007,added,form,G12,이유는,writer
+P01491,P01491-017,added,form,G09,안전보다는,reported
+P01491,P01491-017,added,form,G09,해결보다는,reported
+P01492,P01492-010,added,form,G10,의도로 볼,writer
+P01493,P01493-011,added,form,G06,그 結果로,writer
+P01493,P01493-019,added,form,G11,檢討할때에,writer
+P01494,P01494-009,added,form,G06,빚은 이런 부작용,writer
+P01495,P01495-009,added,form,G06,이유로,writer
+P01496,P01496-010,added,form,G06,端을發,writer
+P01498,P01498-021,added,form,G06,生할지니,writer
+P01499,P01499-005,added,form,G06,날노 심 ᄒᆞ니,writer
+P01499,P01499-005,added,form,G06,ᄎᆔ장 ᄒᆞᄆᆡ,writer
+P01499,P01499-006,added,form,G06,젹지 아나 ᄒᆞ니,writer
+P01500,P01500-006,added,form,G06,따라서,writer
+P01500,P01500-008,added,form,G12,그理由는,writer
+P01500,P01500-008,added,form,G09,貯蓄보다도,writer
+P01500,P01500-008,added,form,G06,利用하므로 因한,writer
+P01502,P01502-006,added,form,G11,분석한 결과,writer
+P01502,P01502-011,added,form,G10,다를 바가없다,writer
+P01503,P01503-000,added,form,G11,이거슬 가지고 ᄉᆡᆼ각,writer
+P01503,P01503-000,added,form,G11,들으니 셔울셔,writer
+P01503,P01503-002,added,form,G06,쉴터이니,writer
+P01503,P01503-002,added,form,G11,들으니 위ᄉᆡᆼ국,writer
+P01503,P01503-002,added,form,G06,리치니,writer
+P01503,P01503-002,added,form,G06,업슬터이니,writer
+P01471,P01471-013,added,responsibility,R10,醫師들,writer
+P01473,P01473-001,added,responsibility,R1,妖妄輩,reported
+P01475,P01475-005,added,responsibility,R6,공장,writer
+P01475,P01475-011,added,responsibility,R2,공해공장,writer
+P01477,P01477-041,added,responsibility,R1,큰ᄋᆞᄒᆡ,writer
+P01479,P01479-008,added,responsibility,R4,운전사,reported
+P01481,P01481-011,added,responsibility,R1,登錄된 業者,writer
+P01482,P01482-012,added,responsibility,R2,,writer
+P01491,P01491-002,added,responsibility,R1,폭력배들,writer
+P01494,P01494-018,added,responsibility,R7,,writer
+P01498,P01498-019,added,responsibility,H,,writer
+P01499,P01499-002,added,responsibility,R4,졈나씨,writer
+P01499,P01499-004,added,responsibility,R4,졈나씨,writer
+P01499,P01499-006,added,responsibility,R2,,writer
+P01500,P01500-011,added,responsibility,R2,無盡業,writer
+P01501,P01501-003,added,responsibility,R1,정부 여당,writer
+P01501,P01501-010,added,responsibility,R3,정부와 여당,writer
+P01501,P01501-012,added,responsibility,R2,,writer
+P01502,P01502-003,added,responsibility,R7,경찰,writer
+P01502,P01502-011,added,responsibility,R7,경찰,writer
+P01503,P01503-002,added,responsibility,R7,뎡부,writer
+P01506,P01506-015,added,form,G02,감안해야 한다,writer
+P01511,P01511-007,added,form,G01,當然한 擧事,writer
+P01511,P01511-009,added,form,G02,必要한것,writer
+P01512,P01512-001,added,form,G02,닷가야,quoted
+P01512,P01512-001,added,form,G02,다ᄉᆞ려야,quoted
+P01515,P01515-003,added,form,G01,悲夫라,writer
+P01515,P01515-006,added,form,G07,是하면,writer
+P01518,P01518-020,added,form,G07,援助하여주면,reported
+P01519,P01519-002,added,form,G07,屬케ᄒᆞ지아니ᄒᆞ면,quoted
+P01520,P01520-010,added,form,G02,길러야될,writer
+P01520,P01520-020,added,form,G02,必要도,writer
+P01522,P01522-010,added,form,G01,宜當事,writer
+P01527,P01527-006,added,form,G02,필요하다,quoted
+P01528,P01528-013,added,form,G02,필요하다,reported
+P01528,P01528-014,added,form,G07,자칫,writer
+P01533,P01533-008,added,form,G02,열어야한다,reported
+P01534,P01534-002,added,form,G07,만일,writer
+P01538,P01538-012,added,form,G02,힘이 잇셔야,writer
+P01538,P01538-055,added,form,G05,불가불,writer
+P01538,P01538-064,added,form,G02,ᄉᆡᆼ각ᄒᆞ여야,writer
+P01540,P01540-003,added,form,G02,존중돼야 하듯,quoted
+P01541,P01541-018,added,form,G01,看過할수없는,writer
+P01504,P01504-013,added,form,G06,無한故로,writer
+P01504,P01504-017,added,form,G06,動物이니,writer
+P01504,P01504-018,added,form,G06,然則,writer
+P01505,P01505-015,added,form,G06,이르니,quoted
+P01507,P01507-004,added,form,G11,생각할 때,writer
+P01507,P01507-005,added,form,G06,일반화됨에 따라서,writer
+P01507,P01507-011,added,form,G06,인한 變,writer
+P01507,P01507-019,added,form,G11,생각할 때,writer
+P01508,P01508-001,added,form,G06,墜地ᄒᆞ니,writer
+P01509,P01509-008,added,form,G10,설명해준다,writer
+P01510,P01510-005,added,form,G06,達할지니,writer
+P01510,P01510-006,added,form,G06,말미암아,writer
+P01510,P01510-015,added,form,G06,터이므로,writer
+P01510,P01510-017,added,form,G09,負擔에 不過함,writer
+P01511,P01511-005,added,form,G06,增加함을따라서,writer
+P01511,P01511-005,added,form,G06,만히 잇으므로,writer
+P01511,P01511-009,added,form,G06,多數인만치,writer
+P01511,P01511-009,added,form,G06,基因한,writer
+P01511,P01511-009,added,form,G09,出發한것이 아니고,writer
+P01512,P01512-001,added,form,G06,ᄉᆡᆼ겟슨즉,writer
+P01512,P01512-001,added,form,G06,밧어쓰니,writer
+P01512,P01512-001,added,form,G11,안만 보드ᄅᆡ도,writer
+P01512,P01512-001,added,form,G06,박ᄃᆡ를 ᄒᆞᆯ터이니,writer
+P01512,P01512-001,added,form,G06,시ᄒᆡᆼ치들 아니 ᄒᆞ니,writer
+P01512,P01512-002,added,form,G06,밧을터이니,writer
+P01513,P01513-008,added,form,G09,인물보다는,writer
+P01514,P01514-014,added,form,G06,단단해진 만큼,writer
+P01515,P01515-002,added,form,G06,信仰ᄒᆞᆷ으로,writer
+P01515,P01515-003,added,form,G06,是以로,writer
+P01516,P01516-002,added,form,G06,是以로,writer
+P01516,P01516-002,added,form,G11,幼兒ᄅᆞᆯ 觀ᄒᆞᆫ즉,writer
+P01516,P01516-002,added,form,G09,一村落에 不過,writer
+P01516,P01516-002,added,form,G09,一地方에 不過,writer
+P01516,P01516-004,added,form,G06,林立ᄒᆞ얏스니,writer
+P01517,P01517-015,added,form,G06,低劣한터이니,writer
+P01517,P01517-016,added,form,G06,시키는만큼,writer
+P01517,P01517-016,added,form,G06,못하리니,writer
+P01518,P01518-002,added,form,G11,論評한바있거니와,writer
+P01518,P01518-006,added,form,G06,아닌以上,writer
+P01518,P01518-010,added,form,G09,微溫的이라기보다도,writer
+P01518,P01518-014,added,form,G06,있으므로,writer
+P01518,P01518-019,added,form,G12,所以가 여기에있는,writer
+P01519,P01519-001,added,form,G06,從하야,quoted
+P01520,P01520-007,added,form,G06,없으매,writer
+P01520,P01520-007,added,form,G06,된만큼,writer
+P01520,P01520-014,added,form,G06,것인즉,writer
+P01520,P01520-020,added,form,G06,事實이니,writer
+P01521,P01521-004,added,form,G11,事實에서도,writer
+P01521,P01521-011,added,form,G09,에만 그치지않는,writer
+P01521,P01521-014,added,form,G11,살펴본다면,writer
+P01522,P01522-007,added,form,G09,것뿐이다,writer
+P01522,P01522-009,added,form,G06,열게된것인만큼,writer
+P01522,P01522-013,added,form,G11,演說한바와같이,writer
+P01523,P01523-003,added,form,G11,又云호대,writer
+P01523,P01523-004,added,form,G06,至하얏슴으로,writer
+P01523,P01523-004,added,form,G06,帶함으로,writer
+P01523,P01523-006,added,form,G06,一變한以上은,writer
+P01526,P01526-011,added,form,G09,숙여질 뿐,writer
+P01527,P01527-005,added,form,G10,염두에 둔 발언이다,writer
+P01530,P01530-004,added,form,G11,전통으로 보아,writer
+P01530,P01530-018,added,form,G06,제정된 만큼,writer
+P01534,P01534-000,added,form,G06,ᄒᆞ게되니,writer
+P01534,P01534-000,added,form,G06,조곰도 업슨즉,writer
+P01534,P01534-001,added,form,G11,쳐보거드면,writer
+P01534,P01534-002,added,form,G06,이일에 인연,writer
+P01534,P01534-002,added,form,G06,변리가 경ᄒᆞᆫ즉,writer
+P01534,P01534-002,added,form,G06,쉬흔즉,writer
+P01534,P01534-003,added,form,G06,밋칠터이니,writer
+P01534,P01534-003,added,form,G06,그거시 나흐니,writer
+P01536,P01536-005,added,form,G06,겪어옴으로써,writer
+P01536,P01536-016,added,form,G06,상실됨으로써,writer
+P01537,P01537-005,added,form,G11,駁論컨ᄃᆡ,writer
+P01537,P01537-007,added,form,G06,有ᄒᆞ기로,writer
+P01537,P01537-008,added,form,G06,難得이니,writer
+P01538,P01538-018,added,form,G06,잇기로,writer
+P01538,P01538-020,added,form,G06,업난 고로,writer
+P01538,P01538-054,added,form,G06,법이니,writer
+P01539,P01539-001,added,form,G11,流來俗言에,writer
+P01539,P01539-001,added,form,G10,存亡之秋也라,writer
+P01539,P01539-001,added,form,G10,興亡之機關也라,writer
+P01539,P01539-001,added,form,G12,直在諸公之掌中,writer
+P01539,P01539-001,added,form,G10,今日之語也로다,writer
+P01540,P01540-011,added,form,G06,바뀌니,writer
+P01541,P01541-007,added,form,G06,따라서,writer
+P01541,P01541-010,added,form,G11,比하면,writer
+P01541,P01541-010,added,form,G10,意味하는것으로는,writer
+P01541,P01541-013,added,form,G11,實證함과 같이,writer
+P01541,P01541-014,added,form,G06,빠저잇으니,writer
+P01541,P01541-017,added,form,G12,原因이 잇을것,writer
+P01541,P01541-018,added,form,G06,所爲이니,writer
+P01541,P01541-018,added,form,G11,政策上으로 보아서,writer
+P01506,P01506-012,added,responsibility,R1,,reported
+P01506,P01506-013,added,responsibility,R1,,reported
+P01506,P01506-014,added,responsibility,R1,,reported
+P01515,P01515-001,added,responsibility,R10,儒敎,writer
+P01517,P01517-010,added,responsibility,R1,,writer
+P01518,P01518-020,added,responsibility,R3,,writer
+P01523,P01523-004,added,responsibility,R1,佛國軍隊,writer
+P01523,P01523-006,added,responsibility,R3,英國,writer
+P01524,P01524-011,added,responsibility,R1,,writer
+P01524,P01524-014,added,responsibility,R3,,writer
+P01527,P01527-003,added,responsibility,R1,미국,writer
+P01528,P01528-002,added,responsibility,R6,70대 환자,writer
+P01528,P01528-006,added,responsibility,R1,50대 남성,writer
+P01529,P01529-007,added,responsibility,R2,,writer
+P01529,P01529-019,added,responsibility,R1,개혁과 개방정책,writer
+P01532,P01532-008,added,responsibility,R10,기구,writer
+P01532,P01532-028,added,responsibility,R2,淨化작업,writer
+P01533,P01533-022,added,responsibility,R1,몰로토프,writer
+P01535,P01535-004,added,responsibility,R1,,writer
+P01535,P01535-005,added,responsibility,R1,,reported
+P01535,P01535-013,added,responsibility,R2,대기업들,writer
+P01538,P01538-041,added,responsibility,R1,빈한 곤궁ᄒᆞᆫ 쟈,writer
+P01540,P01540-013,added,responsibility,R3,,writer
+P01544,P01544-011,added,form,G02,필요하다,writer
+P01548,P01548-016,added,form,G01,壯하엿으며,writer
+P01549,P01549-010,added,form,G02,不可缺하다고,quoted
+P01551,P01551-005,added,form,G01,極한者이다,writer
+P01554,P01554-012,added,form,G02,있어야하는것이,writer
+P01555,P01555-010,added,form,G02,짧아야 된다,reported
+P01555,P01555-020,added,form,G01,愚擧라,writer
+P01556,P01556-012,added,form,G05,불가피한 선택,writer
+P01558,P01558-013,added,form,G02,要求되는것은,writer
+P01560,P01560-027,added,form,G02,依할것이오,writer
+P01560,P01560-028,added,form,G01,不可하다,writer
+P01561,P01561-018,added,form,G02,必要한것이다,writer
+P01561,P01561-019,added,form,G02,必要한것이다,writer
+P01561,P01561-021,added,form,G01,緊急한問題이니,writer
+P01561,P01561-024,added,form,G02,必要가잇으니,writer
+P01561,P01561-024,added,form,G02,必要한것이다,writer
+P01562,P01562-007,added,form,G02,필수적이다,writer
+P01563,P01563-004,added,form,G02,그래야할일이로되,writer
+P01563,P01563-004,added,form,G07,한다면 이와같은경우,writer
+P01564,P01564-010,added,form,G02,加入해야한다고,reported
+P01564,P01564-011,added,form,G02,撤收해야한다고,reported
+P01564,P01564-012,added,form,G02,구성해야함을,writer
+P01565,P01565-015,added,form,G07,대변자들이라면,writer
+P01567,P01567-015,added,form,G02,마련해주어야만,writer
+P01567,P01567-019,added,form,G02,必要한일이매,writer
+P01570,P01570-005,added,form,G01,違反되는 事이라,writer
+P01570,P01570-012,added,form,G02,必要한지라,writer
+P01570,P01570-014,added,form,G02,補充함이 可하고,reported
+P01571,P01571-014,added,form,G07,통과되지 못하면,reported
+P01571,P01571-017,added,form,G02,필요하다,writer
+P01572,P01572-002,added,form,G02,反坐宜當也,writer
+P01572,P01572-002,added,form,G07,若是하면,writer
+P01572,P01572-002,added,form,G07,處辦이면,writer
+P01543,P01543-007,added,form,G11,言明으로,writer
+P01543,P01543-009,added,form,G10,意味하는 것일가,writer
+P01543,P01543-021,added,form,G06,客觀的事實이매,writer
+P01546,P01546-012,added,form,G10,이른바정보의 즉시성,writer
+P01547,P01547-018,added,form,G06,유대로 인한,writer
+P01548,P01548-006,added,form,G11,말이잇거니와,writer
+P01548,P01548-012,added,form,G06,길조차없으니,writer
+P01549,P01549-007,added,form,G06,起因한,writer
+P01549,P01549-011,added,form,G06,要因이 되었던,writer
+P01549,P01549-013,added,form,G06,關係改善으로 因한,writer
+P01550,P01550-003,added,form,G06,要因이되며,writer
+P01550,P01550-009,added,form,G06,없기 때문에,writer
+P01551,P01551-005,added,form,G11,社會自體를보아서도,writer
+P01551,P01551-005,added,form,G11,處地로보드라도,writer
+P01551,P01551-007,added,form,G06,淘汰된結果에,writer
+P01551,P01551-009,added,form,G06,原因이되는것이니,writer
+P01552,P01552-012,added,form,G11,한 예로,writer
+P01553,P01553-010,added,form,G06,하기로 한 만큼,writer
+P01553,P01553-011,added,form,G06,갈등을 이유로,writer
+P01554,P01554-012,added,form,G11,우리가 보기에는,writer
+P01554,P01554-015,added,form,G06,있다하니,writer
+P01554,P01554-016,added,form,G06,나타나니,writer
+P01554,P01554-017,added,form,G06,일으키고있으니,writer
+P01555,P01555-003,added,form,G11,報道에의하면,writer
+P01555,P01555-004,added,form,G12,理由는,writer
+P01555,P01555-006,added,form,G11,우리가 보기에는,writer
+P01555,P01555-007,added,form,G11,일반 상식으로는,writer
+P01555,P01555-022,added,form,G09,促求할뿐이다,writer
+P01558,P01558-005,added,form,G06,形便이니,writer
+P01558,P01558-007,added,form,G11,營業狀態를 보면,writer
+P01558,P01558-008,added,form,G11,合하여 보면,writer
+P01558,P01558-009,added,form,G06,안타갑게하는 바이니,writer
+P01558,P01558-015,added,form,G06,保險者인 만큼,writer
+P01558,P01558-015,added,form,G06,없는 것이니,writer
+P01560,P01560-017,added,form,G09,附屬品뿐인가,writer
+P01560,P01560-021,added,form,G10,이 偏重이 아니고 무엇인가,writer
+P01560,P01560-021,added,form,G06,생길것이니,writer
+P01560,P01560-023,added,form,G11,吾人으로써 본다면,writer
+P01560,P01560-027,added,form,G11,上述한바와같이,writer
+P01560,P01560-027,added,form,G06,障害 되는것이니,writer
+P01560,P01560-029,added,form,G09,偏重한것이 아니오,writer
+P01561,P01561-012,added,form,G06,災害로 因한,writer
+P01561,P01561-019,added,form,G06,밖에 없으니,writer
+P01561,P01561-021,added,form,G06,緊急한問題이니,writer
+P01561,P01561-023,added,form,G06,旱害로 因하야,writer
+P01561,P01561-023,added,form,G06,잇는以上,writer
+P01561,P01561-023,added,form,G12,要望하는것은,writer
+P01561,P01561-023,added,form,G09,끝지지안코,writer
+P01561,P01561-024,added,form,G06,不可抗力에因하야,writer
+P01562,P01562-005,added,form,G06,소홀이 빚은,writer
+P01562,P01562-007,added,form,G06,누출로 인한,writer
+P01563,P01563-003,added,form,G06,通貨措置이니,writer
+P01563,P01563-004,added,form,G06,經濟하게될것이므로,writer
+P01563,P01563-004,added,form,G06,따라서,writer
+P01563,P01563-006,added,form,G06,벌린춤이니,writer
+P01564,P01564-007,added,form,G11,밝힌바와같이,writer
+P01564,P01564-011,added,form,G06,要求하고있으니,writer
+P01564,P01564-011,added,form,G09,없을따름이다,writer
+P01565,P01565-005,added,form,G10,행동이 아니었다,writer
+P01565,P01565-012,added,form,G06,영향이 큰만큼,writer
+P01565,P01565-017,added,form,G06,정치행위인 이상,writer
+P01566,P01566-005,added,form,G09,힘쓰기보다는,writer
+P01566,P01566-008,added,form,G11,측면에서 보면,writer
+P01566,P01566-010,added,form,G11,알고보면,writer
+P01567,P01567-014,added,form,G06,言語道斷의措置니,writer
+P01567,P01567-015,added,form,G06,시키고 있으니,writer
+P01567,P01567-017,added,form,G06,解釋할수없으니,writer
+P01567,P01567-018,added,form,G06,못들여오게하는政策이니,writer
+P01567,P01567-021,added,form,G11,前記한바와如히,writer
+P01568,P01568-013,added,form,G06,衝擊에 因한,writer
+P01569,P01569-002,added,form,G06,大吹하매,writer
+P01569,P01569-002,added,form,G06,風靡하매,writer
+P01569,P01569-003,added,form,G06,따라人民의生活이,writer
+P01569,P01569-003,added,form,G06,故로在來에,writer
+P01569,P01569-003,added,form,G10,무엇을意味하는고,writer
+P01569,P01569-005,added,form,G10,主張함이니곳,writer
+P01569,P01569-005,added,form,G06,所以이니,writer
+P01569,P01569-005,added,form,G06,急激함을따라,writer
+P01569,P01569-005,added,form,G09,過激할뿐아니라,writer
+P01569,P01569-005,added,form,G09,主張할뿐아니라,writer
+P01569,P01569-005,added,form,G09,그뿐아니라,writer
+P01569,P01569-005,added,form,G10,過言이아니라,writer
+P01569,P01569-006,added,form,G10,換言하면,writer
+P01569,P01569-006,added,form,G06,覺醒한지라,writer
+P01570,P01570-003,added,form,G09,打算하는 것보다,writer
+P01570,P01570-005,added,form,G10,換言하면,writer
+P01570,P01570-009,added,form,G09,警察뿐이오,writer
+P01570,P01570-012,added,form,G06,沈息치 아니하니,quoted
+P01570,P01570-013,added,form,G06,不充分함으로,quoted
+P01570,P01570-018,added,form,G06,支出하랴 하니,writer
+P01570,P01570-019,added,form,G06,免치 못하얏나니,writer
+P01570,P01570-021,added,form,G10,換言하면,writer
+P01570,P01570-024,added,form,G06,行使하나니,writer
+P01571,P01571-020,added,form,G10,접근이 아니다,writer
+P01572,P01572-002,added,form,G10,非人民之職也라,writer
+P01572,P01572-002,added,form,G06,固然이니,writer
+P01572,P01572-002,added,form,G06,捉囚하니,writer
+P01572,P01572-002,added,form,G06,危亡之禍하니,writer
+P01572,P01572-003,added,form,G06,然則,writer
+P01573,P01573-004,added,form,G11,論評한바잇엇거니와,writer
+P01573,P01573-004,added,form,G06,이르럿은즉,writer
+P01573,P01573-005,added,form,G06,잇는것만큼,writer
+P01573,P01573-008,added,form,G11,重要한것을보면,writer
+P01573,P01573-009,added,form,G11,累年調에 依하야,writer
+P01573,P01573-011,added,form,G06,쉬운것인만큼,writer
+P01573,P01573-013,added,form,G10,말하는 것이어서,writer
+P01573,P01573-015,added,form,G06,잇엇든터인즉,writer
+P01574,P01574-005,added,form,G06,人士인만치,writer
+P01574,P01574-009,added,form,G06,萬無하매,writer
+P01574,P01574-010,added,form,G10,그릇된見解라,writer
+P01575,P01575-002,added,form,G11,三國史에,writer
+P01575,P01575-002,added,form,G06,稱ᄒᆞ얏슨즉,writer
+P01575,P01575-002,added,form,G06,以後人이니,writer
+P01575,P01575-003,added,form,G09,司ᄒᆞᆯᄲᅮᆫ이오,writer
+P01575,P01575-003,added,form,G06,然則,writer
+P01575,P01575-004,added,form,G06,宗敎史인즉,writer
+P01575,P01575-004,added,form,G09,大材料가될ᄲᅮᆫ더러,writer
+P01575,P01575-004,added,form,G11,古記에 記호ᄃᆡ,writer
+P01575,P01575-004,added,form,G11,紀年覽에ᄂᆞᆫ 曰,writer
+P01575,P01575-004,added,form,G06,然則桓因,writer
+P01575,P01575-004,added,form,G09,實在의 人이아니오,writer
+P01575,P01575-004,added,form,G06,桓雄이라ᄒᆞ니,writer
+P01575,P01575-004,added,form,G11,新羅史에 載ᄒᆞᆫ,writer
+P01575,P01575-004,added,form,G11,意者컨ᄃᆡ,writer
+P01576,P01576-004,added,form,G06,此를말미암아,writer
+P01576,P01576-004,added,form,G12,原因은何에,writer
+P01576,P01576-006,added,form,G06,思하나니,writer
+P01576,P01576-006,added,form,G06,따라서,writer
+P01576,P01576-008,added,form,G06,然즉,writer
+P01576,P01576-009,added,form,G06,社會이니,writer
+P01576,P01576-010,added,form,G06,때이니過去,writer
+P01576,P01576-010,added,form,G06,不可함으로,writer
+P01577,P01577-002,added,form,G09,되느냐보다는,writer
+P01577,P01577-004,added,form,G09,이끌기보다,writer
+P01577,P01577-010,added,form,G12,다음은,writer
+P01542,P01542-010,added,responsibility,R1,,writer
+P01542,P01542-012,added,responsibility,R1,업자들,writer
+P01542,P01542-017,added,responsibility,R6,商人들,writer
+P01543,P01543-021,added,responsibility,R6,大資本,writer
+P01544,P01544-005,added,responsibility,R1,,writer
+P01544,P01544-009,added,responsibility,R1,부장검사,reported
+P01547,P01547-008,added,responsibility,R2,소련,writer
+P01547,P01547-014,added,responsibility,R9,소련,writer
+P01549,P01549-008,added,responsibility,R2,美國,writer
+P01550,P01550-009,added,responsibility,R10,이러한法,writer
+P01554,P01554-005,added,responsibility,R1,財務部,writer
+P01554,P01554-006,added,responsibility,R1,財務部,writer
+P01554,P01554-009,added,responsibility,R3,,writer
+P01554,P01554-016,added,responsibility,R3,,writer
+P01554,P01554-017,added,responsibility,R1,財務部,writer
+P01555,P01555-002,added,responsibility,R2,政府,writer
+P01555,P01555-018,added,responsibility,R7,,writer
+P01559,P01559-009,added,responsibility,R1,김진표 교육인적자원부 장관,writer
+P01559,P01559-017,added,responsibility,R6,정책 코드,writer
+P01560,P01560-027,added,responsibility,R6,業者側,writer
+P01566,P01566-008,added,responsibility,R2,회전문 인사,writer
+P01566,P01566-011,added,responsibility,R2,정치적 배려에 의해 임명된 사장들,writer
+P01568,P01568-004,added,responsibility,R1,共產軍,writer
+P01568,P01568-008,added,responsibility,R1,「유엔」軍,writer
+P01570,P01570-019,added,responsibility,R1,,writer
+P01571,P01571-007,added,responsibility,R2,,reported
+P01577,P01577-008,added,responsibility,R1,한나라당 경선주자,writer

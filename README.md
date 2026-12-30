@@ -1,49 +1,95 @@
 # Local Grammars of Korean Newspaper Editorials
 
-1896~2026년 한국어 신문 논설의 국지 문법(평가, 인과, 책임 귀속, 당위) 주석과 단기 통시적 변화 연구의 재현 자료이다.
+Version 1.0.0
 
-**모든 판정은 LLM의 판정이며 사람의 검토 전이다.** 골드 스탠다드 데이터셋(전체 표본의 30%, 연구자 3명)과 LLM 주석의 10% 검수는 앞으로 할 작업이다.
+Data, code and annotation guidelines for a study of local grammars (evaluation, causation, responsibility attribution, obligation) in 12,576 Korean newspaper editorials, 1896–2026, and of how they change over time.
 
-## 저장소에 없는 것
+**All annotations were made by an LLM (`claude-opus-5-6`) and have not yet been reviewed by humans.** The gold-standard dataset (30% of the sample, three researchers) and the human check of 10% of the LLM annotations are still to be done.
 
-신문 원문은 저작권 때문에 올리지 않는다. 판정 파일에는 문서 번호, 줄 번호, 코드, 짧은 표지만 있다. 같은 원문 파일을 가지고 있는지는 `data/raw_manifest.sha256`으로 확인한다.
+## Structure
 
-| 자료 | 범위 | 자리 |
+```
+data/        tables, one row per item (CSV, UTF-8)
+code/        sampling, checks and calculation of the results
+guidelines/  codebook and prompts given to the LLM (in Korean, as used)
+results/     output of code/
+```
+
+### data/
+
+| File | One row is | Content |
 |---|---|---|
-| 네이버 뉴스 라이브러리 | 동아일보 1920~1940, 1945~1999 | `raw/NNL.parquet` |
-| 네이버 뉴스 | 동아일보 2000~2026 | `raw/NN_020.parquet` |
-| 근대 신문 말뭉치 | 1896~1910 | `raw/nikl_*`, `raw/sejong_2020`, `raw/external_20261228` |
+| `editorials.csv` | an editorial | Source ID, date, period, newspaper, length, genre. 3,144 editorials per period |
+| `annotations.csv` | an annotated instance | Sentence, category, marker or target, speaker (writer, quoted, reported) |
+| `categories.csv` | a category | English and Korean names of the codes, and the function each belongs to |
+| `sampling_pool_1896_1930.csv` | a candidate article | Articles from which the 1896–1910 and 1920–1930 editorials were drawn |
+| `second_reading_scope.csv` | an editorial and a set of categories | What was read a second time to estimate omissions |
+| `second_reading_changes.csv` | a change | Instances added or removed in the second reading |
+| `validity_check.csv` | a checked instance | Verdict of a separate LLM check on causation (G06) and responsibility attribution |
+| `source_checksums.sha256` | a source file | Checksums of the two Dong-A Ilbo source files |
 
-## 구성
+Notes on columns:
 
-| 파일 | 내용 |
+- `annotation_layer`: `form` (G01–G12) or `responsibility` (R1–R12, H). Codes that begin with `other:` are proposals outside the scheme (17 instances).
+- `marker_or_target_text`: the marker for forms, the target held responsible for responsibility attribution. It is empty if the target is not named in the sentence.
+- `is_sentence_initial_conjunction_only`: 1 if a G08 instance is only a sentence-initial conjunction. These are left out of the frequencies but kept in the shares.
+- `character_count`: counted without line breaks in `editorials.csv`, and without any spaces or non-editorial lines in `sampling_pool_1896_1930.csv`.
+- `changed_after_sampling`: `removed` if a later re-reading found that the article is not an editorial, `added` if it met the length criterion only after re-reading.
+
+### code/
+
+| File | Purpose |
 |---|---|
-| `data/pilot/close/CODEBOOK.md` | 형태 G01~G12의 정의 |
-| `data/pilot/census/BRIEF.md`, `resp/BRIEF.md` | 형태 판정 규칙, 장르와 책임 귀속의 정의 |
-| `data/pilot/census/balanced_full/BRIEF.md` | 확대 균형 표본의 프롬프트(경계 규칙과 출력 형식) |
-| `data/pilot/census/balanced_full/key.csv` | 표본 12,576편의 출처 ID, 날짜, 시기, 글자 수 |
-| `data/pilot/census/balanced_full/both/P*.tsv` | 판정 결과. 표본 12,576편 전체이며 모두 표지 검사를 통과했다 |
-| `data/pilot/census/balanced_full/recall/`, `precision/` | 누락률과 정밀도의 점검 |
-| `data/pilot/census/*.tsv`, `resp/*.tsv`, `aggregate_docs.csv` | 표본 추출의 바탕이 된 전수 판정 |
-| `reports/` | 집계 결과 |
+| `draw_sample.py` | Redraws the sample and confirms that it is identical to `editorials.csv`. Needs the source files |
+| `check_annotations.py` | Checks that the tables are complete and well formed |
+| `compute_period_shares.py` | Share of each category and share of editorials that contain it |
+| `compute_period_frequencies.py` | Instances per 10,000 characters |
+| `compute_second_reading_ratios.py` | Omissions found in the second reading |
 
-판정 파일의 한 줄은 `D 문서 장르`, `G 줄 코드 표지 화자`, `R 줄 유형 대상 화자` 가운데 하나이며 탭으로 구분한다.
+```
+python3 code/check_annotations.py
+python3 code/compute_period_shares.py
+python3 code/compute_period_frequencies.py
+python3 code/compute_second_reading_ratios.py
+uv run --with duckdb python code/draw_sample.py
+```
 
-## 절차
+All but the last need only Python 3 and the tables in `data/`. Random seeds are fixed.
 
-1. 표본: 네 시기에서 각각 3,144편(500~2,500자)을 추출하고 날짜와 신문을 숨긴 채 섞는다. 시드 20261231.
-   `uv run --with duckdb python -I scripts/census_balanced_full.py 3144`
-2. 판정: `claude-opus-5-6` 에이전트가 묶음의 전문을 읽고 `balanced_full/BRIEF.md`에 따라 판정한다. 에이전트마다 두 묶음을 맡으며 지시문은 다음과 같다.
-   > `data/pilot/census/balanced_full/BRIEF.md`를 끝까지 읽고 그대로 따른다. 배정 묶음: P001 P002. 모두 both_split OK가 되어야 끝이다.
-3. 검사: 표지가 해당 줄의 원문에 있는지 대조한다. `python3 scripts/both_split.py P001`
-4. 누락 점검: 28묶음을 다시 읽어 시기별 배율을 구한다. `python3 scripts/recall_check.py`
-5. 집계: 필자 발화의 1만 자당 빈도와 글 단위 부트스트랩 95% 구간(1,000회, 시드 20261230). `python3 scripts/balanced_aggregate.py`
-6. 비율: 전체 주석 사례의 구성비와 논설 단위의 출현율(%). `python3 scripts/balanced_share.py`
+### guidelines/
 
-## 알려진 한계
+| File | Content |
+|---|---|
+| `codebook_forms_ko.md` | Definitions of G01–G12 |
+| `prompt_form_annotation_ko.md` | Rules for annotating forms |
+| `prompt_genre_and_responsibility_ko.md` | Definitions of genres and of responsibility attribution |
+| `prompt_main_annotation_ko.md` | Main prompt for the 12,576 editorials: boundary rules and output format |
+| `prompt_g04_g08_recheck_ko.md` | Prompt for rechecking G04 and G08 |
+| `prompt_second_reading_ko.md` | Prompt for the second reading |
 
-- 같은 모형도 판정이 매번 같지는 않으므로 2단계는 완전히 재현되지 않는다. 판정 결과 자체를 보존하는 이유이다.
-- 한 번의 판정에서 사례가 누락되며, 인과의 누락은 이른 시기에 더 많다(배율 1.49, 1.43, 1.29, 1.28). `reports/balanced_summary_v0.1.md`의 값은 이 배율로 보정하기 전이다.
-- `의문이다`, `금치 못하다`, 문두의 `따라서`는 묶음마다 처리가 다를 수 있다.
-- 전수 판정의 일부 묶음은 다른 모형(Claude Sonnet)이 판정하였다.
-- 1921~1928년 동아일보는 표본에 없고, 1920~1940년 표본의 대부분은 1931년 이후이다.
+The prompts are kept as they were used, so the file paths in them refer to the original working folder.
+
+## Source texts
+
+The newspaper texts are copyrighted and are not included. `draw_sample.py` expects these files in `raw/`:
+
+| Source | Coverage | File |
+|---|---|---|
+| Naver News Library | Dong-A Ilbo 1931–1999 | `raw/NNL.parquet` |
+| Naver News | Dong-A Ilbo 2000–2026 | `raw/NN_020.parquet` |
+
+## Method
+
+1. Sampling: 3,144 editorials of 500–2,500 characters per period, balanced across newspapers (1896–1910) or years (from 1920), with dates and newspapers hidden from the annotator.
+2. Annotation: the LLM read each editorial in full and recorded every instance with its marker.
+3. Checking: each marker was matched against the source sentence.
+4. Second reading: 995 editorials were read again to estimate omissions.
+5. Results: only the writer's own voice is counted. Intervals are 95% bootstrap intervals over editorials (1,000 resamples).
+
+## Known limitations
+
+- The LLM does not give identical annotations on every run. The annotations themselves are therefore published.
+- One reading misses some instances. Omissions of causation are more frequent in earlier periods (ratios 1.49, 1.43, 1.29, 1.28). The results are not corrected for this.
+- Part of the genre classification behind `sampling_pool_1896_1930.csv` was done with a different model (Claude Sonnet).
+- The sample has no Dong-A Ilbo editorials from 1921–1928, and most of the 1920–1940 sample dates from 1931 onwards.
+- The 1896–1910 sample comes from several newspapers, the later periods from Dong-A Ilbo only.
