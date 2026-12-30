@@ -1,4 +1,4 @@
-# Korean Local Grammar
+# Local Grammars of Korean Newspaper Editorials
 
 1896~2026년 한국어 신문 논설의 국지 문법(평가, 인과, 책임 귀속, 당위) 주석과 단기 통시적 변화 연구의 재현 자료이다.
 
@@ -22,7 +22,7 @@
 | `data/pilot/census/BRIEF.md`, `resp/BRIEF.md` | 형태 판정 규칙, 장르와 책임 귀속의 정의 |
 | `data/pilot/census/balanced_full/BRIEF.md` | 확대 균형 표본의 프롬프트(경계 규칙과 출력 형식) |
 | `data/pilot/census/balanced_full/key.csv` | 표본 12,576편의 출처 ID, 날짜, 시기, 글자 수 |
-| `data/pilot/census/balanced_full/both/P*.tsv` | 판정 결과. 검사를 통과한 묶음만 올린다 |
+| `data/pilot/census/balanced_full/both/P*.tsv` | 판정 결과. 표본 12,576편 전체이며 모두 표지 검사를 통과했다 |
 | `data/pilot/census/balanced_full/recall/`, `precision/` | 누락률과 정밀도의 점검 |
 | `data/pilot/census/*.tsv`, `resp/*.tsv`, `aggregate_docs.csv` | 표본 추출의 바탕이 된 전수 판정 |
 | `reports/` | 집계 결과 |
